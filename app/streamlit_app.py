@@ -97,17 +97,16 @@ def main() -> None:
     pred_cls, conf = diag.predict_class(ft)
     result = diag.assess(ft, pred_cls if auto else st.session_state.get("manual", pred_cls))
 
-    c1, c2 = st.columns([1, 2])
+    c1, c2 = st.columns([1, 1.35])
     with c1:
         st.image(path, caption="Входное изображение 200x200", width=280)
         st.metric("Тип дефекта", result["defect_ru"],
                   "уверенность %.0f %%" % (100 * conf), delta_color="off")
+        st.caption("Признаки: S=%.2f %%, K=%.3f, E=%.2f, N=%.2f, G=%.3f" %
+                   (ft["S"], ft["K"], ft["E"], ft["N"], ft["G"]))
+        st.caption("u₁=%.2f (геометрия), u₂=%.2f (текстура)" % (result["u1"], result["u2"]))
     with c2:
         st.pyplot(gauge(result["risk"], result["grade_ru"]))
-        st.write("**Признаки:** S=%.2f %%, K=%.3f, E=%.2f, N=%.2f, G=%.3f" %
-                 (ft["S"], ft["K"], ft["E"], ft["N"], ft["G"]))
-        st.write("Промежуточные переменные: u₁=%.2f (геометрия), u₂=%.2f (текстура)"
-                 % (result["u1"], result["u2"]))
 
     st.subheader("Объяснение из онтологии")
     a, b = st.columns(2)
