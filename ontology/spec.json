@@ -1,0 +1,770 @@
+{
+  "iri": "http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics",
+  "label": "Диагностика дефектов поверхности металлопроката",
+  "language": "ru",
+  "classes": [
+    {
+      "name": "Defect",
+      "parent": "Thing",
+      "comment": "Дефект поверхности металлопроката"
+    },
+    {
+      "name": "Crazing",
+      "parent": "Defect",
+      "comment": "Сетка трещин (crazing): мелкая разветвлённая сеть трещин"
+    },
+    {
+      "name": "Inclusion",
+      "parent": "Defect",
+      "comment": "Включение (inclusion): инородные частицы в теле металла"
+    },
+    {
+      "name": "Patch",
+      "parent": "Defect",
+      "comment": "Пятно (patches): локальное изменение цвета и структуры"
+    },
+    {
+      "name": "PittedSurface",
+      "parent": "Defect",
+      "comment": "Рябизна (pitted surface): точечные углубления"
+    },
+    {
+      "name": "RolledInScale",
+      "parent": "Defect",
+      "comment": "Вкатанная окалина (rolled-in scale)"
+    },
+    {
+      "name": "Scratch",
+      "parent": "Defect",
+      "comment": "Царапина (scratches): линейный след механического воздействия"
+    },
+    {
+      "name": "Cause",
+      "parent": "Thing",
+      "comment": "Причина возникновения дефекта"
+    },
+    {
+      "name": "TemperatureViolation",
+      "parent": "Cause",
+      "comment": "Нарушение температурного режима прокатки"
+    },
+    {
+      "name": "RollWear",
+      "parent": "Cause",
+      "comment": "Износ или дефект бочки валка"
+    },
+    {
+      "name": "CoolantContamination",
+      "parent": "Cause",
+      "comment": "Загрязнение смазочно-охлаждающей жидкости"
+    },
+    {
+      "name": "PoorDescaling",
+      "parent": "Cause",
+      "comment": "Недостаточная очистка поверхности от окалины"
+    },
+    {
+      "name": "TensionViolation",
+      "parent": "Cause",
+      "comment": "Нарушение межклетевого натяжения"
+    },
+    {
+      "name": "BilletQuality",
+      "parent": "Cause",
+      "comment": "Низкое качество исходной заготовки"
+    },
+    {
+      "name": "Equipment",
+      "parent": "Thing",
+      "comment": "Оборудование прокатного стана"
+    },
+    {
+      "name": "RollingStand",
+      "parent": "Equipment",
+      "comment": "Прокатная клеть"
+    },
+    {
+      "name": "Roll",
+      "parent": "Equipment",
+      "comment": "Валок"
+    },
+    {
+      "name": "CoolantSystem",
+      "parent": "Equipment",
+      "comment": "Система подачи СОЖ"
+    },
+    {
+      "name": "ReheatingFurnace",
+      "parent": "Equipment",
+      "comment": "Печь повторного нагрева"
+    },
+    {
+      "name": "Recommendation",
+      "parent": "Thing",
+      "comment": "Рекомендуемое корректирующее действие"
+    },
+    {
+      "name": "ReduceSpeed",
+      "parent": "Recommendation",
+      "comment": "Снизить скорость прокатки на 8-10 %"
+    },
+    {
+      "name": "ReplaceRoll",
+      "parent": "Recommendation",
+      "comment": "Проверить и заменить валок"
+    },
+    {
+      "name": "CleanCoolant",
+      "parent": "Recommendation",
+      "comment": "Очистить и заменить СОЖ"
+    },
+    {
+      "name": "ImproveDescaling",
+      "parent": "Recommendation",
+      "comment": "Усилить гидросбив окалины"
+    },
+    {
+      "name": "AdjustTemperature",
+      "parent": "Recommendation",
+      "comment": "Скорректировать температуру нагрева заготовки"
+    },
+    {
+      "name": "AdjustTension",
+      "parent": "Recommendation",
+      "comment": "Скорректировать межклетевое натяжение"
+    },
+    {
+      "name": "IsolateBatch",
+      "parent": "Recommendation",
+      "comment": "Отправить партию в изолятор, оформить акт о браке"
+    },
+    {
+      "name": "StrengthenControl",
+      "parent": "Recommendation",
+      "comment": "Усилить контроль партии (100 % визуальный контроль)"
+    },
+    {
+      "name": "AllowBatch",
+      "parent": "Recommendation",
+      "comment": "Допустить партию к отгрузке"
+    },
+    {
+      "name": "Grade",
+      "parent": "Thing",
+      "comment": "Класс годности партии"
+    },
+    {
+      "name": "Fit",
+      "parent": "Grade",
+      "comment": "Годен"
+    },
+    {
+      "name": "Conditional",
+      "parent": "Grade",
+      "comment": "Условный брак"
+    },
+    {
+      "name": "Reject",
+      "parent": "Grade",
+      "comment": "Брак"
+    },
+    {
+      "name": "TestCase",
+      "parent": "Thing",
+      "comment": "Зафиксированный случай контроля поверхности"
+    },
+    {
+      "name": "Batch",
+      "parent": "Thing",
+      "comment": "Партия металлопроката"
+    },
+    {
+      "name": "CriticalCase",
+      "parent": "Thing",
+      "comment": "Случай контроля с критическим риском (брак)"
+    },
+    {
+      "name": "CorrectableCase",
+      "parent": "Thing",
+      "comment": "Случай контроля с устранимым риском"
+    }
+  ],
+  "objectProperties": [
+    {
+      "name": "hasCause",
+      "domain": "Defect",
+      "range": "Cause",
+      "comment": "дефект имеет причину возникновения"
+    },
+    {
+      "name": "occursOn",
+      "domain": "Defect",
+      "range": "Equipment",
+      "comment": "дефект возникает на оборудовании"
+    },
+    {
+      "name": "mitigatedBy",
+      "domain": "Cause",
+      "range": "Recommendation",
+      "comment": "причина устраняется действием"
+    },
+    {
+      "name": "requiresAction",
+      "domain": "Grade",
+      "range": "Recommendation",
+      "comment": "класс годности требует действия"
+    },
+    {
+      "name": "hasGrade",
+      "domain": "TestCase",
+      "range": "Grade",
+      "comment": "случай контроля отнесён к классу годности"
+    },
+    {
+      "name": "affectsBatch",
+      "domain": "TestCase",
+      "range": "Batch",
+      "comment": "случай контроля относится к партии"
+    }
+  ],
+  "dataProperties": [
+    {
+      "name": "riskIndex",
+      "domain": "TestCase",
+      "range": "float",
+      "comment": "индекс риска по нечёткой модели, 0..100"
+    },
+    {
+      "name": "areaPercent",
+      "domain": "TestCase",
+      "range": "float",
+      "comment": "относительная площадь дефекта, %"
+    },
+    {
+      "name": "batchId",
+      "domain": "Batch",
+      "range": "string",
+      "functional": true
+    }
+  ],
+  "classAxioms": [
+    {
+      "subject": "Crazing",
+      "kind": "subClassOf",
+      "expression": "hasCause some TemperatureViolation"
+    },
+    {
+      "subject": "Crazing",
+      "kind": "subClassOf",
+      "expression": "hasCause some TensionViolation"
+    },
+    {
+      "subject": "Crazing",
+      "kind": "subClassOf",
+      "expression": "occursOn some RollingStand"
+    },
+    {
+      "subject": "Inclusion",
+      "kind": "subClassOf",
+      "expression": "hasCause some BilletQuality"
+    },
+    {
+      "subject": "Inclusion",
+      "kind": "subClassOf",
+      "expression": "hasCause some RollWear"
+    },
+    {
+      "subject": "Inclusion",
+      "kind": "subClassOf",
+      "expression": "occursOn some RollingStand"
+    },
+    {
+      "subject": "Patch",
+      "kind": "subClassOf",
+      "expression": "hasCause some CoolantContamination"
+    },
+    {
+      "subject": "Patch",
+      "kind": "subClassOf",
+      "expression": "hasCause some PoorDescaling"
+    },
+    {
+      "subject": "Patch",
+      "kind": "subClassOf",
+      "expression": "occursOn some CoolantSystem"
+    },
+    {
+      "subject": "PittedSurface",
+      "kind": "subClassOf",
+      "expression": "hasCause some PoorDescaling"
+    },
+    {
+      "subject": "PittedSurface",
+      "kind": "subClassOf",
+      "expression": "hasCause some CoolantContamination"
+    },
+    {
+      "subject": "PittedSurface",
+      "kind": "subClassOf",
+      "expression": "occursOn some RollingStand"
+    },
+    {
+      "subject": "RolledInScale",
+      "kind": "subClassOf",
+      "expression": "hasCause some PoorDescaling"
+    },
+    {
+      "subject": "RolledInScale",
+      "kind": "subClassOf",
+      "expression": "hasCause some TemperatureViolation"
+    },
+    {
+      "subject": "RolledInScale",
+      "kind": "subClassOf",
+      "expression": "occursOn some ReheatingFurnace"
+    },
+    {
+      "subject": "Scratch",
+      "kind": "subClassOf",
+      "expression": "hasCause some RollWear"
+    },
+    {
+      "subject": "Scratch",
+      "kind": "subClassOf",
+      "expression": "hasCause some TensionViolation"
+    },
+    {
+      "subject": "Scratch",
+      "kind": "subClassOf",
+      "expression": "occursOn some Roll"
+    },
+    {
+      "subject": "TemperatureViolation",
+      "kind": "subClassOf",
+      "expression": "mitigatedBy some AdjustTemperature"
+    },
+    {
+      "subject": "RollWear",
+      "kind": "subClassOf",
+      "expression": "mitigatedBy some ReplaceRoll"
+    },
+    {
+      "subject": "CoolantContamination",
+      "kind": "subClassOf",
+      "expression": "mitigatedBy some CleanCoolant"
+    },
+    {
+      "subject": "PoorDescaling",
+      "kind": "subClassOf",
+      "expression": "mitigatedBy some ImproveDescaling"
+    },
+    {
+      "subject": "TensionViolation",
+      "kind": "subClassOf",
+      "expression": "mitigatedBy some AdjustTension"
+    },
+    {
+      "subject": "BilletQuality",
+      "kind": "subClassOf",
+      "expression": "mitigatedBy some StrengthenControl"
+    },
+    {
+      "subject": "Reject",
+      "kind": "subClassOf",
+      "expression": "requiresAction some IsolateBatch"
+    },
+    {
+      "subject": "Conditional",
+      "kind": "subClassOf",
+      "expression": "requiresAction some StrengthenControl"
+    },
+    {
+      "subject": "Fit",
+      "kind": "subClassOf",
+      "expression": "requiresAction some AllowBatch"
+    },
+    {
+      "subject": "CriticalCase",
+      "kind": "equivalentTo",
+      "expression": "TestCase and hasGrade some Reject"
+    },
+    {
+      "subject": "CorrectableCase",
+      "kind": "equivalentTo",
+      "expression": "TestCase and hasGrade some Conditional"
+    }
+  ],
+  "individuals": [
+    {
+      "name": "Batch_42",
+      "types": [
+        "Batch"
+      ],
+      "dataAssertions": [
+        {
+          "property": "batchId",
+          "value": "B-2026-042"
+        }
+      ]
+    },
+    {
+      "name": "Grade_Fit",
+      "types": [
+        "Fit"
+      ]
+    },
+    {
+      "name": "Grade_Conditional",
+      "types": [
+        "Conditional"
+      ]
+    },
+    {
+      "name": "Grade_Reject",
+      "types": [
+        "Reject"
+      ]
+    },
+    {
+      "name": "Case_001",
+      "types": [
+        "TestCase",
+        "Crazing"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Reject"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 78.4
+        },
+        {
+          "property": "areaPercent",
+          "value": 0.9
+        }
+      ]
+    },
+    {
+      "name": "Case_002",
+      "types": [
+        "TestCase",
+        "Crazing"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Reject"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 71.0
+        },
+        {
+          "property": "areaPercent",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "name": "Case_003",
+      "types": [
+        "TestCase",
+        "Inclusion"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Reject"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 66.2
+        },
+        {
+          "property": "areaPercent",
+          "value": 4.1
+        }
+      ]
+    },
+    {
+      "name": "Case_004",
+      "types": [
+        "TestCase",
+        "Scratch"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Reject"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 62.5
+        },
+        {
+          "property": "areaPercent",
+          "value": 9.8
+        }
+      ]
+    },
+    {
+      "name": "Case_005",
+      "types": [
+        "TestCase",
+        "Patch"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Conditional"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 54.0
+        },
+        {
+          "property": "areaPercent",
+          "value": 1.4
+        }
+      ]
+    },
+    {
+      "name": "Case_006",
+      "types": [
+        "TestCase",
+        "PittedSurface"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Conditional"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 49.3
+        },
+        {
+          "property": "areaPercent",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "name": "Case_007",
+      "types": [
+        "TestCase",
+        "RolledInScale"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Conditional"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 44.1
+        },
+        {
+          "property": "areaPercent",
+          "value": 1.1
+        }
+      ]
+    },
+    {
+      "name": "Case_008",
+      "types": [
+        "TestCase",
+        "Scratch"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Conditional"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 42.0
+        },
+        {
+          "property": "areaPercent",
+          "value": 5.2
+        }
+      ]
+    },
+    {
+      "name": "Case_009",
+      "types": [
+        "TestCase",
+        "RolledInScale"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Fit"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 33.5
+        },
+        {
+          "property": "areaPercent",
+          "value": 0.7
+        }
+      ]
+    },
+    {
+      "name": "Case_010",
+      "types": [
+        "TestCase",
+        "Scratch"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Fit"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 28.9
+        },
+        {
+          "property": "areaPercent",
+          "value": 3.1
+        }
+      ]
+    },
+    {
+      "name": "Case_011",
+      "types": [
+        "TestCase",
+        "PittedSurface"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Fit"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 31.2
+        },
+        {
+          "property": "areaPercent",
+          "value": 1.6
+        }
+      ]
+    },
+    {
+      "name": "Case_012",
+      "types": [
+        "TestCase",
+        "Patch"
+      ],
+      "objectAssertions": [
+        {
+          "property": "hasGrade",
+          "target": "Grade_Fit"
+        },
+        {
+          "property": "affectsBatch",
+          "target": "Batch_42"
+        }
+      ],
+      "dataAssertions": [
+        {
+          "property": "riskIndex",
+          "value": 36.8
+        },
+        {
+          "property": "areaPercent",
+          "value": 0.9
+        }
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "name": "Q1_брак",
+      "expression": "TestCase and hasGrade some Reject",
+      "ask": "individuals"
+    },
+    {
+      "name": "Q2_дефекты_от_износа_валка",
+      "expression": "Defect and hasCause some RollWear",
+      "ask": "subclasses"
+    },
+    {
+      "name": "Q3_условный_брак",
+      "expression": "CorrectableCase",
+      "ask": "individuals"
+    }
+  ]
+}

@@ -1,0 +1,632 @@
+@prefix : <http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics> .
+
+<http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#affectsBatch
+:affectsBatch rdf:type owl:ObjectProperty ;
+              rdfs:domain :TestCase ;
+              rdfs:range :Batch ;
+              rdfs:comment "случай контроля относится к партии"@ru ;
+              rdfs:label "affectsBatch"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause
+:hasCause rdf:type owl:ObjectProperty ;
+          rdfs:domain :Defect ;
+          rdfs:range :Cause ;
+          rdfs:comment "дефект имеет причину возникновения"@ru ;
+          rdfs:label "hasCause"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasGrade
+:hasGrade rdf:type owl:ObjectProperty ;
+          rdfs:domain :TestCase ;
+          rdfs:range :Grade ;
+          rdfs:comment "случай контроля отнесён к классу годности"@ru ;
+          rdfs:label "hasGrade"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy
+:mitigatedBy rdf:type owl:ObjectProperty ;
+             rdfs:domain :Cause ;
+             rdfs:range :Recommendation ;
+             rdfs:comment "причина устраняется действием"@ru ;
+             rdfs:label "mitigatedBy"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn
+:occursOn rdf:type owl:ObjectProperty ;
+          rdfs:domain :Defect ;
+          rdfs:range :Equipment ;
+          rdfs:comment "дефект возникает на оборудовании"@ru ;
+          rdfs:label "occursOn"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#requiresAction
+:requiresAction rdf:type owl:ObjectProperty ;
+                rdfs:domain :Grade ;
+                rdfs:range :Recommendation ;
+                rdfs:comment "класс годности требует действия"@ru ;
+                rdfs:label "requiresAction"@ru .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#areaPercent
+:areaPercent rdf:type owl:DatatypeProperty ,
+                      owl:FunctionalProperty ;
+             rdfs:domain :TestCase ;
+             rdfs:range xsd:float ;
+             rdfs:comment "относительная площадь дефекта, %"@ru ;
+             rdfs:label "areaPercent"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#batchId
+:batchId rdf:type owl:DatatypeProperty ,
+                  owl:FunctionalProperty ;
+         rdfs:domain :Batch ;
+         rdfs:range xsd:string ;
+         rdfs:label "batchId"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#riskIndex
+:riskIndex rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :TestCase ;
+           rdfs:range xsd:float ;
+           rdfs:comment "индекс риска по нечёткой модели, 0..100"@ru ;
+           rdfs:label "riskIndex"@ru .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTemperature
+:AdjustTemperature rdf:type owl:Class ;
+                   rdfs:subClassOf :Recommendation ;
+                   rdfs:comment "Скорректировать температуру нагрева заготовки"@ru ;
+                   rdfs:label "AdjustTemperature"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTension
+:AdjustTension rdf:type owl:Class ;
+               rdfs:subClassOf :Recommendation ;
+               rdfs:comment "Скорректировать межклетевое натяжение"@ru ;
+               rdfs:label "AdjustTension"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AllowBatch
+:AllowBatch rdf:type owl:Class ;
+            rdfs:subClassOf :Recommendation ;
+            rdfs:comment "Допустить партию к отгрузке"@ru ;
+            rdfs:label "AllowBatch"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch
+:Batch rdf:type owl:Class ;
+       rdfs:comment "Партия металлопроката"@ru ;
+       rdfs:label "Batch"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#BilletQuality
+:BilletQuality rdf:type owl:Class ;
+               rdfs:subClassOf :Cause ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :mitigatedBy ;
+                                 owl:someValuesFrom :StrengthenControl
+                               ] ;
+               rdfs:comment "Низкое качество исходной заготовки"@ru ;
+               rdfs:label "BilletQuality"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause
+:Cause rdf:type owl:Class ;
+       rdfs:comment "Причина возникновения дефекта"@ru ;
+       rdfs:label "Cause"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CleanCoolant
+:CleanCoolant rdf:type owl:Class ;
+              rdfs:subClassOf :Recommendation ;
+              rdfs:comment "Очистить и заменить СОЖ"@ru ;
+              rdfs:label "CleanCoolant"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Conditional
+:Conditional rdf:type owl:Class ;
+             rdfs:subClassOf :Grade ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty :requiresAction ;
+                               owl:someValuesFrom :StrengthenControl
+                             ] ;
+             rdfs:comment "Условный брак"@ru ;
+             rdfs:label "Conditional"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantContamination
+:CoolantContamination rdf:type owl:Class ;
+                      rdfs:subClassOf :Cause ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :mitigatedBy ;
+                                        owl:someValuesFrom :CleanCoolant
+                                      ] ;
+                      rdfs:comment "Загрязнение смазочно-охлаждающей жидкости"@ru ;
+                      rdfs:label "CoolantContamination"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantSystem
+:CoolantSystem rdf:type owl:Class ;
+               rdfs:subClassOf :Equipment ;
+               rdfs:comment "Система подачи СОЖ"@ru ;
+               rdfs:label "CoolantSystem"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CorrectableCase
+:CorrectableCase rdf:type owl:Class ;
+                 owl:equivalentClass [ owl:intersectionOf ( :TestCase
+                                                            [ rdf:type owl:Restriction ;
+                                                              owl:onProperty :hasGrade ;
+                                                              owl:someValuesFrom :Conditional
+                                                            ]
+                                                          ) ;
+                                       rdf:type owl:Class
+                                     ] ;
+                 rdfs:comment "Случай контроля с устранимым риском"@ru ;
+                 rdfs:label "CorrectableCase"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Crazing
+:Crazing rdf:type owl:Class ;
+         rdfs:subClassOf :Defect ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasCause ;
+                           owl:someValuesFrom :TemperatureViolation
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasCause ;
+                           owl:someValuesFrom :TensionViolation
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :occursOn ;
+                           owl:someValuesFrom :RollingStand
+                         ] ;
+         rdfs:comment "Сетка трещин (crazing): мелкая разветвлённая сеть трещин"@ru ;
+         rdfs:label "Crazing"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CriticalCase
+:CriticalCase rdf:type owl:Class ;
+              owl:equivalentClass [ owl:intersectionOf ( :TestCase
+                                                         [ rdf:type owl:Restriction ;
+                                                           owl:onProperty :hasGrade ;
+                                                           owl:someValuesFrom :Reject
+                                                         ]
+                                                       ) ;
+                                    rdf:type owl:Class
+                                  ] ;
+              rdfs:comment "Случай контроля с критическим риском (брак)"@ru ;
+              rdfs:label "CriticalCase"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect
+:Defect rdf:type owl:Class ;
+        rdfs:comment "Дефект поверхности металлопроката"@ru ;
+        rdfs:label "Defect"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment
+:Equipment rdf:type owl:Class ;
+           rdfs:comment "Оборудование прокатного стана"@ru ;
+           rdfs:label "Equipment"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Fit
+:Fit rdf:type owl:Class ;
+     rdfs:subClassOf :Grade ,
+                     [ rdf:type owl:Restriction ;
+                       owl:onProperty :requiresAction ;
+                       owl:someValuesFrom :AllowBatch
+                     ] ;
+     rdfs:comment "Годен"@ru ;
+     rdfs:label "Fit"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade
+:Grade rdf:type owl:Class ;
+       rdfs:comment "Класс годности партии"@ru ;
+       rdfs:label "Grade"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ImproveDescaling
+:ImproveDescaling rdf:type owl:Class ;
+                  rdfs:subClassOf :Recommendation ;
+                  rdfs:comment "Усилить гидросбив окалины"@ru ;
+                  rdfs:label "ImproveDescaling"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Inclusion
+:Inclusion rdf:type owl:Class ;
+           rdfs:subClassOf :Defect ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :hasCause ;
+                             owl:someValuesFrom :BilletQuality
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :hasCause ;
+                             owl:someValuesFrom :RollWear
+                           ] ,
+                           [ rdf:type owl:Restriction ;
+                             owl:onProperty :occursOn ;
+                             owl:someValuesFrom :RollingStand
+                           ] ;
+           rdfs:comment "Включение (inclusion): инородные частицы в теле металла"@ru ;
+           rdfs:label "Inclusion"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#IsolateBatch
+:IsolateBatch rdf:type owl:Class ;
+              rdfs:subClassOf :Recommendation ;
+              rdfs:comment "Отправить партию в изолятор, оформить акт о браке"@ru ;
+              rdfs:label "IsolateBatch"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Patch
+:Patch rdf:type owl:Class ;
+       rdfs:subClassOf :Defect ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasCause ;
+                         owl:someValuesFrom :CoolantContamination
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :hasCause ;
+                         owl:someValuesFrom :PoorDescaling
+                       ] ,
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty :occursOn ;
+                         owl:someValuesFrom :CoolantSystem
+                       ] ;
+       rdfs:comment "Пятно (patches): локальное изменение цвета и структуры"@ru ;
+       rdfs:label "Patch"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PittedSurface
+:PittedSurface rdf:type owl:Class ;
+               rdfs:subClassOf :Defect ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasCause ;
+                                 owl:someValuesFrom :CoolantContamination
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasCause ;
+                                 owl:someValuesFrom :PoorDescaling
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :occursOn ;
+                                 owl:someValuesFrom :RollingStand
+                               ] ;
+               rdfs:comment "Рябизна (pitted surface): точечные углубления"@ru ;
+               rdfs:label "PittedSurface"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PoorDescaling
+:PoorDescaling rdf:type owl:Class ;
+               rdfs:subClassOf :Cause ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :mitigatedBy ;
+                                 owl:someValuesFrom :ImproveDescaling
+                               ] ;
+               rdfs:comment "Недостаточная очистка поверхности от окалины"@ru ;
+               rdfs:label "PoorDescaling"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation
+:Recommendation rdf:type owl:Class ;
+                rdfs:comment "Рекомендуемое корректирующее действие"@ru ;
+                rdfs:label "Recommendation"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReduceSpeed
+:ReduceSpeed rdf:type owl:Class ;
+             rdfs:subClassOf :Recommendation ;
+             rdfs:comment "Снизить скорость прокатки на 8-10 %"@ru ;
+             rdfs:label "ReduceSpeed"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReheatingFurnace
+:ReheatingFurnace rdf:type owl:Class ;
+                  rdfs:subClassOf :Equipment ;
+                  rdfs:comment "Печь повторного нагрева"@ru ;
+                  rdfs:label "ReheatingFurnace"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Reject
+:Reject rdf:type owl:Class ;
+        rdfs:subClassOf :Grade ,
+                        [ rdf:type owl:Restriction ;
+                          owl:onProperty :requiresAction ;
+                          owl:someValuesFrom :IsolateBatch
+                        ] ;
+        rdfs:comment "Брак"@ru ;
+        rdfs:label "Reject"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReplaceRoll
+:ReplaceRoll rdf:type owl:Class ;
+             rdfs:subClassOf :Recommendation ;
+             rdfs:comment "Проверить и заменить валок"@ru ;
+             rdfs:label "ReplaceRoll"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Roll
+:Roll rdf:type owl:Class ;
+      rdfs:subClassOf :Equipment ;
+      rdfs:comment "Валок"@ru ;
+      rdfs:label "Roll"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollWear
+:RollWear rdf:type owl:Class ;
+          rdfs:subClassOf :Cause ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty :mitigatedBy ;
+                            owl:someValuesFrom :ReplaceRoll
+                          ] ;
+          rdfs:comment "Износ или дефект бочки валка"@ru ;
+          rdfs:label "RollWear"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RolledInScale
+:RolledInScale rdf:type owl:Class ;
+               rdfs:subClassOf :Defect ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasCause ;
+                                 owl:someValuesFrom :PoorDescaling
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasCause ;
+                                 owl:someValuesFrom :TemperatureViolation
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :occursOn ;
+                                 owl:someValuesFrom :ReheatingFurnace
+                               ] ;
+               rdfs:comment "Вкатанная окалина (rolled-in scale)"@ru ;
+               rdfs:label "RolledInScale"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollingStand
+:RollingStand rdf:type owl:Class ;
+              rdfs:subClassOf :Equipment ;
+              rdfs:comment "Прокатная клеть"@ru ;
+              rdfs:label "RollingStand"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Scratch
+:Scratch rdf:type owl:Class ;
+         rdfs:subClassOf :Defect ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasCause ;
+                           owl:someValuesFrom :RollWear
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :hasCause ;
+                           owl:someValuesFrom :TensionViolation
+                         ] ,
+                         [ rdf:type owl:Restriction ;
+                           owl:onProperty :occursOn ;
+                           owl:someValuesFrom :Roll
+                         ] ;
+         rdfs:comment "Царапина (scratches): линейный след механического воздействия"@ru ;
+         rdfs:label "Scratch"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#StrengthenControl
+:StrengthenControl rdf:type owl:Class ;
+                   rdfs:subClassOf :Recommendation ;
+                   rdfs:comment "Усилить контроль партии (100 % визуальный контроль)"@ru ;
+                   rdfs:label "StrengthenControl"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TemperatureViolation
+:TemperatureViolation rdf:type owl:Class ;
+                      rdfs:subClassOf :Cause ,
+                                      [ rdf:type owl:Restriction ;
+                                        owl:onProperty :mitigatedBy ;
+                                        owl:someValuesFrom :AdjustTemperature
+                                      ] ;
+                      rdfs:comment "Нарушение температурного режима прокатки"@ru ;
+                      rdfs:label "TemperatureViolation"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TensionViolation
+:TensionViolation rdf:type owl:Class ;
+                  rdfs:subClassOf :Cause ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty :mitigatedBy ;
+                                    owl:someValuesFrom :AdjustTension
+                                  ] ;
+                  rdfs:comment "Нарушение межклетевого натяжения"@ru ;
+                  rdfs:label "TensionViolation"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase
+:TestCase rdf:type owl:Class ;
+          rdfs:comment "Зафиксированный случай контроля поверхности"@ru ;
+          rdfs:label "TestCase"@ru .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42
+:Batch_42 rdf:type owl:NamedIndividual ,
+                   :Batch ;
+          :batchId "B-2026-042" ;
+          rdfs:label "Batch_42"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_001
+:Case_001 rdf:type owl:NamedIndividual ,
+                   :Crazing ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Reject ;
+          :areaPercent "0.9"^^xsd:float ;
+          :riskIndex "78.4"^^xsd:float ;
+          rdfs:label "Case_001"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_002
+:Case_002 rdf:type owl:NamedIndividual ,
+                   :Crazing ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Reject ;
+          :areaPercent "0.6"^^xsd:float ;
+          :riskIndex "71.0"^^xsd:float ;
+          rdfs:label "Case_002"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_003
+:Case_003 rdf:type owl:NamedIndividual ,
+                   :Inclusion ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Reject ;
+          :areaPercent "4.1"^^xsd:float ;
+          :riskIndex "66.2"^^xsd:float ;
+          rdfs:label "Case_003"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_004
+:Case_004 rdf:type owl:NamedIndividual ,
+                   :Scratch ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Reject ;
+          :areaPercent "9.8"^^xsd:float ;
+          :riskIndex "62.5"^^xsd:float ;
+          rdfs:label "Case_004"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_005
+:Case_005 rdf:type owl:NamedIndividual ,
+                   :Patch ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Conditional ;
+          :areaPercent "1.4"^^xsd:float ;
+          :riskIndex "54.0"^^xsd:float ;
+          rdfs:label "Case_005"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_006
+:Case_006 rdf:type owl:NamedIndividual ,
+                   :PittedSurface ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Conditional ;
+          :areaPercent "2.0"^^xsd:float ;
+          :riskIndex "49.3"^^xsd:float ;
+          rdfs:label "Case_006"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_007
+:Case_007 rdf:type owl:NamedIndividual ,
+                   :RolledInScale ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Conditional ;
+          :areaPercent "1.1"^^xsd:float ;
+          :riskIndex "44.1"^^xsd:float ;
+          rdfs:label "Case_007"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_008
+:Case_008 rdf:type owl:NamedIndividual ,
+                   :Scratch ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Conditional ;
+          :areaPercent "5.2"^^xsd:float ;
+          :riskIndex "42.0"^^xsd:float ;
+          rdfs:label "Case_008"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_009
+:Case_009 rdf:type owl:NamedIndividual ,
+                   :RolledInScale ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Fit ;
+          :areaPercent "0.7"^^xsd:float ;
+          :riskIndex "33.5"^^xsd:float ;
+          rdfs:label "Case_009"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_010
+:Case_010 rdf:type owl:NamedIndividual ,
+                   :Scratch ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Fit ;
+          :areaPercent "3.1"^^xsd:float ;
+          :riskIndex "28.9"^^xsd:float ;
+          rdfs:label "Case_010"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_011
+:Case_011 rdf:type owl:NamedIndividual ,
+                   :PittedSurface ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Fit ;
+          :areaPercent "1.6"^^xsd:float ;
+          :riskIndex "31.2"^^xsd:float ;
+          rdfs:label "Case_011"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_012
+:Case_012 rdf:type owl:NamedIndividual ,
+                   :Patch ,
+                   :TestCase ;
+          :affectsBatch :Batch_42 ;
+          :hasGrade :Grade_Fit ;
+          :areaPercent "0.9"^^xsd:float ;
+          :riskIndex "36.8"^^xsd:float ;
+          rdfs:label "Case_012"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional
+:Grade_Conditional rdf:type owl:NamedIndividual ,
+                            :Conditional ;
+                   rdfs:label "Grade_Conditional"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit
+:Grade_Fit rdf:type owl:NamedIndividual ,
+                    :Fit ;
+           rdfs:label "Grade_Fit"@ru .
+
+
+###  http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject
+:Grade_Reject rdf:type owl:NamedIndividual ,
+                       :Reject ;
+              rdfs:label "Grade_Reject"@ru .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

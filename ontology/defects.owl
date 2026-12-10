@@ -1,0 +1,911 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#"
+     xml:base="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:defect-diagnostics="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#affectsBatch -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#affectsBatch">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch"/>
+        <rdfs:comment xml:lang="ru">случай контроля относится к партии</rdfs:comment>
+        <rdfs:label xml:lang="ru">affectsBatch</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:comment xml:lang="ru">дефект имеет причину возникновения</rdfs:comment>
+        <rdfs:label xml:lang="ru">hasCause</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasGrade -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasGrade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade"/>
+        <rdfs:comment xml:lang="ru">случай контроля отнесён к классу годности</rdfs:comment>
+        <rdfs:label xml:lang="ru">hasGrade</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">причина устраняется действием</rdfs:comment>
+        <rdfs:label xml:lang="ru">mitigatedBy</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment"/>
+        <rdfs:comment xml:lang="ru">дефект возникает на оборудовании</rdfs:comment>
+        <rdfs:label xml:lang="ru">occursOn</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#requiresAction -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#requiresAction">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">класс годности требует действия</rdfs:comment>
+        <rdfs:label xml:lang="ru">requiresAction</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#areaPercent -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#areaPercent">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment xml:lang="ru">относительная площадь дефекта, %</rdfs:comment>
+        <rdfs:label xml:lang="ru">areaPercent</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#batchId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#batchId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="ru">batchId</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#riskIndex -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#riskIndex">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+        <rdfs:comment xml:lang="ru">индекс риска по нечёткой модели, 0..100</rdfs:comment>
+        <rdfs:label xml:lang="ru">riskIndex</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTemperature -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTemperature">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Скорректировать температуру нагрева заготовки</rdfs:comment>
+        <rdfs:label xml:lang="ru">AdjustTemperature</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTension -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTension">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Скорректировать межклетевое натяжение</rdfs:comment>
+        <rdfs:label xml:lang="ru">AdjustTension</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AllowBatch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AllowBatch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Допустить партию к отгрузке</rdfs:comment>
+        <rdfs:label xml:lang="ru">AllowBatch</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch">
+        <rdfs:comment xml:lang="ru">Партия металлопроката</rdfs:comment>
+        <rdfs:label xml:lang="ru">Batch</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#BilletQuality -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#BilletQuality">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#StrengthenControl"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Низкое качество исходной заготовки</rdfs:comment>
+        <rdfs:label xml:lang="ru">BilletQuality</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause">
+        <rdfs:comment xml:lang="ru">Причина возникновения дефекта</rdfs:comment>
+        <rdfs:label xml:lang="ru">Cause</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CleanCoolant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CleanCoolant">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Очистить и заменить СОЖ</rdfs:comment>
+        <rdfs:label xml:lang="ru">CleanCoolant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Conditional -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Conditional">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#requiresAction"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#StrengthenControl"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Условный брак</rdfs:comment>
+        <rdfs:label xml:lang="ru">Conditional</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantContamination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantContamination">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CleanCoolant"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Загрязнение смазочно-охлаждающей жидкости</rdfs:comment>
+        <rdfs:label xml:lang="ru">CoolantContamination</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantSystem -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantSystem">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment"/>
+        <rdfs:comment xml:lang="ru">Система подачи СОЖ</rdfs:comment>
+        <rdfs:label xml:lang="ru">CoolantSystem</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CorrectableCase -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CorrectableCase">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasGrade"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Conditional"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="ru">Случай контроля с устранимым риском</rdfs:comment>
+        <rdfs:label xml:lang="ru">CorrectableCase</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Crazing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Crazing">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TemperatureViolation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TensionViolation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollingStand"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Сетка трещин (crazing): мелкая разветвлённая сеть трещин</rdfs:comment>
+        <rdfs:label xml:lang="ru">Crazing</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CriticalCase -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CriticalCase">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasGrade"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Reject"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:comment xml:lang="ru">Случай контроля с критическим риском (брак)</rdfs:comment>
+        <rdfs:label xml:lang="ru">CriticalCase</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect">
+        <rdfs:comment xml:lang="ru">Дефект поверхности металлопроката</rdfs:comment>
+        <rdfs:label xml:lang="ru">Defect</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment">
+        <rdfs:comment xml:lang="ru">Оборудование прокатного стана</rdfs:comment>
+        <rdfs:label xml:lang="ru">Equipment</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Fit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Fit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#requiresAction"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AllowBatch"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Годен</rdfs:comment>
+        <rdfs:label xml:lang="ru">Fit</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade">
+        <rdfs:comment xml:lang="ru">Класс годности партии</rdfs:comment>
+        <rdfs:label xml:lang="ru">Grade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ImproveDescaling -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ImproveDescaling">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Усилить гидросбив окалины</rdfs:comment>
+        <rdfs:label xml:lang="ru">ImproveDescaling</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Inclusion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Inclusion">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#BilletQuality"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollWear"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollingStand"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Включение (inclusion): инородные частицы в теле металла</rdfs:comment>
+        <rdfs:label xml:lang="ru">Inclusion</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#IsolateBatch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#IsolateBatch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Отправить партию в изолятор, оформить акт о браке</rdfs:comment>
+        <rdfs:label xml:lang="ru">IsolateBatch</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Patch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Patch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantContamination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PoorDescaling"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantSystem"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Пятно (patches): локальное изменение цвета и структуры</rdfs:comment>
+        <rdfs:label xml:lang="ru">Patch</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PittedSurface -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PittedSurface">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#CoolantContamination"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PoorDescaling"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollingStand"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Рябизна (pitted surface): точечные углубления</rdfs:comment>
+        <rdfs:label xml:lang="ru">PittedSurface</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PoorDescaling -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PoorDescaling">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ImproveDescaling"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Недостаточная очистка поверхности от окалины</rdfs:comment>
+        <rdfs:label xml:lang="ru">PoorDescaling</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation">
+        <rdfs:comment xml:lang="ru">Рекомендуемое корректирующее действие</rdfs:comment>
+        <rdfs:label xml:lang="ru">Recommendation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReduceSpeed -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReduceSpeed">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Снизить скорость прокатки на 8-10 %</rdfs:comment>
+        <rdfs:label xml:lang="ru">ReduceSpeed</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReheatingFurnace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReheatingFurnace">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment"/>
+        <rdfs:comment xml:lang="ru">Печь повторного нагрева</rdfs:comment>
+        <rdfs:label xml:lang="ru">ReheatingFurnace</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Reject -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Reject">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#requiresAction"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#IsolateBatch"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Брак</rdfs:comment>
+        <rdfs:label xml:lang="ru">Reject</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReplaceRoll -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReplaceRoll">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Проверить и заменить валок</rdfs:comment>
+        <rdfs:label xml:lang="ru">ReplaceRoll</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Roll -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Roll">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment"/>
+        <rdfs:comment xml:lang="ru">Валок</rdfs:comment>
+        <rdfs:label xml:lang="ru">Roll</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollWear -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollWear">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReplaceRoll"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Износ или дефект бочки валка</rdfs:comment>
+        <rdfs:label xml:lang="ru">RollWear</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RolledInScale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RolledInScale">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PoorDescaling"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TemperatureViolation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#ReheatingFurnace"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Вкатанная окалина (rolled-in scale)</rdfs:comment>
+        <rdfs:label xml:lang="ru">RolledInScale</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollingStand -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollingStand">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Equipment"/>
+        <rdfs:comment xml:lang="ru">Прокатная клеть</rdfs:comment>
+        <rdfs:label xml:lang="ru">RollingStand</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Scratch -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Scratch">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Defect"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RollWear"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#hasCause"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TensionViolation"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#occursOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Roll"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Царапина (scratches): линейный след механического воздействия</rdfs:comment>
+        <rdfs:label xml:lang="ru">Scratch</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#StrengthenControl -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#StrengthenControl">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Recommendation"/>
+        <rdfs:comment xml:lang="ru">Усилить контроль партии (100 % визуальный контроль)</rdfs:comment>
+        <rdfs:label xml:lang="ru">StrengthenControl</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TemperatureViolation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TemperatureViolation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTemperature"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Нарушение температурного режима прокатки</rdfs:comment>
+        <rdfs:label xml:lang="ru">TemperatureViolation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TensionViolation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TensionViolation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Cause"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#mitigatedBy"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#AdjustTension"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="ru">Нарушение межклетевого натяжения</rdfs:comment>
+        <rdfs:label xml:lang="ru">TensionViolation</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase">
+        <rdfs:comment xml:lang="ru">Зафиксированный случай контроля поверхности</rdfs:comment>
+        <rdfs:label xml:lang="ru">TestCase</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch"/>
+        <batchId>B-2026-042</batchId>
+        <rdfs:label xml:lang="ru">Batch_42</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Crazing"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.9</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">78.4</riskIndex>
+        <rdfs:label xml:lang="ru">Case_001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Crazing"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.6</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">71.0</riskIndex>
+        <rdfs:label xml:lang="ru">Case_002</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_003 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_003">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Inclusion"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">4.1</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">66.2</riskIndex>
+        <rdfs:label xml:lang="ru">Case_003</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_004 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_004">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Scratch"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">9.8</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">62.5</riskIndex>
+        <rdfs:label xml:lang="ru">Case_004</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_005 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_005">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Patch"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.4</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">54.0</riskIndex>
+        <rdfs:label xml:lang="ru">Case_005</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_006 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_006">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PittedSurface"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">2.0</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">49.3</riskIndex>
+        <rdfs:label xml:lang="ru">Case_006</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_007 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_007">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RolledInScale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.1</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">44.1</riskIndex>
+        <rdfs:label xml:lang="ru">Case_007</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_008 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_008">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Scratch"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">5.2</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">42.0</riskIndex>
+        <rdfs:label xml:lang="ru">Case_008</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_009 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_009">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#RolledInScale"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.7</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">33.5</riskIndex>
+        <rdfs:label xml:lang="ru">Case_009</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_010 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_010">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Scratch"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">3.1</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">28.9</riskIndex>
+        <rdfs:label xml:lang="ru">Case_010</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_011 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_011">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#PittedSurface"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">1.6</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">31.2</riskIndex>
+        <rdfs:label xml:lang="ru">Case_011</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_012 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Case_012">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Patch"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#TestCase"/>
+        <affectsBatch rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Batch_42"/>
+        <hasGrade rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit"/>
+        <areaPercent rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.9</areaPercent>
+        <riskIndex rdf:datatype="http://www.w3.org/2001/XMLSchema#float">36.8</riskIndex>
+        <rdfs:label xml:lang="ru">Case_012</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Conditional">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Conditional"/>
+        <rdfs:label xml:lang="ru">Grade_Conditional</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Fit">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Fit"/>
+        <rdfs:label xml:lang="ru">Grade_Fit</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Grade_Reject">
+        <rdf:type rdf:resource="http://www.semanticweb.org/dk/ai-course/2026/defect-diagnostics#Reject"/>
+        <rdfs:label xml:lang="ru">Grade_Reject</rdfs:label>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

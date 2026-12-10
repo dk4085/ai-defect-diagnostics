@@ -1,0 +1,1441 @@
+file,class,S,K,E,N,G,severity,grade
+data/images/crazing/crazing_1.jpg,crazing,0.03,0.2938,1.0,0.0,0.3838,68.29,брак
+data/images/crazing/crazing_10.jpg,crazing,0.1875,0.2392,1.0,0.0,0.3227,57.53,условный брак
+data/images/crazing/crazing_100.jpg,crazing,0.175,0.2554,1.0,0.0,0.3434,66.52,брак
+data/images/crazing/crazing_101.jpg,crazing,0.04,0.3009,1.0,0.0,0.366,70.25,брак
+data/images/crazing/crazing_102.jpg,crazing,0.885,0.1904,3.1033,1.0,0.239,56.6,условный брак
+data/images/crazing/crazing_103.jpg,crazing,0.3125,0.2573,1.0,0.0,0.3462,58.91,условный брак
+data/images/crazing/crazing_104.jpg,crazing,1.7625,0.1954,2.2608,0.5,0.2347,63.94,брак
+data/images/crazing/crazing_105.jpg,crazing,0.09,0.2417,1.0,0.0,0.3205,60.17,брак
+data/images/crazing/crazing_106.jpg,crazing,0.715,0.1788,1.846,1.0,0.2225,59.51,условный брак
+data/images/crazing/crazing_107.jpg,crazing,0.175,0.239,1.3331,0.25,0.3157,59.31,условный брак
+data/images/crazing/crazing_108.jpg,crazing,0.125,0.2317,1.7186,0.25,0.2965,65.65,брак
+data/images/crazing/crazing_109.jpg,crazing,0.09,0.2406,1.0,0.0,0.325,64.73,брак
+data/images/crazing/crazing_11.jpg,crazing,0.1875,0.3157,1.6537,0.25,0.3903,71.32,брак
+data/images/crazing/crazing_110.jpg,crazing,0.415,0.1644,1.0,0.0,0.2287,58.31,условный брак
+data/images/crazing/crazing_111.jpg,crazing,0.4725,0.1787,1.0,0.0,0.2349,56.83,условный брак
+data/images/crazing/crazing_112.jpg,crazing,1.105,0.1786,1.4836,1.0,0.2297,56.69,условный брак
+data/images/crazing/crazing_113.jpg,crazing,0.1275,0.2639,1.0,0.0,0.342,65.19,брак
+data/images/crazing/crazing_114.jpg,crazing,0.4025,0.2674,1.5014,0.75,0.3332,63.47,брак
+data/images/crazing/crazing_115.jpg,crazing,0.18,0.2621,1.0,0.0,0.3323,66.77,брак
+data/images/crazing/crazing_116.jpg,crazing,0.4975,0.1624,1.5243,0.5,0.2275,56.22,условный брак
+data/images/crazing/crazing_117.jpg,crazing,0.045,0.2338,1.0,0.0,0.3482,61.67,брак
+data/images/crazing/crazing_118.jpg,crazing,0.0925,0.2756,1.0,0.0,0.3347,61.06,брак
+data/images/crazing/crazing_119.jpg,crazing,0.4425,0.2374,1.0,0.0,0.3003,65.99,брак
+data/images/crazing/crazing_12.jpg,crazing,0.31,0.3228,2.0058,0.25,0.3958,72.22,брак
+data/images/crazing/crazing_120.jpg,crazing,0.095,0.2806,1.0,0.0,0.361,63.7,брак
+data/images/crazing/crazing_121.jpg,crazing,0.6675,0.2106,1.5756,0.5,0.2722,60.21,брак
+data/images/crazing/crazing_122.jpg,crazing,0.185,0.2953,1.4356,0.25,0.3659,70.42,брак
+data/images/crazing/crazing_123.jpg,crazing,1.015,0.1891,1.989,1.25,0.2444,64.47,брак
+data/images/crazing/crazing_124.jpg,crazing,1.105,0.2946,2.0713,1.0,0.3531,75.14,брак
+data/images/crazing/crazing_125.jpg,crazing,0.99,0.1951,1.7754,1.0,0.2422,63.67,брак
+data/images/crazing/crazing_126.jpg,crazing,0.8325,0.3167,2.061,0.75,0.3903,83.66,брак
+data/images/crazing/crazing_127.jpg,crazing,1.1275,0.2396,2.7755,1.5,0.2942,69.2,брак
+data/images/crazing/crazing_128.jpg,crazing,0.5825,0.2616,2.89,0.75,0.3149,67.75,брак
+data/images/crazing/crazing_129.jpg,crazing,0.23,0.2149,1.0,0.0,0.2845,55.39,условный брак
+data/images/crazing/crazing_13.jpg,crazing,0.1425,0.3108,1.6463,0.25,0.4062,73.67,брак
+data/images/crazing/crazing_130.jpg,crazing,0.0925,0.2403,1.0,0.0,0.326,66.18,брак
+data/images/crazing/crazing_131.jpg,crazing,0.53,0.279,2.5794,0.75,0.3461,70.94,брак
+data/images/crazing/crazing_132.jpg,crazing,0.0,0.0,1.0,0.0,0.3492,47.99,условный брак
+data/images/crazing/crazing_133.jpg,crazing,0.3825,0.2685,1.5282,0.25,0.3429,63.26,брак
+data/images/crazing/crazing_134.jpg,crazing,0.0675,0.2574,1.0,0.0,0.3416,65.83,брак
+data/images/crazing/crazing_135.jpg,crazing,0.41,0.2692,2.1847,0.5,0.3459,72.0,брак
+data/images/crazing/crazing_136.jpg,crazing,1.04,0.2427,1.8569,0.5,0.2908,67.93,брак
+data/images/crazing/crazing_137.jpg,crazing,0.59,0.2788,3.0008,0.5,0.3325,68.5,брак
+data/images/crazing/crazing_138.jpg,crazing,0.3925,0.2664,3.1143,0.5,0.3226,70.73,брак
+data/images/crazing/crazing_139.jpg,crazing,0.36,0.265,2.1077,0.5,0.312,67.19,брак
+data/images/crazing/crazing_14.jpg,crazing,0.06,0.2674,1.0,0.0,0.3436,64.66,брак
+data/images/crazing/crazing_140.jpg,crazing,0.385,0.1854,1.212,0.25,0.2361,59.75,условный брак
+data/images/crazing/crazing_141.jpg,crazing,0.0725,0.231,1.0,0.0,0.3167,61.58,брак
+data/images/crazing/crazing_142.jpg,crazing,0.1925,0.192,1.0,0.0,0.2609,58.93,условный брак
+data/images/crazing/crazing_143.jpg,crazing,0.72,0.2755,1.5381,1.0,0.3403,69.92,брак
+data/images/crazing/crazing_144.jpg,crazing,0.5825,0.2879,1.7747,1.0,0.3451,71.83,брак
+data/images/crazing/crazing_145.jpg,crazing,0.2625,0.2617,1.7058,0.25,0.3332,68.35,брак
+data/images/crazing/crazing_146.jpg,crazing,0.3175,0.261,1.7623,0.25,0.3438,60.8,брак
+data/images/crazing/crazing_147.jpg,crazing,0.475,0.2693,2.0141,0.5,0.3513,67.81,брак
+data/images/crazing/crazing_148.jpg,crazing,1.08,0.2987,1.9399,1.25,0.3656,72.75,брак
+data/images/crazing/crazing_149.jpg,crazing,1.3175,0.314,1.7153,1.25,0.3818,73.75,брак
+data/images/crazing/crazing_15.jpg,crazing,0.03,0.3276,1.0,0.0,0.3657,66.6,брак
+data/images/crazing/crazing_150.jpg,crazing,0.2525,0.2967,1.0,0.0,0.3555,72.28,брак
+data/images/crazing/crazing_151.jpg,crazing,0.5325,0.1608,1.9841,0.25,0.1944,51.64,условный брак
+data/images/crazing/crazing_152.jpg,crazing,1.6425,0.2789,1.4136,0.75,0.315,73.83,брак
+data/images/crazing/crazing_153.jpg,crazing,0.6375,0.2594,1.0795,0.25,0.2909,56.26,условный брак
+data/images/crazing/crazing_154.jpg,crazing,0.8175,0.2617,2.924,1.25,0.3132,70.4,брак
+data/images/crazing/crazing_155.jpg,crazing,0.455,0.3097,2.5915,0.5,0.3729,74.08,брак
+data/images/crazing/crazing_156.jpg,crazing,1.0775,0.2966,3.2549,1.75,0.3638,81.19,брак
+data/images/crazing/crazing_157.jpg,crazing,1.1625,0.291,2.3074,1.75,0.3809,80.33,брак
+data/images/crazing/crazing_158.jpg,crazing,0.1475,0.3039,1.0,0.0,0.3766,70.65,брак
+data/images/crazing/crazing_159.jpg,crazing,0.2125,0.3137,1.7868,0.25,0.3716,68.96,брак
+data/images/crazing/crazing_16.jpg,crazing,0.2875,0.3243,1.4938,0.25,0.3617,67.99,брак
+data/images/crazing/crazing_160.jpg,crazing,0.0675,0.2603,1.0,0.0,0.3593,67.73,брак
+data/images/crazing/crazing_161.jpg,crazing,0.265,0.2945,1.6245,0.25,0.3569,67.67,брак
+data/images/crazing/crazing_162.jpg,crazing,0.0525,0.2809,1.0,0.0,0.3671,60.54,брак
+data/images/crazing/crazing_163.jpg,crazing,0.0525,0.2955,1.0,0.0,0.3626,61.56,брак
+data/images/crazing/crazing_164.jpg,crazing,0.2875,0.3144,1.9579,0.25,0.3764,67.56,брак
+data/images/crazing/crazing_165.jpg,crazing,0.215,0.2727,1.0,0.0,0.3563,67.1,брак
+data/images/crazing/crazing_166.jpg,crazing,0.2425,0.1856,1.186,0.25,0.2297,56.07,условный брак
+data/images/crazing/crazing_167.jpg,crazing,0.015,0.2886,1.0,0.0,0.3674,68.68,брак
+data/images/crazing/crazing_168.jpg,crazing,0.2275,0.3105,1.2023,0.25,0.3709,67.12,брак
+data/images/crazing/crazing_169.jpg,crazing,0.24,0.3308,1.7277,0.25,0.3758,71.95,брак
+data/images/crazing/crazing_17.jpg,crazing,0.0,0.0,1.0,0.0,0.3768,55.31,условный брак
+data/images/crazing/crazing_170.jpg,crazing,0.125,0.2953,1.0,0.0,0.3757,65.73,брак
+data/images/crazing/crazing_171.jpg,crazing,0.2075,0.1538,1.0,0.0,0.1971,52.91,условный брак
+data/images/crazing/crazing_172.jpg,crazing,0.1075,0.2059,1.0,0.0,0.2578,53.83,условный брак
+data/images/crazing/crazing_173.jpg,crazing,0.0525,0.1823,1.0,0.0,0.2338,52.51,условный брак
+data/images/crazing/crazing_174.jpg,crazing,0.045,0.2106,1.0,0.0,0.2743,55.88,условный брак
+data/images/crazing/crazing_175.jpg,crazing,0.2,0.3093,1.6648,0.25,0.3744,65.19,брак
+data/images/crazing/crazing_176.jpg,crazing,0.045,0.1816,1.0,0.0,0.2631,57.4,условный брак
+data/images/crazing/crazing_177.jpg,crazing,0.2425,0.295,1.0,0.0,0.3791,65.56,брак
+data/images/crazing/crazing_178.jpg,crazing,0.2825,0.3347,2.4081,0.5,0.4024,75.2,брак
+data/images/crazing/crazing_179.jpg,crazing,0.2425,0.2942,2.3026,0.25,0.3914,73.7,брак
+data/images/crazing/crazing_18.jpg,crazing,0.235,0.3336,1.6357,0.25,0.3661,72.49,брак
+data/images/crazing/crazing_180.jpg,crazing,0.25,0.2735,1.0,0.0,0.3621,68.21,брак
+data/images/crazing/crazing_181.jpg,crazing,0.255,0.2709,1.0,0.0,0.3286,63.28,брак
+data/images/crazing/crazing_182.jpg,crazing,0.03,0.2177,1.0,0.0,0.2543,54.95,условный брак
+data/images/crazing/crazing_183.jpg,crazing,0.0525,0.2154,1.0,0.0,0.2548,56.31,условный брак
+data/images/crazing/crazing_184.jpg,crazing,0.165,0.274,1.2355,0.25,0.3264,57.93,условный брак
+data/images/crazing/crazing_185.jpg,crazing,0.115,0.302,1.0,0.0,0.3924,62.35,брак
+data/images/crazing/crazing_186.jpg,crazing,0.1575,0.3145,1.0,0.0,0.3962,63.75,брак
+data/images/crazing/crazing_187.jpg,crazing,0.45,0.2512,1.2864,0.25,0.327,60.52,брак
+data/images/crazing/crazing_188.jpg,crazing,0.185,0.3139,1.0,0.0,0.4107,70.88,брак
+data/images/crazing/crazing_189.jpg,crazing,0.1325,0.3315,1.0,0.0,0.4023,66.35,брак
+data/images/crazing/crazing_19.jpg,crazing,0.015,0.1574,1.0,0.0,0.2159,50.23,условный брак
+data/images/crazing/crazing_190.jpg,crazing,0.0775,0.3165,1.0,0.0,0.4347,74.32,брак
+data/images/crazing/crazing_191.jpg,crazing,0.1975,0.3147,1.0,0.0,0.4304,67.93,брак
+data/images/crazing/crazing_192.jpg,crazing,0.19,0.3163,1.0,0.0,0.4267,72.36,брак
+data/images/crazing/crazing_193.jpg,crazing,0.29,0.2345,2.7921,0.25,0.2941,61.37,брак
+data/images/crazing/crazing_194.jpg,crazing,0.215,0.2254,1.0,0.0,0.2921,58.67,условный брак
+data/images/crazing/crazing_195.jpg,crazing,0.1925,0.1961,1.0,0.0,0.2589,52.5,условный брак
+data/images/crazing/crazing_196.jpg,crazing,0.105,0.3069,1.0,0.0,0.4118,67.39,брак
+data/images/crazing/crazing_197.jpg,crazing,0.12,0.3127,1.0,0.0,0.4259,72.42,брак
+data/images/crazing/crazing_198.jpg,crazing,0.46,0.3479,2.6165,0.5,0.412,69.82,брак
+data/images/crazing/crazing_199.jpg,crazing,0.3025,0.3358,2.3555,0.25,0.4021,76.21,брак
+data/images/crazing/crazing_2.jpg,crazing,0.06,0.2878,1.0,0.0,0.4004,68.68,брак
+data/images/crazing/crazing_20.jpg,crazing,0.4025,0.2676,1.462,0.25,0.3256,63.12,брак
+data/images/crazing/crazing_200.jpg,crazing,0.4425,0.3612,2.997,0.5,0.4086,72.42,брак
+data/images/crazing/crazing_201.jpg,crazing,0.1925,0.3056,3.2699,0.25,0.4079,75.2,брак
+data/images/crazing/crazing_202.jpg,crazing,0.13,0.3174,1.0,0.0,0.4228,67.18,брак
+data/images/crazing/crazing_203.jpg,crazing,0.0875,0.3012,1.0,0.0,0.4074,69.36,брак
+data/images/crazing/crazing_204.jpg,crazing,0.1925,0.2104,1.6294,0.25,0.2641,59.48,условный брак
+data/images/crazing/crazing_205.jpg,crazing,0.24,0.2326,1.5801,0.25,0.3245,70.05,брак
+data/images/crazing/crazing_206.jpg,crazing,0.07,0.3376,1.0,0.0,0.3895,68.58,брак
+data/images/crazing/crazing_207.jpg,crazing,0.6625,0.3423,1.2459,0.25,0.3832,68.14,брак
+data/images/crazing/crazing_208.jpg,crazing,0.1125,0.2906,1.0,0.0,0.3888,68.12,брак
+data/images/crazing/crazing_209.jpg,crazing,0.1675,0.2835,1.9555,0.25,0.3834,70.72,брак
+data/images/crazing/crazing_21.jpg,crazing,0.27,0.2964,2.0895,0.25,0.3894,76.78,брак
+data/images/crazing/crazing_210.jpg,crazing,0.3025,0.2139,1.0,0.0,0.2615,60.91,брак
+data/images/crazing/crazing_211.jpg,crazing,0.27,0.2471,5.0657,0.25,0.2721,71.25,брак
+data/images/crazing/crazing_212.jpg,crazing,0.185,0.2906,1.0,0.0,0.4002,74.04,брак
+data/images/crazing/crazing_213.jpg,crazing,0.1775,0.214,1.0,0.0,0.2623,52.53,условный брак
+data/images/crazing/crazing_214.jpg,crazing,0.0975,0.301,1.0,0.0,0.4028,65.89,брак
+data/images/crazing/crazing_215.jpg,crazing,0.155,0.3057,1.0,0.0,0.3896,64.56,брак
+data/images/crazing/crazing_216.jpg,crazing,0.385,0.3354,2.7142,0.25,0.4063,73.95,брак
+data/images/crazing/crazing_217.jpg,crazing,0.09,0.3585,4.2279,0.25,0.3864,73.15,брак
+data/images/crazing/crazing_218.jpg,crazing,0.1175,0.2077,1.0,0.0,0.2655,59.54,условный брак
+data/images/crazing/crazing_219.jpg,crazing,0.0225,0.214,1.0,0.0,0.256,55.65,условный брак
+data/images/crazing/crazing_22.jpg,crazing,0.1275,0.2892,1.0,0.0,0.3755,60.79,брак
+data/images/crazing/crazing_220.jpg,crazing,0.1475,0.3211,1.0,0.0,0.4062,65.46,брак
+data/images/crazing/crazing_221.jpg,crazing,0.26,0.3256,1.9137,0.25,0.4068,74.09,брак
+data/images/crazing/crazing_222.jpg,crazing,0.215,0.3169,1.4737,0.25,0.4015,74.63,брак
+data/images/crazing/crazing_223.jpg,crazing,0.1875,0.1922,1.0,0.0,0.226,62.35,брак
+data/images/crazing/crazing_224.jpg,crazing,0.085,0.2957,1.0,0.0,0.4278,79.82,брак
+data/images/crazing/crazing_225.jpg,crazing,0.11,0.2941,1.0,0.0,0.4164,69.81,брак
+data/images/crazing/crazing_226.jpg,crazing,0.0,0.0,1.0,0.0,0.4169,50.08,условный брак
+data/images/crazing/crazing_227.jpg,crazing,0.0675,0.3263,1.0,0.0,0.4176,61.03,брак
+data/images/crazing/crazing_228.jpg,crazing,0.0825,0.325,1.0,0.0,0.4119,70.61,брак
+data/images/crazing/crazing_229.jpg,crazing,0.455,0.3541,1.5306,0.25,0.429,70.54,брак
+data/images/crazing/crazing_23.jpg,crazing,0.4925,0.24,2.3314,0.25,0.3009,63.51,брак
+data/images/crazing/crazing_230.jpg,crazing,0.3425,0.1845,1.0,0.0,0.2176,51.52,условный брак
+data/images/crazing/crazing_231.jpg,crazing,0.605,0.3292,2.1243,0.75,0.4012,75.18,брак
+data/images/crazing/crazing_232.jpg,crazing,0.645,0.3311,2.0427,0.75,0.3919,79.58,брак
+data/images/crazing/crazing_233.jpg,crazing,0.34,0.3291,2.1164,0.25,0.4196,74.32,брак
+data/images/crazing/crazing_234.jpg,crazing,0.1275,0.2938,1.0,0.0,0.3806,66.53,брак
+data/images/crazing/crazing_235.jpg,crazing,0.215,0.2705,1.0368,0.25,0.3112,59.23,условный брак
+data/images/crazing/crazing_236.jpg,crazing,0.765,0.3857,2.6097,0.75,0.4511,73.26,брак
+data/images/crazing/crazing_237.jpg,crazing,0.4975,0.3778,2.5615,0.5,0.4374,76.16,брак
+data/images/crazing/crazing_238.jpg,crazing,0.41,0.3211,1.2143,0.25,0.3614,69.13,брак
+data/images/crazing/crazing_239.jpg,crazing,0.2775,0.3519,3.0319,0.5,0.4346,84.48,брак
+data/images/crazing/crazing_24.jpg,crazing,0.145,0.3034,1.0,0.0,0.3698,67.61,брак
+data/images/crazing/crazing_240.jpg,crazing,0.2075,0.3614,1.0,0.0,0.4367,75.51,брак
+data/images/crazing/crazing_25.jpg,crazing,0.2,0.2637,1.8475,0.25,0.3839,66.77,брак
+data/images/crazing/crazing_26.jpg,crazing,0.1175,0.2771,1.0,0.0,0.3942,62.33,брак
+data/images/crazing/crazing_27.jpg,crazing,0.305,0.307,1.0,0.0,0.3681,63.73,брак
+data/images/crazing/crazing_28.jpg,crazing,0.4625,0.224,1.8434,0.25,0.2661,58.45,условный брак
+data/images/crazing/crazing_29.jpg,crazing,0.2475,0.2028,1.0,0.0,0.2531,64.97,брак
+data/images/crazing/crazing_3.jpg,crazing,0.045,0.2369,1.0,0.0,0.3082,57.15,условный брак
+data/images/crazing/crazing_30.jpg,crazing,0.285,0.3122,4.2792,0.25,0.3685,79.52,брак
+data/images/crazing/crazing_31.jpg,crazing,0.2475,0.3238,3.2222,0.25,0.3959,71.97,брак
+data/images/crazing/crazing_32.jpg,crazing,0.14,0.2357,1.0,0.0,0.3034,64.11,брак
+data/images/crazing/crazing_33.jpg,crazing,0.09,0.3112,1.0,0.0,0.4122,70.45,брак
+data/images/crazing/crazing_34.jpg,crazing,0.2575,0.2204,1.5626,0.25,0.3062,61.48,брак
+data/images/crazing/crazing_35.jpg,crazing,0.3675,0.2548,3.2732,0.5,0.3241,69.48,брак
+data/images/crazing/crazing_36.jpg,crazing,0.395,0.2378,1.6285,0.75,0.3143,62.57,брак
+data/images/crazing/crazing_37.jpg,crazing,0.305,0.2593,1.0,0.0,0.2867,62.83,брак
+data/images/crazing/crazing_38.jpg,crazing,0.1975,0.2403,1.0,0.0,0.2956,58.52,условный брак
+data/images/crazing/crazing_39.jpg,crazing,0.4225,0.2464,2.4678,0.75,0.2997,61.96,брак
+data/images/crazing/crazing_4.jpg,crazing,0.045,0.2937,1.0,0.0,0.3916,62.41,брак
+data/images/crazing/crazing_40.jpg,crazing,0.15,0.2928,1.0,0.0,0.3812,67.9,брак
+data/images/crazing/crazing_41.jpg,crazing,0.03,0.3047,1.0,0.0,0.436,74.76,брак
+data/images/crazing/crazing_42.jpg,crazing,0.085,0.3059,1.0,0.0,0.4077,69.28,брак
+data/images/crazing/crazing_43.jpg,crazing,0.18,0.2089,1.0,0.0,0.2675,56.85,условный брак
+data/images/crazing/crazing_44.jpg,crazing,0.685,0.2135,1.5934,1.0,0.2673,64.05,брак
+data/images/crazing/crazing_45.jpg,crazing,0.7875,0.224,1.5362,0.75,0.2816,68.86,брак
+data/images/crazing/crazing_46.jpg,crazing,0.045,0.2852,1.0,0.0,0.4364,68.44,брак
+data/images/crazing/crazing_47.jpg,crazing,0.0375,0.2887,1.0,0.0,0.3976,65.94,брак
+data/images/crazing/crazing_48.jpg,crazing,0.045,0.3256,1.0,0.0,0.4438,73.89,брак
+data/images/crazing/crazing_49.jpg,crazing,0.1875,0.3428,2.0069,0.25,0.4348,75.39,брак
+data/images/crazing/crazing_5.jpg,crazing,0.2625,0.3183,2.0191,0.25,0.4055,78.89,брак
+data/images/crazing/crazing_50.jpg,crazing,0.0975,0.346,1.0,0.0,0.4489,71.29,брак
+data/images/crazing/crazing_51.jpg,crazing,0.105,0.2158,1.0,0.0,0.2798,53.21,условный брак
+data/images/crazing/crazing_52.jpg,crazing,0.0,0.0,1.0,0.0,0.2675,41.56,условный брак
+data/images/crazing/crazing_53.jpg,crazing,0.4,0.1537,1.0,0.0,0.1887,57.75,условный брак
+data/images/crazing/crazing_54.jpg,crazing,0.06,0.1782,1.0,0.0,0.2715,62.67,брак
+data/images/crazing/crazing_55.jpg,crazing,0.8425,0.2487,2.2948,0.75,0.2798,65.91,брак
+data/images/crazing/crazing_56.jpg,crazing,1.2175,0.2851,1.8438,0.75,0.339,69.87,брак
+data/images/crazing/crazing_57.jpg,crazing,0.32,0.2142,1.0,0.0,0.2732,64.09,брак
+data/images/crazing/crazing_58.jpg,crazing,1.0275,0.3322,1.7303,1.5,0.4092,73.63,брак
+data/images/crazing/crazing_59.jpg,crazing,0.4,0.217,2.0951,0.5,0.2684,58.65,условный брак
+data/images/crazing/crazing_6.jpg,crazing,0.3975,0.332,2.2183,0.5,0.4113,77.46,брак
+data/images/crazing/crazing_60.jpg,crazing,0.47,0.2268,2.552,0.25,0.2879,62.74,брак
+data/images/crazing/crazing_61.jpg,crazing,0.1275,0.2302,4.1576,0.25,0.3212,69.09,брак
+data/images/crazing/crazing_62.jpg,crazing,0.0875,0.3731,1.0,0.0,0.4297,71.15,брак
+data/images/crazing/crazing_63.jpg,crazing,0.215,0.2514,2.1319,0.25,0.279,64.7,брак
+data/images/crazing/crazing_64.jpg,crazing,0.5175,0.1935,2.446,0.5,0.2677,67.86,брак
+data/images/crazing/crazing_65.jpg,crazing,0.045,0.2888,1.0,0.0,0.3813,67.11,брак
+data/images/crazing/crazing_66.jpg,crazing,0.4475,0.1996,1.8709,0.5,0.2609,63.19,брак
+data/images/crazing/crazing_67.jpg,crazing,0.155,0.2013,2.8721,0.5,0.2762,54.89,условный брак
+data/images/crazing/crazing_68.jpg,crazing,0.53,0.216,3.3076,0.25,0.282,65.24,брак
+data/images/crazing/crazing_69.jpg,crazing,0.0825,0.2822,1.0,0.0,0.3835,63.28,брак
+data/images/crazing/crazing_7.jpg,crazing,0.155,0.3436,2.039,0.25,0.4229,68.83,брак
+data/images/crazing/crazing_70.jpg,crazing,0.105,0.2983,1.0,0.0,0.3904,64.32,брак
+data/images/crazing/crazing_71.jpg,crazing,0.2975,0.3067,2.1926,0.5,0.4164,72.03,брак
+data/images/crazing/crazing_72.jpg,crazing,0.1425,0.1837,1.0,0.0,0.2259,57.51,условный брак
+data/images/crazing/crazing_73.jpg,crazing,0.44,0.2194,2.8441,0.5,0.2658,58.77,условный брак
+data/images/crazing/crazing_74.jpg,crazing,0.6375,0.2041,2.4224,1.0,0.2532,63.67,брак
+data/images/crazing/crazing_75.jpg,crazing,0.34,0.2059,1.2306,0.25,0.2602,56.49,условный брак
+data/images/crazing/crazing_76.jpg,crazing,0.415,0.2049,3.1037,0.5,0.2532,61.96,брак
+data/images/crazing/crazing_77.jpg,crazing,0.2375,0.2054,1.9708,0.25,0.2357,62.59,брак
+data/images/crazing/crazing_78.jpg,crazing,0.6075,0.2914,4.3102,0.75,0.3593,79.11,брак
+data/images/crazing/crazing_79.jpg,crazing,0.125,0.2706,1.0,0.0,0.3521,69.91,брак
+data/images/crazing/crazing_8.jpg,crazing,0.0225,0.233,1.0,0.0,0.288,58.51,условный брак
+data/images/crazing/crazing_80.jpg,crazing,0.2975,0.203,1.3091,0.25,0.2525,55.17,условный брак
+data/images/crazing/crazing_81.jpg,crazing,0.0225,0.3016,1.0,0.0,0.4176,67.38,брак
+data/images/crazing/crazing_82.jpg,crazing,0.3025,0.2045,1.2812,0.25,0.2635,59.52,условный брак
+data/images/crazing/crazing_83.jpg,crazing,0.24,0.3585,1.645,0.25,0.4365,74.41,брак
+data/images/crazing/crazing_84.jpg,crazing,0.0675,0.3235,1.0,0.0,0.4169,65.09,брак
+data/images/crazing/crazing_85.jpg,crazing,1.05,0.231,2.0057,0.5,0.262,64.42,брак
+data/images/crazing/crazing_86.jpg,crazing,0.465,0.348,1.6568,0.25,0.4023,74.74,брак
+data/images/crazing/crazing_87.jpg,crazing,1.385,0.221,2.1853,1.5,0.2726,78.17,брак
+data/images/crazing/crazing_88.jpg,crazing,0.18,0.2756,2.8879,0.25,0.3725,78.62,брак
+data/images/crazing/crazing_89.jpg,crazing,0.185,0.1655,1.0,0.0,0.2013,48.39,условный брак
+data/images/crazing/crazing_9.jpg,crazing,0.16,0.276,1.0,0.0,0.3618,64.27,брак
+data/images/crazing/crazing_90.jpg,crazing,0.15,0.2026,1.0,0.0,0.243,49.8,условный брак
+data/images/crazing/crazing_91.jpg,crazing,0.0,0.0,1.0,0.0,0.3895,51.12,условный брак
+data/images/crazing/crazing_92.jpg,crazing,0.8575,0.336,3.0469,1.0,0.4107,80.82,брак
+data/images/crazing/crazing_93.jpg,crazing,0.2225,0.3008,1.0,0.0,0.3674,71.87,брак
+data/images/crazing/crazing_94.jpg,crazing,0.7125,0.1927,1.56,0.5,0.2442,56.46,условный брак
+data/images/crazing/crazing_95.jpg,crazing,0.2325,0.2929,1.0,0.0,0.3402,62.64,брак
+data/images/crazing/crazing_96.jpg,crazing,0.3,0.2999,1.0,0.0,0.3775,59.15,условный брак
+data/images/crazing/crazing_97.jpg,crazing,1.3,0.3314,1.6941,1.25,0.3986,77.27,брак
+data/images/crazing/crazing_98.jpg,crazing,1.6475,0.316,2.1604,1.75,0.3772,75.15,брак
+data/images/crazing/crazing_99.jpg,crazing,0.76,0.1908,1.7462,0.25,0.24,56.85,условный брак
+data/images/inclusion/inclusion_1.jpg,inclusion,3.4175,0.1037,3.7866,1.75,0.0655,51.01,условный брак
+data/images/inclusion/inclusion_10.jpg,inclusion,2.7375,0.1116,3.4545,1.25,0.0648,50.57,условный брак
+data/images/inclusion/inclusion_100.jpg,inclusion,4.56,0.0614,7.8458,2.0,0.0644,58.66,условный брак
+data/images/inclusion/inclusion_101.jpg,inclusion,5.5625,0.0593,10.0571,3.0,0.059,69.8,брак
+data/images/inclusion/inclusion_102.jpg,inclusion,2.5675,0.0631,6.11,0.75,0.0673,61.79,брак
+data/images/inclusion/inclusion_103.jpg,inclusion,7.0125,0.0483,5.2421,3.25,0.0488,62.77,брак
+data/images/inclusion/inclusion_104.jpg,inclusion,2.6175,0.0626,5.8839,1.75,0.0672,51.1,условный брак
+data/images/inclusion/inclusion_105.jpg,inclusion,2.4775,0.0596,5.418,2.0,0.0641,61.72,брак
+data/images/inclusion/inclusion_106.jpg,inclusion,2.8925,0.0473,3.3397,2.0,0.0463,60.69,брак
+data/images/inclusion/inclusion_107.jpg,inclusion,2.8725,0.0801,3.5876,1.75,0.0868,47.94,условный брак
+data/images/inclusion/inclusion_108.jpg,inclusion,2.4875,0.0409,3.79,2.25,0.0373,47.47,условный брак
+data/images/inclusion/inclusion_109.jpg,inclusion,5.5475,0.0431,7.9784,2.0,0.0365,67.64,брак
+data/images/inclusion/inclusion_11.jpg,inclusion,6.1125,0.0337,3.6437,1.75,0.0307,63.09,брак
+data/images/inclusion/inclusion_110.jpg,inclusion,3.1725,0.0534,3.7916,2.25,0.0459,47.85,условный брак
+data/images/inclusion/inclusion_111.jpg,inclusion,5.9375,0.0546,5.2836,2.25,0.0487,61.84,брак
+data/images/inclusion/inclusion_112.jpg,inclusion,5.6725,0.0402,9.3947,2.0,0.0334,72.75,брак
+data/images/inclusion/inclusion_113.jpg,inclusion,6.6325,0.0602,4.8877,3.0,0.0533,67.96,брак
+data/images/inclusion/inclusion_114.jpg,inclusion,7.7375,0.0619,3.5414,2.25,0.0563,62.73,брак
+data/images/inclusion/inclusion_115.jpg,inclusion,5.2875,0.0719,6.9059,3.5,0.0638,69.3,брак
+data/images/inclusion/inclusion_116.jpg,inclusion,2.3575,0.0847,4.5776,1.25,0.0674,45.96,условный брак
+data/images/inclusion/inclusion_117.jpg,inclusion,5.255,0.0675,4.9397,2.25,0.0639,60.67,брак
+data/images/inclusion/inclusion_118.jpg,inclusion,3.4125,0.0761,5.997,2.0,0.0653,57.98,условный брак
+data/images/inclusion/inclusion_119.jpg,inclusion,2.1525,0.088,4.6686,2.0,0.0715,54.41,условный брак
+data/images/inclusion/inclusion_12.jpg,inclusion,6.6925,0.0544,4.352,3.75,0.0513,64.5,брак
+data/images/inclusion/inclusion_120.jpg,inclusion,4.59,0.0878,4.1699,3.25,0.0788,64.32,брак
+data/images/inclusion/inclusion_121.jpg,inclusion,0.8875,0.0978,2.5139,1.0,0.0796,47.37,условный брак
+data/images/inclusion/inclusion_122.jpg,inclusion,6.1575,0.0975,6.7515,3.25,0.0926,74.46,брак
+data/images/inclusion/inclusion_123.jpg,inclusion,4.945,0.0882,5.1375,2.25,0.0804,64.52,брак
+data/images/inclusion/inclusion_124.jpg,inclusion,4.6825,0.0897,4.6499,2.75,0.0816,62.94,брак
+data/images/inclusion/inclusion_125.jpg,inclusion,2.0225,0.0711,5.8716,1.25,0.0659,52.89,условный брак
+data/images/inclusion/inclusion_126.jpg,inclusion,1.06,0.0734,5.7468,0.75,0.0603,45.66,условный брак
+data/images/inclusion/inclusion_127.jpg,inclusion,2.495,0.0473,5.1112,1.0,0.0416,50.56,условный брак
+data/images/inclusion/inclusion_128.jpg,inclusion,3.69,0.0415,6.2334,1.5,0.0369,55.5,условный брак
+data/images/inclusion/inclusion_129.jpg,inclusion,5.0175,0.0356,5.2446,3.0,0.0299,68.77,брак
+data/images/inclusion/inclusion_13.jpg,inclusion,8.1625,0.0569,11.8972,2.25,0.0504,86.28,брак
+data/images/inclusion/inclusion_130.jpg,inclusion,3.5275,0.0914,4.6501,2.0,0.0744,58.93,условный брак
+data/images/inclusion/inclusion_131.jpg,inclusion,4.0325,0.0303,7.6311,1.75,0.0295,56.77,условный брак
+data/images/inclusion/inclusion_132.jpg,inclusion,2.85,0.06,4.4174,2.0,0.0596,48.34,условный брак
+data/images/inclusion/inclusion_133.jpg,inclusion,0.9975,0.0436,2.3756,1.0,0.0416,43.49,условный брак
+data/images/inclusion/inclusion_134.jpg,inclusion,0.8925,0.0626,2.1326,0.75,0.0681,40.56,условный брак
+data/images/inclusion/inclusion_135.jpg,inclusion,1.1475,0.0672,4.2233,1.0,0.0688,47.93,условный брак
+data/images/inclusion/inclusion_136.jpg,inclusion,1.1775,0.0772,3.3744,1.0,0.0584,37.04,годен
+data/images/inclusion/inclusion_137.jpg,inclusion,0.68,0.1027,3.8954,0.5,0.0707,48.16,условный брак
+data/images/inclusion/inclusion_138.jpg,inclusion,0.7425,0.0607,5.5578,0.75,0.0474,47.8,условный брак
+data/images/inclusion/inclusion_139.jpg,inclusion,2.2175,0.0676,4.4945,2.0,0.0466,46.53,условный брак
+data/images/inclusion/inclusion_14.jpg,inclusion,5.01,0.037,3.4831,2.0,0.0365,52.12,условный брак
+data/images/inclusion/inclusion_140.jpg,inclusion,3.08,0.0723,3.325,2.25,0.0568,52.98,условный брак
+data/images/inclusion/inclusion_141.jpg,inclusion,2.7475,0.0833,2.7567,2.0,0.0622,50.06,условный брак
+data/images/inclusion/inclusion_142.jpg,inclusion,0.965,0.0567,3.8619,1.0,0.0443,41.72,условный брак
+data/images/inclusion/inclusion_143.jpg,inclusion,2.6275,0.0688,2.8806,1.5,0.0385,46.15,условный брак
+data/images/inclusion/inclusion_144.jpg,inclusion,2.12,0.0784,4.0214,1.25,0.0426,46.9,условный брак
+data/images/inclusion/inclusion_145.jpg,inclusion,8.3275,0.0575,4.0294,1.0,0.0463,63.51,брак
+data/images/inclusion/inclusion_146.jpg,inclusion,7.165,0.0698,8.7506,2.0,0.0546,80.47,брак
+data/images/inclusion/inclusion_147.jpg,inclusion,7.17,0.0699,8.1596,2.0,0.0534,62.88,брак
+data/images/inclusion/inclusion_148.jpg,inclusion,4.4,0.0792,8.4747,0.75,0.0613,63.17,брак
+data/images/inclusion/inclusion_149.jpg,inclusion,1.5825,0.09,5.1128,0.5,0.0645,49.48,условный брак
+data/images/inclusion/inclusion_15.jpg,inclusion,8.8375,0.0664,4.3402,3.75,0.0606,74.61,брак
+data/images/inclusion/inclusion_150.jpg,inclusion,2.5825,0.0865,5.1642,1.75,0.08,54.01,условный брак
+data/images/inclusion/inclusion_151.jpg,inclusion,5.2075,0.095,6.554,3.25,0.0898,63.57,брак
+data/images/inclusion/inclusion_152.jpg,inclusion,7.94,0.0862,6.8078,3.5,0.0778,79.34,брак
+data/images/inclusion/inclusion_153.jpg,inclusion,5.3,0.0861,3.5358,3.0,0.0709,68.58,брак
+data/images/inclusion/inclusion_154.jpg,inclusion,4.185,0.0912,4.8237,1.5,0.075,52.1,условный брак
+data/images/inclusion/inclusion_155.jpg,inclusion,1.8275,0.0684,2.9391,1.5,0.0619,49.26,условный брак
+data/images/inclusion/inclusion_156.jpg,inclusion,6.7275,0.0528,6.0446,2.75,0.0412,66.23,брак
+data/images/inclusion/inclusion_157.jpg,inclusion,0.99,0.0628,3.743,1.0,0.0587,43.48,условный брак
+data/images/inclusion/inclusion_158.jpg,inclusion,0.6575,0.0624,3.2835,0.5,0.0612,36.35,годен
+data/images/inclusion/inclusion_159.jpg,inclusion,3.7275,0.0311,3.1957,2.75,0.0331,50.12,условный брак
+data/images/inclusion/inclusion_16.jpg,inclusion,3.9675,0.0762,3.6493,2.5,0.0787,62.23,брак
+data/images/inclusion/inclusion_160.jpg,inclusion,3.675,0.0483,5.8431,2.0,0.0508,59.64,условный брак
+data/images/inclusion/inclusion_161.jpg,inclusion,2.975,0.0632,2.2069,2.0,0.0619,55.13,условный брак
+data/images/inclusion/inclusion_162.jpg,inclusion,6.17,0.0922,8.5432,2.75,0.0896,81.06,брак
+data/images/inclusion/inclusion_163.jpg,inclusion,8.3225,0.0871,6.5519,2.75,0.0848,78.62,брак
+data/images/inclusion/inclusion_164.jpg,inclusion,1.61,0.102,3.3578,2.0,0.0838,57.25,условный брак
+data/images/inclusion/inclusion_165.jpg,inclusion,5.4,0.082,4.1497,2.0,0.0639,61.92,брак
+data/images/inclusion/inclusion_166.jpg,inclusion,2.63,0.0858,4.7049,2.0,0.0674,57.82,условный брак
+data/images/inclusion/inclusion_167.jpg,inclusion,7.3675,0.0561,5.2363,2.0,0.0445,64.49,брак
+data/images/inclusion/inclusion_168.jpg,inclusion,4.6825,0.0702,4.474,3.25,0.0648,62.1,брак
+data/images/inclusion/inclusion_169.jpg,inclusion,4.85,0.0383,6.9786,2.5,0.0267,59.87,условный брак
+data/images/inclusion/inclusion_17.jpg,inclusion,4.325,0.0649,7.4482,1.5,0.0629,66.86,брак
+data/images/inclusion/inclusion_170.jpg,inclusion,7.8275,0.0617,9.2217,1.75,0.0443,71.14,брак
+data/images/inclusion/inclusion_171.jpg,inclusion,6.24,0.0653,5.821,2.25,0.0526,68.72,брак
+data/images/inclusion/inclusion_172.jpg,inclusion,3.9925,0.0796,7.939,1.25,0.0622,62.4,брак
+data/images/inclusion/inclusion_173.jpg,inclusion,4.1525,0.0802,12.2688,2.75,0.0648,77.25,брак
+data/images/inclusion/inclusion_174.jpg,inclusion,1.9825,0.078,4.1023,1.0,0.0658,51.29,условный брак
+data/images/inclusion/inclusion_175.jpg,inclusion,4.905,0.0747,3.7894,1.25,0.0661,63.08,брак
+data/images/inclusion/inclusion_176.jpg,inclusion,7.2125,0.0773,7.631,1.25,0.0647,73.9,брак
+data/images/inclusion/inclusion_177.jpg,inclusion,3.765,0.0652,4.6454,1.0,0.0687,47.54,условный брак
+data/images/inclusion/inclusion_178.jpg,inclusion,4.8025,0.0713,7.3642,1.5,0.0583,63.75,брак
+data/images/inclusion/inclusion_179.jpg,inclusion,2.5275,0.0329,2.422,1.75,0.0325,39.19,годен
+data/images/inclusion/inclusion_18.jpg,inclusion,4.7525,0.0706,7.7753,2.25,0.074,65.56,брак
+data/images/inclusion/inclusion_180.jpg,inclusion,2.8,0.0705,4.9404,1.0,0.0697,58.32,условный брак
+data/images/inclusion/inclusion_181.jpg,inclusion,1.3525,0.0487,3.8795,1.0,0.0507,46.47,условный брак
+data/images/inclusion/inclusion_182.jpg,inclusion,6.8075,0.0438,8.3298,2.75,0.0485,70.29,брак
+data/images/inclusion/inclusion_183.jpg,inclusion,5.0575,0.0488,5.2942,3.25,0.0559,59.22,условный брак
+data/images/inclusion/inclusion_184.jpg,inclusion,8.4425,0.0536,7.5781,1.0,0.0373,71.01,брак
+data/images/inclusion/inclusion_185.jpg,inclusion,7.575,0.0558,7.8023,0.75,0.0384,63.75,брак
+data/images/inclusion/inclusion_186.jpg,inclusion,4.8325,0.07,4.6526,1.25,0.0495,53.85,условный брак
+data/images/inclusion/inclusion_187.jpg,inclusion,4.18,0.0865,10.2514,1.25,0.0566,69.78,брак
+data/images/inclusion/inclusion_188.jpg,inclusion,4.3,0.086,9.9145,1.5,0.0616,74.17,брак
+data/images/inclusion/inclusion_189.jpg,inclusion,3.4775,0.0814,4.6941,1.75,0.0651,58.17,условный брак
+data/images/inclusion/inclusion_19.jpg,inclusion,2.6575,0.0748,3.8555,1.75,0.0825,43.04,условный брак
+data/images/inclusion/inclusion_190.jpg,inclusion,6.855,0.0921,4.6302,2.0,0.0706,67.19,брак
+data/images/inclusion/inclusion_191.jpg,inclusion,5.1375,0.0806,8.1114,1.25,0.0682,67.25,брак
+data/images/inclusion/inclusion_192.jpg,inclusion,9.6325,0.0668,4.0771,1.75,0.0468,70.56,брак
+data/images/inclusion/inclusion_193.jpg,inclusion,5.425,0.0706,5.7948,1.5,0.0491,67.92,брак
+data/images/inclusion/inclusion_194.jpg,inclusion,3.92,0.0314,8.0006,2.0,0.0219,52.45,условный брак
+data/images/inclusion/inclusion_195.jpg,inclusion,2.4325,0.0283,3.5085,1.5,0.026,42.6,условный брак
+data/images/inclusion/inclusion_196.jpg,inclusion,2.895,0.0702,3.2501,2.25,0.0656,53.99,условный брак
+data/images/inclusion/inclusion_197.jpg,inclusion,1.1825,0.0451,1.8924,1.0,0.0429,31.89,годен
+data/images/inclusion/inclusion_198.jpg,inclusion,1.4625,0.0579,2.5933,1.75,0.0584,49.92,условный брак
+data/images/inclusion/inclusion_199.jpg,inclusion,2.2125,0.0658,2.6684,1.25,0.0721,47.42,условный брак
+data/images/inclusion/inclusion_2.jpg,inclusion,2.21,0.1031,2.3477,1.0,0.0617,49.11,условный брак
+data/images/inclusion/inclusion_20.jpg,inclusion,2.2575,0.0316,4.9326,1.5,0.0248,45.65,условный брак
+data/images/inclusion/inclusion_200.jpg,inclusion,8.6575,0.0495,5.4163,1.75,0.0493,72.05,брак
+data/images/inclusion/inclusion_201.jpg,inclusion,4.7525,0.0467,5.7754,2.75,0.0507,66.17,брак
+data/images/inclusion/inclusion_202.jpg,inclusion,3.9275,0.0481,4.8146,2.5,0.0527,57.9,условный брак
+data/images/inclusion/inclusion_203.jpg,inclusion,8.1125,0.0446,6.1335,1.75,0.0339,68.93,брак
+data/images/inclusion/inclusion_204.jpg,inclusion,1.6325,0.0346,5.5338,0.75,0.0372,47.59,условный брак
+data/images/inclusion/inclusion_205.jpg,inclusion,7.9325,0.0448,5.1011,2.25,0.0361,63.09,брак
+data/images/inclusion/inclusion_206.jpg,inclusion,1.775,0.0536,6.6951,1.0,0.047,51.1,условный брак
+data/images/inclusion/inclusion_207.jpg,inclusion,1.26,0.0599,2.6048,1.75,0.0597,43.06,условный брак
+data/images/inclusion/inclusion_208.jpg,inclusion,6.3,0.0861,4.7593,1.75,0.0726,65.5,брак
+data/images/inclusion/inclusion_209.jpg,inclusion,8.5125,0.0907,8.1323,2.0,0.0715,82.57,брак
+data/images/inclusion/inclusion_21.jpg,inclusion,0.8925,0.0415,2.7505,0.75,0.0302,33.73,годен
+data/images/inclusion/inclusion_210.jpg,inclusion,4.05,0.0715,10.6647,1.0,0.0506,66.01,брак
+data/images/inclusion/inclusion_211.jpg,inclusion,6.715,0.0777,3.1816,1.5,0.0591,65.52,брак
+data/images/inclusion/inclusion_212.jpg,inclusion,1.3775,0.0708,2.6711,1.0,0.0717,40.32,условный брак
+data/images/inclusion/inclusion_213.jpg,inclusion,3.3,0.0555,3.018,2.5,0.0512,48.07,условный брак
+data/images/inclusion/inclusion_214.jpg,inclusion,0.3275,0.0514,2.0156,0.5,0.0611,36.99,годен
+data/images/inclusion/inclusion_215.jpg,inclusion,0.2525,0.0596,1.0,0.0,0.0594,35.95,годен
+data/images/inclusion/inclusion_216.jpg,inclusion,2.4525,0.0467,4.472,1.5,0.0483,49.37,условный брак
+data/images/inclusion/inclusion_217.jpg,inclusion,4.9175,0.0303,3.6385,2.5,0.0318,60.2,брак
+data/images/inclusion/inclusion_218.jpg,inclusion,2.3475,0.0382,4.055,1.5,0.0405,50.68,условный брак
+data/images/inclusion/inclusion_219.jpg,inclusion,0.94,0.053,5.041,0.5,0.0598,48.29,условный брак
+data/images/inclusion/inclusion_22.jpg,inclusion,3.2875,0.0489,4.183,1.5,0.0432,52.9,условный брак
+data/images/inclusion/inclusion_220.jpg,inclusion,7.5225,0.0801,6.3074,1.0,0.068,77.64,брак
+data/images/inclusion/inclusion_221.jpg,inclusion,7.235,0.0823,6.5642,1.0,0.0731,67.73,брак
+data/images/inclusion/inclusion_222.jpg,inclusion,1.87,0.0592,3.6028,0.75,0.0658,37.26,годен
+data/images/inclusion/inclusion_223.jpg,inclusion,1.5375,0.0629,6.055,1.25,0.0526,57.37,условный брак
+data/images/inclusion/inclusion_224.jpg,inclusion,5.325,0.0299,7.2456,1.75,0.0246,60.23,брак
+data/images/inclusion/inclusion_225.jpg,inclusion,1.33,0.0543,7.3331,0.75,0.0617,52.59,условный брак
+data/images/inclusion/inclusion_226.jpg,inclusion,3.4075,0.0418,4.8338,1.75,0.0444,58.16,условный брак
+data/images/inclusion/inclusion_227.jpg,inclusion,1.2925,0.0584,3.2164,1.0,0.0493,36.18,годен
+data/images/inclusion/inclusion_228.jpg,inclusion,5.265,0.0483,12.1982,1.25,0.042,63.83,брак
+data/images/inclusion/inclusion_229.jpg,inclusion,2.2425,0.091,9.386,0.75,0.0774,55.55,условный брак
+data/images/inclusion/inclusion_23.jpg,inclusion,6.2025,0.0539,5.0459,3.25,0.0516,62.55,брак
+data/images/inclusion/inclusion_230.jpg,inclusion,3.24,0.0978,10.9958,1.0,0.0791,68.87,брак
+data/images/inclusion/inclusion_231.jpg,inclusion,2.8825,0.0911,9.8035,2.75,0.0737,71.82,брак
+data/images/inclusion/inclusion_232.jpg,inclusion,1.79,0.1044,5.4413,1.5,0.0745,55.05,условный брак
+data/images/inclusion/inclusion_233.jpg,inclusion,1.77,0.1223,5.8171,1.5,0.0852,50.53,условный брак
+data/images/inclusion/inclusion_234.jpg,inclusion,2.34,0.1295,3.9915,1.75,0.0956,45.71,условный брак
+data/images/inclusion/inclusion_235.jpg,inclusion,2.9425,0.1347,3.6747,1.75,0.0984,56.41,условный брак
+data/images/inclusion/inclusion_236.jpg,inclusion,3.84,0.1128,2.5459,1.5,0.0919,51.99,условный брак
+data/images/inclusion/inclusion_237.jpg,inclusion,0.525,0.1088,3.0128,0.75,0.0884,45.69,условный брак
+data/images/inclusion/inclusion_238.jpg,inclusion,1.15,0.1182,6.1276,1.0,0.0854,56.58,условный брак
+data/images/inclusion/inclusion_239.jpg,inclusion,2.47,0.0703,4.4222,2.0,0.0603,52.87,условный брак
+data/images/inclusion/inclusion_24.jpg,inclusion,5.795,0.0262,2.6064,4.25,0.0257,61.27,брак
+data/images/inclusion/inclusion_240.jpg,inclusion,0.98,0.1006,5.9013,1.25,0.0899,53.78,условный брак
+data/images/inclusion/inclusion_25.jpg,inclusion,5.0775,0.0429,5.37,2.75,0.0375,63.05,брак
+data/images/inclusion/inclusion_26.jpg,inclusion,2.86,0.0746,4.3723,1.5,0.0685,49.73,условный брак
+data/images/inclusion/inclusion_27.jpg,inclusion,3.375,0.0702,5.1138,2.5,0.0731,57.61,условный брак
+data/images/inclusion/inclusion_28.jpg,inclusion,2.7575,0.0725,3.77,2.0,0.0831,53.64,условный брак
+data/images/inclusion/inclusion_29.jpg,inclusion,0.66,0.0842,2.4372,1.0,0.0895,45.7,условный брак
+data/images/inclusion/inclusion_3.jpg,inclusion,4.9375,0.0766,3.494,1.5,0.0518,53.61,условный брак
+data/images/inclusion/inclusion_30.jpg,inclusion,0.03,0.0672,1.0,0.0,0.06,34.46,годен
+data/images/inclusion/inclusion_31.jpg,inclusion,2.45,0.0889,5.1654,1.0,0.0744,51.92,условный брак
+data/images/inclusion/inclusion_32.jpg,inclusion,1.1175,0.058,3.428,1.75,0.0495,44.12,условный брак
+data/images/inclusion/inclusion_33.jpg,inclusion,0.565,0.0513,2.0166,0.75,0.0439,39.88,годен
+data/images/inclusion/inclusion_34.jpg,inclusion,1.4825,0.0356,3.5888,0.75,0.0334,33.42,годен
+data/images/inclusion/inclusion_35.jpg,inclusion,2.535,0.0356,3.0673,2.25,0.0339,41.75,условный брак
+data/images/inclusion/inclusion_36.jpg,inclusion,0.075,0.0564,1.0,0.0,0.0372,24.85,годен
+data/images/inclusion/inclusion_37.jpg,inclusion,0.135,0.0404,1.1883,0.25,0.0292,21.53,годен
+data/images/inclusion/inclusion_38.jpg,inclusion,5.8225,0.0568,6.0159,2.25,0.044,61.38,брак
+data/images/inclusion/inclusion_39.jpg,inclusion,6.75,0.0236,4.0793,4.5,0.0233,66.96,брак
+data/images/inclusion/inclusion_4.jpg,inclusion,3.365,0.0911,3.6327,1.5,0.0575,51.2,условный брак
+data/images/inclusion/inclusion_40.jpg,inclusion,4.135,0.0858,9.6027,0.75,0.0725,67.76,брак
+data/images/inclusion/inclusion_41.jpg,inclusion,4.345,0.0445,4.3136,2.5,0.0448,60.67,брак
+data/images/inclusion/inclusion_42.jpg,inclusion,1.0175,0.0572,1.7757,1.0,0.0521,43.87,условный брак
+data/images/inclusion/inclusion_43.jpg,inclusion,0.12,0.0823,1.0,0.0,0.0813,34.17,годен
+data/images/inclusion/inclusion_44.jpg,inclusion,3.4,0.0884,6.3573,1.5,0.0765,65.13,брак
+data/images/inclusion/inclusion_45.jpg,inclusion,3.97,0.0502,5.3885,2.75,0.0495,59.39,условный брак
+data/images/inclusion/inclusion_46.jpg,inclusion,4.31,0.0246,4.1214,2.25,0.0241,49.73,условный брак
+data/images/inclusion/inclusion_47.jpg,inclusion,4.5825,0.0395,3.5327,1.5,0.0336,49.25,условный брак
+data/images/inclusion/inclusion_48.jpg,inclusion,3.6225,0.042,3.7605,1.0,0.0401,42.85,условный брак
+data/images/inclusion/inclusion_49.jpg,inclusion,5.595,0.0383,3.9247,2.5,0.0349,54.33,условный брак
+data/images/inclusion/inclusion_5.jpg,inclusion,3.215,0.1019,3.4927,1.5,0.0664,51.16,условный брак
+data/images/inclusion/inclusion_50.jpg,inclusion,2.4425,0.0471,3.6447,1.0,0.0466,49.17,условный брак
+data/images/inclusion/inclusion_51.jpg,inclusion,1.5525,0.0557,2.6469,1.25,0.0642,50.14,условный брак
+data/images/inclusion/inclusion_52.jpg,inclusion,2.1125,0.0554,3.907,0.75,0.0578,40.5,условный брак
+data/images/inclusion/inclusion_53.jpg,inclusion,1.7525,0.0583,3.1822,0.5,0.0684,44.98,условный брак
+data/images/inclusion/inclusion_54.jpg,inclusion,2.1275,0.0624,2.4518,1.25,0.0651,40.52,условный брак
+data/images/inclusion/inclusion_55.jpg,inclusion,5.1,0.048,4.0002,2.25,0.0467,59.07,условный брак
+data/images/inclusion/inclusion_56.jpg,inclusion,2.18,0.0606,4.3268,0.75,0.0684,47.47,условный брак
+data/images/inclusion/inclusion_57.jpg,inclusion,3.8275,0.0373,2.2967,2.5,0.0358,42.06,условный брак
+data/images/inclusion/inclusion_58.jpg,inclusion,3.5525,0.0397,2.6558,2.25,0.0385,52.81,условный брак
+data/images/inclusion/inclusion_59.jpg,inclusion,4.6575,0.0434,3.4553,1.25,0.036,48.88,условный брак
+data/images/inclusion/inclusion_6.jpg,inclusion,3.155,0.1061,3.5385,1.25,0.0715,50.21,условный брак
+data/images/inclusion/inclusion_60.jpg,inclusion,3.0175,0.0629,5.685,2.0,0.0545,51.8,условный брак
+data/images/inclusion/inclusion_61.jpg,inclusion,3.4475,0.037,3.2038,2.5,0.035,47.84,условный брак
+data/images/inclusion/inclusion_62.jpg,inclusion,2.66,0.0647,5.4472,1.75,0.0545,55.71,условный брак
+data/images/inclusion/inclusion_63.jpg,inclusion,1.575,0.0673,5.4432,1.75,0.0603,50.79,условный брак
+data/images/inclusion/inclusion_64.jpg,inclusion,3.5675,0.0841,6.7109,0.75,0.0736,59.96,условный брак
+data/images/inclusion/inclusion_65.jpg,inclusion,4.39,0.1016,9.6271,0.5,0.0909,70.2,брак
+data/images/inclusion/inclusion_66.jpg,inclusion,5.8825,0.0956,9.8261,1.0,0.0875,79.31,брак
+data/images/inclusion/inclusion_67.jpg,inclusion,1.495,0.1051,2.3496,1.0,0.0974,44.45,условный брак
+data/images/inclusion/inclusion_68.jpg,inclusion,0.365,0.0883,4.9162,0.25,0.0852,39.54,годен
+data/images/inclusion/inclusion_69.jpg,inclusion,1.22,0.1015,5.6737,0.75,0.0925,56.09,условный брак
+data/images/inclusion/inclusion_7.jpg,inclusion,3.0225,0.1028,3.6281,0.75,0.0559,48.58,условный брак
+data/images/inclusion/inclusion_70.jpg,inclusion,1.5175,0.059,2.5571,1.5,0.058,47.9,условный брак
+data/images/inclusion/inclusion_71.jpg,inclusion,4.2525,0.0542,2.1025,1.75,0.0499,51.15,условный брак
+data/images/inclusion/inclusion_72.jpg,inclusion,1.415,0.0958,7.9502,0.5,0.0873,55.96,условный брак
+data/images/inclusion/inclusion_73.jpg,inclusion,3.1725,0.0397,7.9406,1.25,0.04,59.35,условный брак
+data/images/inclusion/inclusion_74.jpg,inclusion,3.4375,0.0483,5.1741,2.25,0.051,63.58,брак
+data/images/inclusion/inclusion_75.jpg,inclusion,10.64,0.0441,5.8314,1.75,0.0388,82.51,брак
+data/images/inclusion/inclusion_76.jpg,inclusion,2.975,0.0527,5.2307,2.0,0.0591,54.94,условный брак
+data/images/inclusion/inclusion_77.jpg,inclusion,3.005,0.0493,2.4542,2.75,0.0529,50.35,условный брак
+data/images/inclusion/inclusion_78.jpg,inclusion,5.9975,0.0545,4.1447,2.25,0.0565,65.02,брак
+data/images/inclusion/inclusion_79.jpg,inclusion,7.7975,0.0371,4.8995,3.75,0.0341,65.83,брак
+data/images/inclusion/inclusion_8.jpg,inclusion,3.6675,0.0919,3.46,1.75,0.0535,54.55,условный брак
+data/images/inclusion/inclusion_80.jpg,inclusion,2.33,0.0618,5.3441,1.25,0.0504,51.11,условный брак
+data/images/inclusion/inclusion_81.jpg,inclusion,5.0125,0.0424,4.8986,1.75,0.0373,58.23,условный брак
+data/images/inclusion/inclusion_82.jpg,inclusion,5.8275,0.032,2.9628,1.5,0.0288,49.64,условный брак
+data/images/inclusion/inclusion_83.jpg,inclusion,2.8975,0.049,3.7365,1.5,0.0369,41.92,условный брак
+data/images/inclusion/inclusion_84.jpg,inclusion,2.8525,0.0543,5.2266,1.5,0.0426,43.92,условный брак
+data/images/inclusion/inclusion_85.jpg,inclusion,3.3975,0.0607,5.713,1.75,0.0511,51.74,условный брак
+data/images/inclusion/inclusion_86.jpg,inclusion,3.955,0.0569,5.675,2.25,0.051,56.89,условный брак
+data/images/inclusion/inclusion_87.jpg,inclusion,3.0325,0.0632,5.6937,1.75,0.0523,54.2,условный брак
+data/images/inclusion/inclusion_88.jpg,inclusion,1.53,0.0634,6.9306,1.5,0.0565,61.63,брак
+data/images/inclusion/inclusion_89.jpg,inclusion,0.8925,0.0613,4.4102,0.75,0.0593,48.76,условный брак
+data/images/inclusion/inclusion_9.jpg,inclusion,2.3425,0.0984,3.3504,1.25,0.0564,44.75,условный брак
+data/images/inclusion/inclusion_90.jpg,inclusion,2.0475,0.0511,3.0035,1.0,0.0462,44.97,условный брак
+data/images/inclusion/inclusion_91.jpg,inclusion,1.45,0.0645,6.6964,1.0,0.0582,50.31,условный брак
+data/images/inclusion/inclusion_92.jpg,inclusion,3.9025,0.0882,3.6633,2.0,0.0816,55.15,условный брак
+data/images/inclusion/inclusion_93.jpg,inclusion,3.63,0.0905,5.2962,1.25,0.0861,58.51,условный брак
+data/images/inclusion/inclusion_94.jpg,inclusion,4.3875,0.0926,7.7084,1.25,0.0869,68.06,брак
+data/images/inclusion/inclusion_95.jpg,inclusion,2.9475,0.079,8.1255,1.0,0.0625,58.81,условный брак
+data/images/inclusion/inclusion_96.jpg,inclusion,2.815,0.0469,3.2663,1.0,0.0345,49.66,условный брак
+data/images/inclusion/inclusion_97.jpg,inclusion,1.8375,0.0749,10.2961,1.0,0.057,56.59,условный брак
+data/images/inclusion/inclusion_98.jpg,inclusion,2.23,0.0531,3.1617,2.25,0.0526,48.19,условный брак
+data/images/inclusion/inclusion_99.jpg,inclusion,4.2425,0.0526,4.0004,3.5,0.0512,69.06,брак
+data/images/patches/patches_1.jpg,patches,0.14,0.3986,1.6162,0.25,0.3695,57.23,условный брак
+data/images/patches/patches_10.jpg,patches,0.3175,0.3094,1.9425,0.5,0.3398,58.2,условный брак
+data/images/patches/patches_100.jpg,patches,1.5725,0.3342,2.9369,0.25,0.2629,54.93,условный брак
+data/images/patches/patches_101.jpg,patches,0.045,0.4431,1.0,0.0,0.2786,53.58,условный брак
+data/images/patches/patches_102.jpg,patches,2.5975,0.3895,1.5728,1.0,0.3572,63.41,брак
+data/images/patches/patches_103.jpg,patches,1.3075,0.2963,1.5422,0.75,0.3237,52.66,условный брак
+data/images/patches/patches_104.jpg,patches,0.76,0.4439,1.4727,0.25,0.3513,55.69,условный брак
+data/images/patches/patches_105.jpg,patches,0.045,0.4431,1.0,0.0,0.2786,52.98,условный брак
+data/images/patches/patches_106.jpg,patches,2.96,0.1139,2.5905,0.5,0.1498,38.33,годен
+data/images/patches/patches_107.jpg,patches,3.535,0.263,3.6368,0.5,0.311,63.92,брак
+data/images/patches/patches_108.jpg,patches,0.0,0.0,1.0,0.0,0.3349,37.63,годен
+data/images/patches/patches_109.jpg,patches,2.5675,0.302,1.5183,1.0,0.2943,57.46,условный брак
+data/images/patches/patches_11.jpg,patches,0.215,0.5084,1.5206,0.5,0.3322,56.27,условный брак
+data/images/patches/patches_110.jpg,patches,0.56,0.4212,2.6814,0.75,0.3353,62.34,брак
+data/images/patches/patches_111.jpg,patches,0.14,0.4965,1.113,0.25,0.3172,53.57,условный брак
+data/images/patches/patches_112.jpg,patches,0.0225,0.4564,1.0,0.0,0.3264,57.79,условный брак
+data/images/patches/patches_113.jpg,patches,0.71,0.4419,1.9321,0.75,0.3584,54.03,условный брак
+data/images/patches/patches_114.jpg,patches,0.0,0.0,1.0,0.0,0.3159,30.94,годен
+data/images/patches/patches_115.jpg,patches,0.1,0.3968,1.7847,0.25,0.2926,44.51,условный брак
+data/images/patches/patches_116.jpg,patches,0.0,0.0,1.0,0.0,0.3223,26.64,годен
+data/images/patches/patches_117.jpg,patches,0.2625,0.1187,2.5705,0.25,0.138,38.96,годен
+data/images/patches/patches_118.jpg,patches,0.485,0.4968,2.7926,0.75,0.2837,62.79,брак
+data/images/patches/patches_119.jpg,patches,0.2325,0.4234,1.7536,0.25,0.2675,49.8,условный брак
+data/images/patches/patches_12.jpg,patches,0.245,0.3284,2.5942,0.25,0.2725,44.47,условный брак
+data/images/patches/patches_120.jpg,patches,0.105,0.5055,1.0,0.0,0.3141,41.76,условный брак
+data/images/patches/patches_121.jpg,patches,1.5325,0.416,3.8353,0.75,0.3505,64.19,брак
+data/images/patches/patches_122.jpg,patches,0.09,0.1984,1.0,0.0,0.1492,42.71,условный брак
+data/images/patches/patches_123.jpg,patches,0.6075,0.2835,1.7948,0.75,0.2208,47.78,условный брак
+data/images/patches/patches_124.jpg,patches,0.02,0.453,1.0,0.0,0.289,49.83,условный брак
+data/images/patches/patches_125.jpg,patches,1.7975,0.4178,3.2498,1.25,0.3718,70.09,брак
+data/images/patches/patches_126.jpg,patches,0.3325,0.3752,1.5999,0.5,0.3429,48.72,условный брак
+data/images/patches/patches_127.jpg,patches,1.0925,0.3616,2.7771,1.0,0.2501,54.32,условный брак
+data/images/patches/patches_128.jpg,patches,1.0625,0.3555,3.0791,1.0,0.3129,59.57,условный брак
+data/images/patches/patches_129.jpg,patches,4.325,0.3581,2.5897,0.5,0.3346,66.26,брак
+data/images/patches/patches_13.jpg,patches,0.6075,0.3496,2.5648,0.5,0.3264,59.04,условный брак
+data/images/patches/patches_130.jpg,patches,0.5425,0.4004,2.0402,0.25,0.2825,55.26,условный брак
+data/images/patches/patches_131.jpg,patches,0.215,0.1818,2.926,0.25,0.2063,43.46,условный брак
+data/images/patches/patches_132.jpg,patches,1.3925,0.4118,9.9469,0.25,0.2678,71.72,брак
+data/images/patches/patches_133.jpg,patches,0.1775,0.1583,1.0,0.0,0.1731,36.23,годен
+data/images/patches/patches_134.jpg,patches,0.0,0.0,1.0,0.0,0.1514,30.1,годен
+data/images/patches/patches_135.jpg,patches,2.225,0.31,1.4366,0.75,0.3723,54.85,условный брак
+data/images/patches/patches_136.jpg,patches,0.4175,0.3383,2.0955,0.25,0.2579,45.91,условный брак
+data/images/patches/patches_137.jpg,patches,0.0725,0.3053,1.0,0.0,0.2187,47.03,условный брак
+data/images/patches/patches_138.jpg,patches,0.045,0.3268,1.0,0.0,0.2521,43.63,условный брак
+data/images/patches/patches_139.jpg,patches,0.5875,0.3181,2.9516,0.25,0.2664,57.04,условный брак
+data/images/patches/patches_14.jpg,patches,2.1425,0.2871,3.5586,0.5,0.3204,57.25,условный брак
+data/images/patches/patches_140.jpg,patches,1.235,0.3464,1.8835,1.75,0.2298,59.8,условный брак
+data/images/patches/patches_141.jpg,patches,0.835,0.4612,1.3075,0.5,0.3312,59.02,условный брак
+data/images/patches/patches_142.jpg,patches,1.12,0.3707,2.1341,1.0,0.2109,53.46,условный брак
+data/images/patches/patches_143.jpg,patches,0.045,0.2082,1.0,0.0,0.1672,40.58,условный брак
+data/images/patches/patches_144.jpg,patches,0.0725,0.1728,1.0,0.0,0.1385,29.77,годен
+data/images/patches/patches_145.jpg,patches,0.0,0.0,1.0,0.0,0.289,27.1,годен
+data/images/patches/patches_146.jpg,patches,0.06,0.4884,1.0,0.0,0.3534,53.78,условный брак
+data/images/patches/patches_147.jpg,patches,0.0,0.0,1.0,0.0,0.285,32.46,годен
+data/images/patches/patches_148.jpg,patches,0.0,0.0,1.0,0.0,0.3394,27.26,годен
+data/images/patches/patches_149.jpg,patches,0.0,0.0,1.0,0.0,0.3172,34.9,годен
+data/images/patches/patches_15.jpg,patches,0.11,0.4385,4.6817,0.25,0.3174,60.43,брак
+data/images/patches/patches_150.jpg,patches,0.3525,0.4723,3.9097,0.5,0.2448,63.36,брак
+data/images/patches/patches_151.jpg,patches,0.0225,0.5002,1.0,0.0,0.3069,43.44,условный брак
+data/images/patches/patches_152.jpg,patches,0.0,0.0,1.0,0.0,0.2798,27.23,годен
+data/images/patches/patches_153.jpg,patches,1.105,0.1411,1.5639,0.25,0.1701,29.37,годен
+data/images/patches/patches_154.jpg,patches,2.45,0.3557,1.8789,0.75,0.2956,55.15,условный брак
+data/images/patches/patches_155.jpg,patches,0.335,0.658,1.448,0.25,0.3477,58.71,условный брак
+data/images/patches/patches_156.jpg,patches,5.0875,0.3294,3.0902,0.75,0.3068,66.92,брак
+data/images/patches/patches_157.jpg,patches,0.2575,0.4124,2.4518,0.25,0.2902,54.05,условный брак
+data/images/patches/patches_158.jpg,patches,0.0775,0.5763,1.462,0.25,0.3103,54.46,условный брак
+data/images/patches/patches_159.jpg,patches,4.81,0.3082,1.739,0.75,0.3235,64.43,брак
+data/images/patches/patches_16.jpg,patches,0.5625,0.4367,5.0917,0.75,0.3069,61.39,брак
+data/images/patches/patches_160.jpg,patches,4.18,0.2854,2.31,0.75,0.2942,63.49,брак
+data/images/patches/patches_161.jpg,patches,8.76,0.2511,1.4942,1.25,0.211,68.82,брак
+data/images/patches/patches_162.jpg,patches,0.5575,0.1593,1.4321,0.25,0.1445,35.4,годен
+data/images/patches/patches_163.jpg,patches,2.7825,0.2765,1.4973,0.75,0.2983,57.09,условный брак
+data/images/patches/patches_164.jpg,patches,2.2925,0.1583,2.1988,1.75,0.144,45.33,условный брак
+data/images/patches/patches_165.jpg,patches,1.86,0.3655,3.9926,0.5,0.2795,68.95,брак
+data/images/patches/patches_166.jpg,patches,0.0,0.0,1.0,0.0,0.3135,31.81,годен
+data/images/patches/patches_167.jpg,patches,0.3725,0.5399,2.2612,0.5,0.3047,56.89,условный брак
+data/images/patches/patches_168.jpg,patches,0.35,0.5154,1.1939,0.25,0.3397,53.72,условный брак
+data/images/patches/patches_169.jpg,patches,0.1675,0.2566,1.0,0.0,0.1836,33.66,годен
+data/images/patches/patches_17.jpg,patches,0.03,0.5033,1.0,0.0,0.2775,46.51,условный брак
+data/images/patches/patches_170.jpg,patches,0.2075,0.2268,1.0,0.0,0.2149,34.6,годен
+data/images/patches/patches_171.jpg,patches,0.7325,0.5444,2.1173,1.0,0.3652,62.97,брак
+data/images/patches/patches_172.jpg,patches,0.505,0.4007,4.0403,0.75,0.3238,63.34,брак
+data/images/patches/patches_173.jpg,patches,0.035,0.2444,1.0,0.0,0.2803,42.19,условный брак
+data/images/patches/patches_174.jpg,patches,0.7725,0.4126,1.9129,0.5,0.2999,53.28,условный брак
+data/images/patches/patches_175.jpg,patches,0.3125,0.577,1.2083,0.25,0.3351,60.03,брак
+data/images/patches/patches_176.jpg,patches,1.5175,0.4495,3.2329,1.25,0.3597,71.25,брак
+data/images/patches/patches_177.jpg,patches,0.0,0.0,1.0,0.0,0.3233,32.04,годен
+data/images/patches/patches_178.jpg,patches,0.46,0.243,1.9152,0.5,0.2065,40.0,годен
+data/images/patches/patches_179.jpg,patches,0.425,0.5403,1.9959,0.5,0.354,62.43,брак
+data/images/patches/patches_18.jpg,patches,0.2,0.3872,2.0463,0.25,0.3127,54.72,условный брак
+data/images/patches/patches_180.jpg,patches,0.4175,0.2138,3.6156,0.25,0.1789,37.21,годен
+data/images/patches/patches_181.jpg,patches,0.0525,0.5405,1.0,0.0,0.3375,54.45,условный брак
+data/images/patches/patches_182.jpg,patches,0.25,0.2929,3.0371,0.25,0.2353,48.95,условный брак
+data/images/patches/patches_183.jpg,patches,0.0,0.0,1.0,0.0,0.33,29.43,годен
+data/images/patches/patches_184.jpg,patches,0.2275,0.5884,2.4036,0.25,0.3875,62.54,брак
+data/images/patches/patches_185.jpg,patches,0.58,0.4363,1.0956,0.25,0.3099,49.08,условный брак
+data/images/patches/patches_186.jpg,patches,0.105,0.4863,1.0,0.0,0.3036,58.41,условный брак
+data/images/patches/patches_187.jpg,patches,0.36,0.4974,1.674,0.5,0.3487,64.02,брак
+data/images/patches/patches_188.jpg,patches,1.3175,0.3475,2.178,1.25,0.2964,56.14,условный брак
+data/images/patches/patches_189.jpg,patches,0.35,0.465,3.1356,0.25,0.3367,62.6,брак
+data/images/patches/patches_19.jpg,patches,0.0,0.0,1.0,0.0,0.2791,20.7,годен
+data/images/patches/patches_190.jpg,patches,0.31,0.4939,1.6194,0.5,0.3637,54.94,условный брак
+data/images/patches/patches_191.jpg,patches,0.0425,0.4929,1.0,0.0,0.3078,51.95,условный брак
+data/images/patches/patches_192.jpg,patches,0.5875,0.1986,2.8169,0.5,0.1547,35.95,годен
+data/images/patches/patches_193.jpg,patches,0.09,0.4799,1.0,0.0,0.3372,57.66,условный брак
+data/images/patches/patches_194.jpg,patches,0.11,0.4251,1.0,0.0,0.2955,59.47,условный брак
+data/images/patches/patches_195.jpg,patches,0.0725,0.5477,1.0,0.0,0.3629,51.41,условный брак
+data/images/patches/patches_196.jpg,patches,0.19,0.2425,4.6774,0.25,0.2245,45.31,условный брак
+data/images/patches/patches_197.jpg,patches,0.0425,0.3048,1.0,0.0,0.2433,43.83,условный брак
+data/images/patches/patches_198.jpg,patches,0.2625,0.5139,1.4104,0.25,0.3497,63.99,брак
+data/images/patches/patches_199.jpg,patches,0.0525,0.5195,1.0,0.0,0.3773,51.93,условный брак
+data/images/patches/patches_2.jpg,patches,0.0,0.0,1.0,0.0,0.3399,34.55,годен
+data/images/patches/patches_20.jpg,patches,0.965,0.4251,1.6546,0.75,0.2994,64.75,брак
+data/images/patches/patches_200.jpg,patches,0.24,0.4599,2.9956,0.5,0.3047,52.88,условный брак
+data/images/patches/patches_201.jpg,patches,0.0,0.0,1.0,0.0,0.3764,30.36,годен
+data/images/patches/patches_202.jpg,patches,0.29,0.5406,1.293,0.25,0.3466,55.48,условный брак
+data/images/patches/patches_203.jpg,patches,0.0975,0.231,1.0,0.0,0.1998,35.18,годен
+data/images/patches/patches_204.jpg,patches,0.1025,0.4805,1.6279,0.25,0.3333,60.02,брак
+data/images/patches/patches_205.jpg,patches,0.5025,0.2409,5.4064,0.25,0.1912,50.33,условный брак
+data/images/patches/patches_206.jpg,patches,0.0375,0.4892,1.0,0.0,0.3216,46.74,условный брак
+data/images/patches/patches_207.jpg,patches,0.2275,0.2264,1.1922,0.25,0.185,39.78,годен
+data/images/patches/patches_208.jpg,patches,0.29,0.2103,1.7589,0.25,0.2054,37.23,годен
+data/images/patches/patches_209.jpg,patches,1.755,0.3774,1.9064,1.0,0.2549,61.31,брак
+data/images/patches/patches_21.jpg,patches,0.03,0.5673,1.0,0.0,0.2855,49.4,условный брак
+data/images/patches/patches_210.jpg,patches,2.9575,0.4149,1.6202,1.5,0.3136,62.36,брак
+data/images/patches/patches_211.jpg,patches,0.0,0.0,1.0,0.0,0.3575,36.65,годен
+data/images/patches/patches_212.jpg,patches,0.0375,0.5063,1.0,0.0,0.3716,59.53,условный брак
+data/images/patches/patches_213.jpg,patches,0.36,0.206,1.6745,0.25,0.1893,40.26,условный брак
+data/images/patches/patches_214.jpg,patches,0.88,0.131,2.6627,0.5,0.1373,29.81,годен
+data/images/patches/patches_215.jpg,patches,4.045,0.3943,1.3996,2.75,0.3115,71.64,брак
+data/images/patches/patches_216.jpg,patches,0.0,0.0,1.0,0.0,0.3284,28.81,годен
+data/images/patches/patches_217.jpg,patches,0.0,0.0,1.0,0.0,0.357,35.4,годен
+data/images/patches/patches_218.jpg,patches,3.675,0.1954,4.9339,1.0,0.1416,48.16,условный брак
+data/images/patches/patches_219.jpg,patches,0.0525,0.1719,1.0,0.0,0.1418,33.08,годен
+data/images/patches/patches_22.jpg,patches,0.0,0.0,1.0,0.0,0.3209,29.32,годен
+data/images/patches/patches_220.jpg,patches,0.045,0.4993,1.0,0.0,0.3134,48.29,условный брак
+data/images/patches/patches_221.jpg,patches,0.0,0.0,1.0,0.0,0.3416,36.5,годен
+data/images/patches/patches_222.jpg,patches,0.045,0.5263,1.0,0.0,0.3494,56.29,условный брак
+data/images/patches/patches_223.jpg,patches,0.0,0.0,1.0,0.0,0.3368,30.93,годен
+data/images/patches/patches_224.jpg,patches,0.0,0.0,1.0,0.0,0.3369,39.2,годен
+data/images/patches/patches_225.jpg,patches,0.795,0.2044,1.8346,0.5,0.2328,41.12,условный брак
+data/images/patches/patches_226.jpg,patches,0.52,0.2132,1.7813,0.25,0.2079,40.59,условный брак
+data/images/patches/patches_227.jpg,patches,0.0,0.0,1.0,0.0,0.3713,36.29,годен
+data/images/patches/patches_228.jpg,patches,0.1,0.5455,1.0,0.0,0.3931,55.31,условный брак
+data/images/patches/patches_229.jpg,patches,0.0,0.0,1.0,0.0,0.3704,37.05,годен
+data/images/patches/patches_23.jpg,patches,0.39,0.2429,3.3924,0.25,0.1844,41.93,условный брак
+data/images/patches/patches_230.jpg,patches,0.05,0.524,1.0,0.0,0.3966,56.19,условный брак
+data/images/patches/patches_231.jpg,patches,0.0,0.0,1.0,0.0,0.3782,41.03,условный брак
+data/images/patches/patches_232.jpg,patches,0.6275,0.2528,1.7603,0.75,0.2311,40.95,условный брак
+data/images/patches/patches_233.jpg,patches,0.605,0.2036,1.8765,0.5,0.1972,30.91,годен
+data/images/patches/patches_234.jpg,patches,0.395,0.5809,2.2052,0.25,0.3683,67.19,брак
+data/images/patches/patches_235.jpg,patches,0.1925,0.6783,2.7818,0.25,0.3686,71.78,брак
+data/images/patches/patches_236.jpg,patches,0.0375,0.6549,1.0,0.0,0.3168,51.96,условный брак
+data/images/patches/patches_237.jpg,patches,0.0,0.0,1.0,0.0,0.3272,25.13,годен
+data/images/patches/patches_238.jpg,patches,0.1625,0.2943,1.1518,0.25,0.3024,45.61,условный брак
+data/images/patches/patches_239.jpg,patches,0.675,0.2909,2.7472,1.0,0.2987,52.44,условный брак
+data/images/patches/patches_24.jpg,patches,0.0775,0.3376,1.0,0.0,0.2876,46.1,условный брак
+data/images/patches/patches_240.jpg,patches,4.185,0.2337,2.036,2.75,0.2687,57.09,условный брак
+data/images/patches/patches_25.jpg,patches,0.2875,0.4892,4.0533,0.25,0.3321,65.21,брак
+data/images/patches/patches_26.jpg,patches,0.1675,0.641,1.0626,0.25,0.2861,55.21,условный брак
+data/images/patches/patches_27.jpg,patches,0.21,0.6332,1.1059,0.25,0.3074,48.48,условный брак
+data/images/patches/patches_28.jpg,patches,0.1025,0.5688,2.0494,0.25,0.2965,58.61,условный брак
+data/images/patches/patches_29.jpg,patches,0.055,0.3128,1.0,0.0,0.2118,49.84,условный брак
+data/images/patches/patches_3.jpg,patches,0.0,0.0,1.0,0.0,0.3641,35.52,годен
+data/images/patches/patches_30.jpg,patches,0.375,0.1825,1.416,0.25,0.1307,32.35,годен
+data/images/patches/patches_31.jpg,patches,0.645,0.2972,2.533,0.5,0.2378,48.19,условный брак
+data/images/patches/patches_32.jpg,patches,0.465,0.17,2.1334,0.5,0.1601,39.71,годен
+data/images/patches/patches_33.jpg,patches,0.3325,0.4178,1.4023,0.5,0.3142,48.06,условный брак
+data/images/patches/patches_34.jpg,patches,2.6425,0.4286,1.258,0.75,0.3359,63.72,брак
+data/images/patches/patches_35.jpg,patches,6.4675,0.4144,2.9485,2.0,0.3184,77.3,брак
+data/images/patches/patches_36.jpg,patches,0.48,0.5749,1.8708,0.5,0.341,66.79,брак
+data/images/patches/patches_37.jpg,patches,5.0075,0.3675,2.4224,2.0,0.3395,71.98,брак
+data/images/patches/patches_38.jpg,patches,0.435,0.619,2.0528,0.5,0.3254,65.56,брак
+data/images/patches/patches_39.jpg,patches,2.805,0.4249,1.2082,1.25,0.3413,60.4,брак
+data/images/patches/patches_4.jpg,patches,0.4575,0.2435,2.3047,0.5,0.2363,47.47,условный брак
+data/images/patches/patches_40.jpg,patches,5.0375,0.4561,1.4944,2.75,0.3323,77.34,брак
+data/images/patches/patches_41.jpg,patches,5.8925,0.3028,1.9561,1.0,0.2746,61.33,брак
+data/images/patches/patches_42.jpg,patches,8.63,0.3628,2.9952,1.5,0.2244,76.68,брак
+data/images/patches/patches_43.jpg,patches,7.0875,0.3513,1.3494,1.0,0.2642,73.12,брак
+data/images/patches/patches_44.jpg,patches,6.455,0.3817,1.8373,1.5,0.3267,72.51,брак
+data/images/patches/patches_45.jpg,patches,0.8925,0.3878,1.9575,1.0,0.3503,52.82,условный брак
+data/images/patches/patches_46.jpg,patches,1.3,0.3517,1.5682,1.25,0.2634,54.05,условный брак
+data/images/patches/patches_47.jpg,patches,0.2425,0.5053,1.7834,0.25,0.2847,51.32,условный брак
+data/images/patches/patches_48.jpg,patches,7.285,0.3687,2.0723,1.75,0.2746,72.47,брак
+data/images/patches/patches_49.jpg,patches,0.13,0.4847,1.0,0.0,0.3336,54.39,условный брак
+data/images/patches/patches_5.jpg,patches,0.0,0.0,1.0,0.0,0.3374,26.6,годен
+data/images/patches/patches_50.jpg,patches,9.365,0.3786,2.0235,2.25,0.2221,71.78,брак
+data/images/patches/patches_51.jpg,patches,6.22,0.3364,2.4399,1.75,0.3104,74.19,брак
+data/images/patches/patches_52.jpg,patches,2.6825,0.3257,2.7228,1.25,0.2738,57.72,условный брак
+data/images/patches/patches_53.jpg,patches,2.1175,0.4569,1.6203,0.5,0.2819,49.76,условный брак
+data/images/patches/patches_54.jpg,patches,5.565,0.3026,1.592,1.0,0.3174,68.48,брак
+data/images/patches/patches_55.jpg,patches,11.0125,0.3525,2.2526,1.0,0.2686,82.15,брак
+data/images/patches/patches_56.jpg,patches,3.485,0.358,2.6307,1.0,0.3188,62.1,брак
+data/images/patches/patches_57.jpg,patches,8.8325,0.3428,3.7739,1.5,0.2983,76.04,брак
+data/images/patches/patches_58.jpg,patches,6.51,0.3647,1.6003,2.0,0.3077,76.25,брак
+data/images/patches/patches_59.jpg,patches,8.765,0.335,3.536,1.5,0.3055,81.98,брак
+data/images/patches/patches_6.jpg,patches,0.815,0.4227,2.1138,0.5,0.2529,64.45,брак
+data/images/patches/patches_60.jpg,patches,1.1125,0.3909,2.0179,0.75,0.3745,62.76,брак
+data/images/patches/patches_61.jpg,patches,2.5375,0.3614,1.934,0.5,0.3866,64.79,брак
+data/images/patches/patches_62.jpg,patches,3.095,0.3699,3.6099,0.25,0.374,67.06,брак
+data/images/patches/patches_63.jpg,patches,2.7825,0.3716,2.5349,0.25,0.3905,68.59,брак
+data/images/patches/patches_64.jpg,patches,1.4425,0.2936,1.7352,0.5,0.3133,55.31,условный брак
+data/images/patches/patches_65.jpg,patches,0.15,0.1752,1.0,0.0,0.1791,38.69,годен
+data/images/patches/patches_66.jpg,patches,1.215,0.3592,1.9384,1.5,0.351,58.32,условный брак
+data/images/patches/patches_67.jpg,patches,1.1075,0.3639,2.3583,1.25,0.3667,59.76,условный брак
+data/images/patches/patches_68.jpg,patches,3.2,0.3193,1.5801,1.25,0.3401,59.79,условный брак
+data/images/patches/patches_69.jpg,patches,1.2425,0.3703,1.1975,0.75,0.3665,61.26,брак
+data/images/patches/patches_7.jpg,patches,0.255,0.2498,1.5294,0.25,0.2257,47.83,условный брак
+data/images/patches/patches_70.jpg,patches,0.675,0.2508,1.076,0.5,0.2411,41.57,условный брак
+data/images/patches/patches_71.jpg,patches,0.1075,0.3239,1.0,0.0,0.2756,43.96,условный брак
+data/images/patches/patches_72.jpg,patches,2.2,0.1885,1.7345,1.0,0.2144,47.22,условный брак
+data/images/patches/patches_73.jpg,patches,3.0675,0.3708,1.3483,0.75,0.3501,61.45,брак
+data/images/patches/patches_74.jpg,patches,1.7375,0.3162,1.7887,1.5,0.2905,60.03,брак
+data/images/patches/patches_75.jpg,patches,2.27,0.3546,3.1662,0.75,0.3553,55.11,условный брак
+data/images/patches/patches_76.jpg,patches,0.06,0.3691,1.0,0.0,0.3258,47.01,условный брак
+data/images/patches/patches_77.jpg,patches,1.8125,0.2514,1.6894,1.0,0.2946,48.9,условный брак
+data/images/patches/patches_78.jpg,patches,0.99,0.3611,1.5963,0.25,0.3562,46.79,условный брак
+data/images/patches/patches_79.jpg,patches,0.1025,0.3895,2.3116,0.25,0.3606,53.12,условный брак
+data/images/patches/patches_8.jpg,patches,0.8125,0.3206,1.525,0.5,0.3306,49.18,условный брак
+data/images/patches/patches_80.jpg,patches,5.4675,0.3015,3.7516,0.75,0.3068,68.08,брак
+data/images/patches/patches_81.jpg,patches,0.045,0.4446,1.0,0.0,0.3428,59.18,условный брак
+data/images/patches/patches_82.jpg,patches,2.4225,0.3571,3.8801,1.5,0.373,68.25,брак
+data/images/patches/patches_83.jpg,patches,2.2125,0.254,1.7785,1.0,0.284,48.74,условный брак
+data/images/patches/patches_84.jpg,patches,0.045,0.4036,1.0,0.0,0.2913,49.85,условный брак
+data/images/patches/patches_85.jpg,patches,0.7175,0.299,1.7292,1.0,0.2969,55.79,условный брак
+data/images/patches/patches_86.jpg,patches,0.045,0.3304,1.0,0.0,0.3161,44.04,условный брак
+data/images/patches/patches_87.jpg,patches,0.0,0.0,1.0,0.0,0.3411,29.97,годен
+data/images/patches/patches_88.jpg,patches,0.3075,0.3794,1.6521,0.25,0.2706,52.96,условный брак
+data/images/patches/patches_89.jpg,patches,0.0,0.0,1.0,0.0,0.2967,30.38,годен
+data/images/patches/patches_9.jpg,patches,0.53,0.38,1.5792,0.25,0.3252,56.65,условный брак
+data/images/patches/patches_90.jpg,patches,0.0,0.0,1.0,0.0,0.2987,31.32,годен
+data/images/patches/patches_91.jpg,patches,0.38,0.3379,1.7117,0.25,0.2414,50.37,условный брак
+data/images/patches/patches_92.jpg,patches,0.1225,0.3979,1.0,0.0,0.2094,41.54,условный брак
+data/images/patches/patches_93.jpg,patches,0.0,0.0,1.0,0.0,0.2426,28.36,годен
+data/images/patches/patches_94.jpg,patches,3.55,0.3295,1.5056,0.25,0.341,59.49,условный брак
+data/images/patches/patches_95.jpg,patches,0.27,0.3188,1.7932,0.25,0.2929,44.43,условный брак
+data/images/patches/patches_96.jpg,patches,2.3625,0.1595,2.2839,0.75,0.1822,37.7,годен
+data/images/patches/patches_97.jpg,patches,1.965,0.0966,1.3685,0.75,0.1208,37.29,годен
+data/images/patches/patches_98.jpg,patches,0.26,0.303,2.4657,0.5,0.2435,46.75,условный брак
+data/images/patches/patches_99.jpg,patches,0.0,0.0,1.0,0.0,0.2342,23.87,годен
+data/images/pitted_surface/pitted_surface_1.jpg,pitted_surface,5.5725,0.0671,1.532,3.75,0.0725,53.27,условный брак
+data/images/pitted_surface/pitted_surface_10.jpg,pitted_surface,2.99,0.0567,2.1282,2.5,0.0692,48.77,условный брак
+data/images/pitted_surface/pitted_surface_100.jpg,pitted_surface,7.3,0.0973,1.8949,2.25,0.1212,49.99,условный брак
+data/images/pitted_surface/pitted_surface_101.jpg,pitted_surface,12.3775,0.118,2.0593,1.5,0.1411,65.98,брак
+data/images/pitted_surface/pitted_surface_102.jpg,pitted_surface,3.7725,0.1288,2.3346,1.75,0.1128,46.84,условный брак
+data/images/pitted_surface/pitted_surface_103.jpg,pitted_surface,0.355,0.0874,1.9691,0.25,0.0834,39.01,годен
+data/images/pitted_surface/pitted_surface_104.jpg,pitted_surface,0.81,0.1221,1.9369,0.5,0.1569,41.6,условный брак
+data/images/pitted_surface/pitted_surface_105.jpg,pitted_surface,0.5025,0.1588,1.8153,0.75,0.2331,48.86,условный брак
+data/images/pitted_surface/pitted_surface_106.jpg,pitted_surface,0.0675,0.0824,1.0,0.0,0.1125,26.21,годен
+data/images/pitted_surface/pitted_surface_107.jpg,pitted_surface,0.2025,0.0706,1.9086,0.25,0.0971,28.08,годен
+data/images/pitted_surface/pitted_surface_108.jpg,pitted_surface,4.16,0.0726,2.3336,3.25,0.0693,52.37,условный брак
+data/images/pitted_surface/pitted_surface_109.jpg,pitted_surface,2.1575,0.1295,2.2921,2.5,0.1237,48.98,условный брак
+data/images/pitted_surface/pitted_surface_11.jpg,pitted_surface,0.015,0.0892,1.0,0.0,0.1265,33.89,годен
+data/images/pitted_surface/pitted_surface_110.jpg,pitted_surface,0.2125,0.0851,1.0,0.0,0.1175,30.79,годен
+data/images/pitted_surface/pitted_surface_111.jpg,pitted_surface,0.0475,0.0816,1.0,0.0,0.1011,31.19,годен
+data/images/pitted_surface/pitted_surface_112.jpg,pitted_surface,0.2425,0.0808,1.0,0.0,0.0825,30.2,годен
+data/images/pitted_surface/pitted_surface_113.jpg,pitted_surface,3.4425,0.1761,1.7681,4.25,0.1825,63.29,брак
+data/images/pitted_surface/pitted_surface_114.jpg,pitted_surface,4.3575,0.1328,1.95,5.0,0.1519,62.61,брак
+data/images/pitted_surface/pitted_surface_115.jpg,pitted_surface,0.865,0.1028,2.3686,0.25,0.1445,32.93,годен
+data/images/pitted_surface/pitted_surface_116.jpg,pitted_surface,1.8425,0.1421,6.1419,0.75,0.1842,47.14,условный брак
+data/images/pitted_surface/pitted_surface_117.jpg,pitted_surface,1.1075,0.0827,2.1522,0.75,0.0927,41.19,условный брак
+data/images/pitted_surface/pitted_surface_118.jpg,pitted_surface,2.555,0.0834,2.3667,0.5,0.0945,45.73,условный брак
+data/images/pitted_surface/pitted_surface_119.jpg,pitted_surface,3.5275,0.1649,2.7073,4.5,0.1927,58.55,условный брак
+data/images/pitted_surface/pitted_surface_12.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.1641,22.01,годен
+data/images/pitted_surface/pitted_surface_120.jpg,pitted_surface,3.6975,0.1281,1.982,4.75,0.1499,57.78,условный брак
+data/images/pitted_surface/pitted_surface_121.jpg,pitted_surface,1.49,0.1037,1.6775,0.25,0.1296,42.41,условный брак
+data/images/pitted_surface/pitted_surface_122.jpg,pitted_surface,3.7825,0.1294,2.2175,1.5,0.1479,58.69,условный брак
+data/images/pitted_surface/pitted_surface_123.jpg,pitted_surface,2.1325,0.1141,3.1884,2.5,0.1025,51.01,условный брак
+data/images/pitted_surface/pitted_surface_124.jpg,pitted_surface,2.1075,0.0849,2.066,2.5,0.092,42.83,условный брак
+data/images/pitted_surface/pitted_surface_125.jpg,pitted_surface,0.61,0.0791,1.3588,0.25,0.0839,28.47,годен
+data/images/pitted_surface/pitted_surface_126.jpg,pitted_surface,3.9375,0.0633,2.2161,3.0,0.0711,48.75,условный брак
+data/images/pitted_surface/pitted_surface_127.jpg,pitted_surface,2.4725,0.0659,1.6555,2.0,0.0741,39.96,годен
+data/images/pitted_surface/pitted_surface_128.jpg,pitted_surface,0.1725,0.0716,1.0,0.0,0.0925,25.42,годен
+data/images/pitted_surface/pitted_surface_129.jpg,pitted_surface,0.4975,0.061,1.3849,0.25,0.0582,37.79,годен
+data/images/pitted_surface/pitted_surface_13.jpg,pitted_surface,0.37,0.0938,3.6129,0.25,0.1099,45.91,условный брак
+data/images/pitted_surface/pitted_surface_130.jpg,pitted_surface,3.0075,0.1169,2.9943,1.0,0.1004,51.4,условный брак
+data/images/pitted_surface/pitted_surface_131.jpg,pitted_surface,2.045,0.1308,3.9204,1.5,0.1148,45.54,условный брак
+data/images/pitted_surface/pitted_surface_132.jpg,pitted_surface,4.9275,0.1215,2.4375,4.5,0.1228,63.38,брак
+data/images/pitted_surface/pitted_surface_133.jpg,pitted_surface,3.4825,0.1226,2.5151,4.0,0.1238,58.98,условный брак
+data/images/pitted_surface/pitted_surface_134.jpg,pitted_surface,2.0625,0.1212,2.4136,1.75,0.1191,47.94,условный брак
+data/images/pitted_surface/pitted_surface_135.jpg,pitted_surface,0.7875,0.154,1.6393,0.5,0.1778,47.32,условный брак
+data/images/pitted_surface/pitted_surface_136.jpg,pitted_surface,0.0225,0.144,1.0,0.0,0.2107,41.28,условный брак
+data/images/pitted_surface/pitted_surface_137.jpg,pitted_surface,0.21,0.0798,1.0,0.0,0.1063,33.66,годен
+data/images/pitted_surface/pitted_surface_138.jpg,pitted_surface,1.8825,0.1748,14.6771,0.5,0.264,72.95,брак
+data/images/pitted_surface/pitted_surface_139.jpg,pitted_surface,0.1025,0.11,1.0,0.0,0.1613,36.1,годен
+data/images/pitted_surface/pitted_surface_14.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.1908,23.73,годен
+data/images/pitted_surface/pitted_surface_140.jpg,pitted_surface,0.165,0.2099,1.0,0.0,0.2397,44.08,условный брак
+data/images/pitted_surface/pitted_surface_141.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2145,29.89,годен
+data/images/pitted_surface/pitted_surface_142.jpg,pitted_surface,0.03,0.092,1.0,0.0,0.1356,27.23,годен
+data/images/pitted_surface/pitted_surface_143.jpg,pitted_surface,0.4075,0.1377,1.0,0.0,0.1826,44.7,условный брак
+data/images/pitted_surface/pitted_surface_144.jpg,pitted_surface,0.0225,0.1331,1.0,0.0,0.1645,42.7,условный брак
+data/images/pitted_surface/pitted_surface_145.jpg,pitted_surface,0.4025,0.0736,1.0,0.0,0.0906,35.52,годен
+data/images/pitted_surface/pitted_surface_146.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2361,34.28,годен
+data/images/pitted_surface/pitted_surface_147.jpg,pitted_surface,0.0425,0.1514,1.0,0.0,0.2378,45.98,условный брак
+data/images/pitted_surface/pitted_surface_148.jpg,pitted_surface,2.7525,0.1033,2.0866,1.25,0.0917,43.66,условный брак
+data/images/pitted_surface/pitted_surface_149.jpg,pitted_surface,1.9175,0.1241,2.1192,0.5,0.1057,42.03,условный брак
+data/images/pitted_surface/pitted_surface_15.jpg,pitted_surface,0.3,0.1402,2.0381,0.25,0.2082,37.89,годен
+data/images/pitted_surface/pitted_surface_150.jpg,pitted_surface,3.515,0.0928,2.2191,3.75,0.0745,52.74,условный брак
+data/images/pitted_surface/pitted_surface_151.jpg,pitted_surface,2.66,0.1,5.1397,1.25,0.1064,51.41,условный брак
+data/images/pitted_surface/pitted_surface_152.jpg,pitted_surface,2.645,0.0997,4.1226,1.25,0.1022,43.29,условный брак
+data/images/pitted_surface/pitted_surface_153.jpg,pitted_surface,1.65,0.0876,2.7216,0.75,0.0793,39.27,годен
+data/images/pitted_surface/pitted_surface_154.jpg,pitted_surface,1.8,0.0913,2.9298,1.5,0.0889,42.71,условный брак
+data/images/pitted_surface/pitted_surface_155.jpg,pitted_surface,4.8025,0.199,2.2894,4.75,0.1743,72.84,брак
+data/images/pitted_surface/pitted_surface_156.jpg,pitted_surface,2.3425,0.1926,1.7343,1.75,0.1647,54.66,условный брак
+data/images/pitted_surface/pitted_surface_157.jpg,pitted_surface,0.53,0.101,2.9735,0.5,0.117,39.11,годен
+data/images/pitted_surface/pitted_surface_158.jpg,pitted_surface,0.305,0.124,1.0,0.0,0.1435,35.99,годен
+data/images/pitted_surface/pitted_surface_159.jpg,pitted_surface,0.975,0.1419,1.5789,0.75,0.1819,43.16,условный брак
+data/images/pitted_surface/pitted_surface_16.jpg,pitted_surface,0.0975,0.1456,2.6246,0.25,0.211,42.7,условный брак
+data/images/pitted_surface/pitted_surface_160.jpg,pitted_surface,2.255,0.1884,3.4774,0.75,0.2438,51.96,условный брак
+data/images/pitted_surface/pitted_surface_161.jpg,pitted_surface,1.9375,0.2276,1.915,2.75,0.2467,58.46,условный брак
+data/images/pitted_surface/pitted_surface_162.jpg,pitted_surface,1.3925,0.2385,1.779,0.25,0.3169,51.93,условный брак
+data/images/pitted_surface/pitted_surface_163.jpg,pitted_surface,1.9875,0.1634,3.79,1.75,0.2447,52.83,условный брак
+data/images/pitted_surface/pitted_surface_164.jpg,pitted_surface,0.025,0.2747,1.0,0.0,0.3517,54.39,условный брак
+data/images/pitted_surface/pitted_surface_165.jpg,pitted_surface,0.1225,0.2797,2.8874,0.25,0.3392,58.84,условный брак
+data/images/pitted_surface/pitted_surface_166.jpg,pitted_surface,1.255,0.2746,3.6333,1.0,0.2846,53.73,условный брак
+data/images/pitted_surface/pitted_surface_167.jpg,pitted_surface,2.68,0.2024,2.2806,3.5,0.174,58.35,условный брак
+data/images/pitted_surface/pitted_surface_168.jpg,pitted_surface,7.1925,0.1099,1.9491,4.5,0.1815,71.34,брак
+data/images/pitted_surface/pitted_surface_169.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.3459,43.3,условный брак
+data/images/pitted_surface/pitted_surface_17.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.252,38.2,годен
+data/images/pitted_surface/pitted_surface_170.jpg,pitted_surface,0.47,0.2825,2.3143,0.5,0.3022,55.84,условный брак
+data/images/pitted_surface/pitted_surface_171.jpg,pitted_surface,0.94,0.2291,3.1465,1.0,0.2047,49.16,условный брак
+data/images/pitted_surface/pitted_surface_172.jpg,pitted_surface,6.79,0.2302,2.3136,3.5,0.2434,70.42,брак
+data/images/pitted_surface/pitted_surface_173.jpg,pitted_surface,2.4875,0.2678,2.2855,1.75,0.3343,66.64,брак
+data/images/pitted_surface/pitted_surface_174.jpg,pitted_surface,1.2525,0.2922,1.8518,0.5,0.3353,60.39,брак
+data/images/pitted_surface/pitted_surface_175.jpg,pitted_surface,0.0525,0.2752,1.0,0.0,0.3265,56.26,условный брак
+data/images/pitted_surface/pitted_surface_176.jpg,pitted_surface,1.52,0.1676,2.7643,1.5,0.1882,55.13,условный брак
+data/images/pitted_surface/pitted_surface_177.jpg,pitted_surface,2.6175,0.158,2.3581,2.25,0.1584,52.11,условный брак
+data/images/pitted_surface/pitted_surface_178.jpg,pitted_surface,1.315,0.1688,2.7221,1.25,0.158,42.91,условный брак
+data/images/pitted_surface/pitted_surface_179.jpg,pitted_surface,5.1375,0.1297,2.9083,4.75,0.1591,62.65,брак
+data/images/pitted_surface/pitted_surface_18.jpg,pitted_surface,0.0225,0.1745,1.0,0.0,0.2621,43.76,условный брак
+data/images/pitted_surface/pitted_surface_180.jpg,pitted_surface,2.4075,0.1362,3.7415,2.5,0.1656,54.54,условный брак
+data/images/pitted_surface/pitted_surface_181.jpg,pitted_surface,2.0075,0.177,2.3764,2.25,0.2138,52.58,условный брак
+data/images/pitted_surface/pitted_surface_182.jpg,pitted_surface,4.2825,0.1511,2.2095,2.5,0.1844,59.41,условный брак
+data/images/pitted_surface/pitted_surface_183.jpg,pitted_surface,1.4525,0.168,1.8599,0.75,0.1855,44.31,условный брак
+data/images/pitted_surface/pitted_surface_184.jpg,pitted_surface,1.805,0.1805,2.7184,0.75,0.2352,49.98,условный брак
+data/images/pitted_surface/pitted_surface_185.jpg,pitted_surface,1.1325,0.2028,3.1589,0.5,0.2841,55.96,условный брак
+data/images/pitted_surface/pitted_surface_186.jpg,pitted_surface,2.44,0.15,7.1801,2.0,0.1712,61.53,брак
+data/images/pitted_surface/pitted_surface_187.jpg,pitted_surface,1.475,0.1985,2.7372,1.5,0.2655,57.07,условный брак
+data/images/pitted_surface/pitted_surface_188.jpg,pitted_surface,1.2325,0.1347,2.3378,0.75,0.2091,47.64,условный брак
+data/images/pitted_surface/pitted_surface_189.jpg,pitted_surface,0.745,0.1836,1.8907,1.0,0.2233,43.36,условный брак
+data/images/pitted_surface/pitted_surface_19.jpg,pitted_surface,0.2725,0.1916,1.5683,0.25,0.2545,44.03,условный брак
+data/images/pitted_surface/pitted_surface_190.jpg,pitted_surface,0.4825,0.1785,1.7206,0.75,0.2438,52.76,условный брак
+data/images/pitted_surface/pitted_surface_191.jpg,pitted_surface,0.01,0.1409,1.0,0.0,0.1651,31.5,годен
+data/images/pitted_surface/pitted_surface_192.jpg,pitted_surface,0.3975,0.113,4.8324,0.25,0.1299,35.2,годен
+data/images/pitted_surface/pitted_surface_193.jpg,pitted_surface,0.5375,0.0881,1.1987,0.5,0.0948,25.69,годен
+data/images/pitted_surface/pitted_surface_194.jpg,pitted_surface,1.3125,0.0657,3.268,1.0,0.0665,38.94,годен
+data/images/pitted_surface/pitted_surface_195.jpg,pitted_surface,3.7025,0.0405,3.3458,3.5,0.0378,49.35,условный брак
+data/images/pitted_surface/pitted_surface_196.jpg,pitted_surface,0.1075,0.1229,2.8542,0.25,0.1592,39.8,годен
+data/images/pitted_surface/pitted_surface_197.jpg,pitted_surface,3.78,0.1809,10.402,2.0,0.1574,78.89,брак
+data/images/pitted_surface/pitted_surface_198.jpg,pitted_surface,0.4775,0.0577,1.2866,0.25,0.0582,18.47,годен
+data/images/pitted_surface/pitted_surface_199.jpg,pitted_surface,2.59,0.054,3.0254,2.0,0.0489,44.38,условный брак
+data/images/pitted_surface/pitted_surface_2.jpg,pitted_surface,1.315,0.1055,3.0388,1.0,0.1206,49.27,условный брак
+data/images/pitted_surface/pitted_surface_20.jpg,pitted_surface,0.5025,0.19,4.1185,0.25,0.2442,47.42,условный брак
+data/images/pitted_surface/pitted_surface_200.jpg,pitted_surface,3.13,0.0969,2.578,2.75,0.0819,47.39,условный брак
+data/images/pitted_surface/pitted_surface_201.jpg,pitted_surface,1.61,0.1433,4.8863,2.0,0.1569,51.47,условный брак
+data/images/pitted_surface/pitted_surface_202.jpg,pitted_surface,0.63,0.1258,1.2344,0.25,0.1598,34.43,годен
+data/images/pitted_surface/pitted_surface_203.jpg,pitted_surface,1.645,0.1535,7.4682,1.0,0.1579,57.23,условный брак
+data/images/pitted_surface/pitted_surface_204.jpg,pitted_surface,0.5225,0.1333,4.4504,0.25,0.1628,51.51,условный брак
+data/images/pitted_surface/pitted_surface_205.jpg,pitted_surface,5.835,0.1635,1.6144,1.0,0.172,64.42,брак
+data/images/pitted_surface/pitted_surface_206.jpg,pitted_surface,3.6825,0.1078,3.6559,3.75,0.1535,58.51,условный брак
+data/images/pitted_surface/pitted_surface_207.jpg,pitted_surface,8.08,0.2014,2.0249,1.5,0.2229,77.39,брак
+data/images/pitted_surface/pitted_surface_208.jpg,pitted_surface,10.8825,0.2169,2.1497,1.75,0.2238,79.05,брак
+data/images/pitted_surface/pitted_surface_209.jpg,pitted_surface,6.985,0.1132,3.1211,2.5,0.1174,69.38,брак
+data/images/pitted_surface/pitted_surface_21.jpg,pitted_surface,1.985,0.1194,2.5746,0.75,0.1472,44.73,условный брак
+data/images/pitted_surface/pitted_surface_210.jpg,pitted_surface,8.2225,0.2093,3.4533,1.75,0.1823,72.91,брак
+data/images/pitted_surface/pitted_surface_211.jpg,pitted_surface,2.16,0.0995,4.3888,2.25,0.0827,50.91,условный брак
+data/images/pitted_surface/pitted_surface_212.jpg,pitted_surface,1.425,0.0931,2.3926,1.5,0.0932,53.8,условный брак
+data/images/pitted_surface/pitted_surface_213.jpg,pitted_surface,2.4,0.1425,1.3283,3.0,0.153,54.01,условный брак
+data/images/pitted_surface/pitted_surface_214.jpg,pitted_surface,5.735,0.1702,1.8151,2.0,0.1614,56.85,условный брак
+data/images/pitted_surface/pitted_surface_215.jpg,pitted_surface,0.2725,0.1827,2.654,0.25,0.1326,45.52,условный брак
+data/images/pitted_surface/pitted_surface_216.jpg,pitted_surface,3.165,0.0791,2.1235,3.25,0.0917,47.49,условный брак
+data/images/pitted_surface/pitted_surface_217.jpg,pitted_surface,4.6825,0.0438,2.3234,3.5,0.0393,47.69,условный брак
+data/images/pitted_surface/pitted_surface_218.jpg,pitted_surface,0.2725,0.0627,1.8569,0.25,0.0768,34.81,годен
+data/images/pitted_surface/pitted_surface_219.jpg,pitted_surface,2.7,0.056,2.4168,2.0,0.0645,42.7,условный брак
+data/images/pitted_surface/pitted_surface_22.jpg,pitted_surface,0.805,0.1374,1.5927,0.75,0.1884,43.81,условный брак
+data/images/pitted_surface/pitted_surface_220.jpg,pitted_surface,1.3175,0.1418,4.4821,0.25,0.1456,47.52,условный брак
+data/images/pitted_surface/pitted_surface_221.jpg,pitted_surface,1.0325,0.1105,2.2327,0.75,0.1188,41.2,условный брак
+data/images/pitted_surface/pitted_surface_222.jpg,pitted_surface,1.755,0.0809,1.9134,1.0,0.0941,40.68,условный брак
+data/images/pitted_surface/pitted_surface_223.jpg,pitted_surface,4.245,0.1022,1.4592,1.0,0.1151,38.86,годен
+data/images/pitted_surface/pitted_surface_224.jpg,pitted_surface,1.5425,0.0926,1.9782,1.25,0.0999,42.75,условный брак
+data/images/pitted_surface/pitted_surface_225.jpg,pitted_surface,2.2425,0.1413,17.0501,0.75,0.1135,58.55,условный брак
+data/images/pitted_surface/pitted_surface_226.jpg,pitted_surface,3.87,0.0977,1.6812,2.5,0.0783,42.18,условный брак
+data/images/pitted_surface/pitted_surface_227.jpg,pitted_surface,0.27,0.0661,1.0,0.0,0.0743,28.29,годен
+data/images/pitted_surface/pitted_surface_228.jpg,pitted_surface,1.1025,0.1715,2.4828,0.75,0.1449,45.21,условный брак
+data/images/pitted_surface/pitted_surface_229.jpg,pitted_surface,1.0475,0.2037,2.0195,1.0,0.184,45.11,условный брак
+data/images/pitted_surface/pitted_surface_23.jpg,pitted_surface,0.0375,0.178,1.0,0.0,0.2494,45.75,условный брак
+data/images/pitted_surface/pitted_surface_230.jpg,pitted_surface,5.0325,0.1812,2.7193,5.75,0.1701,60.84,брак
+data/images/pitted_surface/pitted_surface_231.jpg,pitted_surface,2.4975,0.2197,2.9325,2.75,0.2078,58.88,условный брак
+data/images/pitted_surface/pitted_surface_232.jpg,pitted_surface,1.7525,0.1222,2.6073,1.75,0.0987,42.43,условный брак
+data/images/pitted_surface/pitted_surface_233.jpg,pitted_surface,2.595,0.0897,1.6993,2.75,0.065,44.01,условный брак
+data/images/pitted_surface/pitted_surface_234.jpg,pitted_surface,1.28,0.0798,1.3201,1.25,0.0684,36.7,годен
+data/images/pitted_surface/pitted_surface_235.jpg,pitted_surface,3.59,0.049,2.8768,2.25,0.0489,41.48,условный брак
+data/images/pitted_surface/pitted_surface_236.jpg,pitted_surface,4.505,0.1418,1.971,4.25,0.1391,62.46,брак
+data/images/pitted_surface/pitted_surface_237.jpg,pitted_surface,5.2975,0.1534,2.0969,4.25,0.1566,63.68,брак
+data/images/pitted_surface/pitted_surface_238.jpg,pitted_surface,2.2175,0.1633,2.4106,2.5,0.1734,45.84,условный брак
+data/images/pitted_surface/pitted_surface_239.jpg,pitted_surface,1.225,0.2055,2.4369,1.25,0.2345,44.92,условный брак
+data/images/pitted_surface/pitted_surface_24.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2824,35.65,годен
+data/images/pitted_surface/pitted_surface_240.jpg,pitted_surface,5.0125,0.1966,2.8363,6.25,0.232,69.54,брак
+data/images/pitted_surface/pitted_surface_25.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2792,35.12,годен
+data/images/pitted_surface/pitted_surface_26.jpg,pitted_surface,0.0225,0.161,1.0,0.0,0.2702,42.57,условный брак
+data/images/pitted_surface/pitted_surface_27.jpg,pitted_surface,2.47,0.1574,2.6572,2.5,0.1879,56.04,условный брак
+data/images/pitted_surface/pitted_surface_28.jpg,pitted_surface,1.175,0.109,2.1711,0.25,0.1175,42.42,условный брак
+data/images/pitted_surface/pitted_surface_29.jpg,pitted_surface,1.0825,0.1178,3.1015,0.25,0.1512,38.32,годен
+data/images/pitted_surface/pitted_surface_3.jpg,pitted_surface,0.315,0.1261,1.0,0.0,0.1565,31.12,годен
+data/images/pitted_surface/pitted_surface_30.jpg,pitted_surface,0.16,0.1325,2.7967,0.25,0.1967,38.33,годен
+data/images/pitted_surface/pitted_surface_31.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2585,35.6,годен
+data/images/pitted_surface/pitted_surface_32.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2915,41.16,условный брак
+data/images/pitted_surface/pitted_surface_33.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2709,33.37,годен
+data/images/pitted_surface/pitted_surface_34.jpg,pitted_surface,0.8825,0.1766,2.7339,0.75,0.2276,39.49,годен
+data/images/pitted_surface/pitted_surface_35.jpg,pitted_surface,0.0675,0.0796,1.0,0.0,0.1025,23.29,годен
+data/images/pitted_surface/pitted_surface_36.jpg,pitted_surface,0.2025,0.1088,1.0,0.0,0.1487,30.95,годен
+data/images/pitted_surface/pitted_surface_37.jpg,pitted_surface,0.0225,0.1296,1.0,0.0,0.1892,34.7,годен
+data/images/pitted_surface/pitted_surface_38.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2279,31.19,годен
+data/images/pitted_surface/pitted_surface_39.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2775,35.6,годен
+data/images/pitted_surface/pitted_surface_4.jpg,pitted_surface,4.67,0.0618,2.3533,2.0,0.0703,46.96,условный брак
+data/images/pitted_surface/pitted_surface_40.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2414,37.73,годен
+data/images/pitted_surface/pitted_surface_41.jpg,pitted_surface,0.5925,0.1479,2.3003,0.25,0.2047,41.13,условный брак
+data/images/pitted_surface/pitted_surface_42.jpg,pitted_surface,1.1025,0.0864,1.8522,1.5,0.086,34.81,годен
+data/images/pitted_surface/pitted_surface_43.jpg,pitted_surface,0.3725,0.0878,1.0,0.0,0.1173,34.0,годен
+data/images/pitted_surface/pitted_surface_44.jpg,pitted_surface,0.1425,0.0846,1.0,0.0,0.1312,25.92,годен
+data/images/pitted_surface/pitted_surface_45.jpg,pitted_surface,0.2125,0.1105,1.0,0.0,0.1525,36.15,годен
+data/images/pitted_surface/pitted_surface_46.jpg,pitted_surface,0.6225,0.0942,1.0,0.0,0.1188,33.54,годен
+data/images/pitted_surface/pitted_surface_47.jpg,pitted_surface,0.7125,0.1275,1.8058,0.75,0.1032,37.39,годен
+data/images/pitted_surface/pitted_surface_48.jpg,pitted_surface,0.1,0.1109,1.0,0.0,0.1412,40.07,условный брак
+data/images/pitted_surface/pitted_surface_49.jpg,pitted_surface,0.0825,0.0971,1.0,0.0,0.1081,28.78,годен
+data/images/pitted_surface/pitted_surface_5.jpg,pitted_surface,0.1175,0.0986,1.0,0.0,0.1411,41.42,условный брак
+data/images/pitted_surface/pitted_surface_50.jpg,pitted_surface,2.4675,0.1834,1.4132,2.5,0.1944,52.88,условный брак
+data/images/pitted_surface/pitted_surface_51.jpg,pitted_surface,0.9725,0.1374,2.4375,0.75,0.1971,40.48,условный брак
+data/images/pitted_surface/pitted_surface_52.jpg,pitted_surface,0.2775,0.117,1.0,0.0,0.1439,34.89,годен
+data/images/pitted_surface/pitted_surface_53.jpg,pitted_surface,1.1375,0.1186,2.2675,0.5,0.1404,36.77,годен
+data/images/pitted_surface/pitted_surface_54.jpg,pitted_surface,1.8575,0.0983,2.509,0.75,0.1063,38.45,годен
+data/images/pitted_surface/pitted_surface_55.jpg,pitted_surface,2.6075,0.2319,2.3824,2.75,0.2937,66.21,брак
+data/images/pitted_surface/pitted_surface_56.jpg,pitted_surface,1.0375,0.1468,2.608,1.5,0.219,51.96,условный брак
+data/images/pitted_surface/pitted_surface_57.jpg,pitted_surface,0.045,0.1269,1.0,0.0,0.1686,33.28,годен
+data/images/pitted_surface/pitted_surface_58.jpg,pitted_surface,0.47,0.0873,2.5999,0.25,0.1085,40.22,условный брак
+data/images/pitted_surface/pitted_surface_59.jpg,pitted_surface,0.9275,0.2112,3.2419,0.75,0.2896,60.35,брак
+data/images/pitted_surface/pitted_surface_6.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.1868,36.39,годен
+data/images/pitted_surface/pitted_surface_60.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.2635,36.82,годен
+data/images/pitted_surface/pitted_surface_61.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.1812,35.81,годен
+data/images/pitted_surface/pitted_surface_62.jpg,pitted_surface,1.19,0.0897,3.2471,1.25,0.0985,34.41,годен
+data/images/pitted_surface/pitted_surface_63.jpg,pitted_surface,0.09,0.087,1.0,0.0,0.1167,30.0,годен
+data/images/pitted_surface/pitted_surface_64.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.158,25.66,годен
+data/images/pitted_surface/pitted_surface_65.jpg,pitted_surface,0.03,0.114,1.0,0.0,0.1722,35.79,годен
+data/images/pitted_surface/pitted_surface_66.jpg,pitted_surface,0.045,0.1435,1.0,0.0,0.1841,35.08,годен
+data/images/pitted_surface/pitted_surface_67.jpg,pitted_surface,2.7725,0.1119,4.7563,2.0,0.1152,52.91,условный брак
+data/images/pitted_surface/pitted_surface_68.jpg,pitted_surface,2.84,0.0671,1.9963,1.75,0.0824,50.29,условный брак
+data/images/pitted_surface/pitted_surface_69.jpg,pitted_surface,1.1975,0.0748,2.6577,1.5,0.0741,38.55,годен
+data/images/pitted_surface/pitted_surface_7.jpg,pitted_surface,0.0975,0.152,1.0,0.0,0.2045,40.64,условный брак
+data/images/pitted_surface/pitted_surface_70.jpg,pitted_surface,0.715,0.0842,1.8344,0.5,0.098,34.15,годен
+data/images/pitted_surface/pitted_surface_71.jpg,pitted_surface,1.4775,0.0795,1.9499,1.5,0.0814,39.22,годен
+data/images/pitted_surface/pitted_surface_72.jpg,pitted_surface,0.075,0.115,1.0,0.0,0.1503,34.35,годен
+data/images/pitted_surface/pitted_surface_73.jpg,pitted_surface,1.2275,0.1259,1.8875,0.5,0.1393,42.5,условный брак
+data/images/pitted_surface/pitted_surface_74.jpg,pitted_surface,0.915,0.1009,2.2559,1.5,0.1179,45.75,условный брак
+data/images/pitted_surface/pitted_surface_75.jpg,pitted_surface,1.62,0.173,14.6615,0.25,0.1671,70.43,брак
+data/images/pitted_surface/pitted_surface_76.jpg,pitted_surface,0.37,0.127,1.0,0.0,0.1776,38.35,годен
+data/images/pitted_surface/pitted_surface_77.jpg,pitted_surface,0.955,0.1568,1.708,1.0,0.1781,46.75,условный брак
+data/images/pitted_surface/pitted_surface_78.jpg,pitted_surface,1.3575,0.1788,11.8586,0.75,0.1747,60.54,брак
+data/images/pitted_surface/pitted_surface_79.jpg,pitted_surface,0.2375,0.138,1.0,0.0,0.1828,37.2,годен
+data/images/pitted_surface/pitted_surface_8.jpg,pitted_surface,0.0,0.0,1.0,0.0,0.1992,35.07,годен
+data/images/pitted_surface/pitted_surface_80.jpg,pitted_surface,0.42,0.1538,1.0,0.0,0.181,42.15,условный брак
+data/images/pitted_surface/pitted_surface_81.jpg,pitted_surface,0.1175,0.0686,1.0,0.0,0.0949,30.17,годен
+data/images/pitted_surface/pitted_surface_82.jpg,pitted_surface,0.585,0.0863,1.5564,0.5,0.0961,37.63,годен
+data/images/pitted_surface/pitted_surface_83.jpg,pitted_surface,1.225,0.1749,1.675,1.0,0.1847,48.19,условный брак
+data/images/pitted_surface/pitted_surface_84.jpg,pitted_surface,0.18,0.1159,1.7426,0.25,0.1474,41.7,условный брак
+data/images/pitted_surface/pitted_surface_85.jpg,pitted_surface,0.17,0.0841,1.0,0.0,0.0986,31.54,годен
+data/images/pitted_surface/pitted_surface_86.jpg,pitted_surface,0.2375,0.0846,1.0,0.0,0.0802,28.19,годен
+data/images/pitted_surface/pitted_surface_87.jpg,pitted_surface,7.855,0.0507,3.2674,3.0,0.0537,61.37,брак
+data/images/pitted_surface/pitted_surface_88.jpg,pitted_surface,1.3225,0.0911,3.9634,1.25,0.1135,33.1,годен
+data/images/pitted_surface/pitted_surface_89.jpg,pitted_surface,4.5875,0.0672,2.1402,3.75,0.0686,53.81,условный брак
+data/images/pitted_surface/pitted_surface_9.jpg,pitted_surface,0.5425,0.0692,1.6158,0.5,0.0905,18.42,годен
+data/images/pitted_surface/pitted_surface_90.jpg,pitted_surface,1.5875,0.1056,1.7497,1.75,0.1013,34.78,годен
+data/images/pitted_surface/pitted_surface_91.jpg,pitted_surface,2.255,0.127,1.3323,2.0,0.1142,46.62,условный брак
+data/images/pitted_surface/pitted_surface_92.jpg,pitted_surface,2.815,0.1397,2.4629,2.5,0.1597,55.18,условный брак
+data/images/pitted_surface/pitted_surface_93.jpg,pitted_surface,2.4275,0.1305,2.0101,1.75,0.1407,43.12,условный брак
+data/images/pitted_surface/pitted_surface_94.jpg,pitted_surface,0.98,0.1392,1.9082,0.5,0.136,37.7,годен
+data/images/pitted_surface/pitted_surface_95.jpg,pitted_surface,0.3025,0.1025,2.2116,0.25,0.1109,41.24,условный брак
+data/images/pitted_surface/pitted_surface_96.jpg,pitted_surface,2.4275,0.1329,1.6539,1.0,0.1312,42.62,условный брак
+data/images/pitted_surface/pitted_surface_97.jpg,pitted_surface,1.295,0.077,2.0098,0.75,0.0885,45.82,условный брак
+data/images/pitted_surface/pitted_surface_98.jpg,pitted_surface,4.62,0.1216,2.3236,2.0,0.1426,54.63,условный брак
+data/images/pitted_surface/pitted_surface_99.jpg,pitted_surface,5.4675,0.1267,2.0839,2.0,0.1545,58.82,условный брак
+data/images/rolled-in_scale/rolled-in_scale_1.jpg,rolled-in_scale,0.755,0.1261,1.9942,0.5,0.1467,38.79,годен
+data/images/rolled-in_scale/rolled-in_scale_10.jpg,rolled-in_scale,1.2575,0.1439,2.1643,1.75,0.1467,38.72,годен
+data/images/rolled-in_scale/rolled-in_scale_100.jpg,rolled-in_scale,0.945,0.1187,3.095,1.0,0.1219,31.07,годен
+data/images/rolled-in_scale/rolled-in_scale_101.jpg,rolled-in_scale,0.5125,0.1512,4.3413,0.25,0.1643,38.21,годен
+data/images/rolled-in_scale/rolled-in_scale_102.jpg,rolled-in_scale,0.81,0.1245,2.101,1.0,0.1265,32.75,годен
+data/images/rolled-in_scale/rolled-in_scale_103.jpg,rolled-in_scale,1.255,0.1329,2.8575,1.0,0.1314,31.05,годен
+data/images/rolled-in_scale/rolled-in_scale_104.jpg,rolled-in_scale,0.9775,0.1382,1.9634,1.0,0.1361,33.14,годен
+data/images/rolled-in_scale/rolled-in_scale_105.jpg,rolled-in_scale,0.7425,0.1401,2.8601,0.75,0.1423,32.44,годен
+data/images/rolled-in_scale/rolled-in_scale_106.jpg,rolled-in_scale,0.8725,0.1419,2.1088,1.0,0.1408,38.35,годен
+data/images/rolled-in_scale/rolled-in_scale_107.jpg,rolled-in_scale,0.345,0.1381,1.0,0.0,0.1356,27.69,годен
+data/images/rolled-in_scale/rolled-in_scale_108.jpg,rolled-in_scale,0.4525,0.1361,1.9309,0.25,0.1354,29.45,годен
+data/images/rolled-in_scale/rolled-in_scale_109.jpg,rolled-in_scale,1.025,0.1388,2.0035,1.25,0.1384,34.77,годен
+data/images/rolled-in_scale/rolled-in_scale_11.jpg,rolled-in_scale,0.605,0.2086,2.6586,1.0,0.2219,43.56,условный брак
+data/images/rolled-in_scale/rolled-in_scale_110.jpg,rolled-in_scale,0.5525,0.1599,2.1921,0.75,0.1517,37.23,годен
+data/images/rolled-in_scale/rolled-in_scale_111.jpg,rolled-in_scale,0.71,0.1316,1.9727,1.0,0.1469,29.74,годен
+data/images/rolled-in_scale/rolled-in_scale_112.jpg,rolled-in_scale,0.97,0.1417,2.2321,1.25,0.1478,32.06,годен
+data/images/rolled-in_scale/rolled-in_scale_113.jpg,rolled-in_scale,1.055,0.147,1.8761,1.0,0.1622,40.38,условный брак
+data/images/rolled-in_scale/rolled-in_scale_114.jpg,rolled-in_scale,1.77,0.1367,2.3381,2.0,0.1619,39.43,годен
+data/images/rolled-in_scale/rolled-in_scale_115.jpg,rolled-in_scale,1.38,0.1473,2.4707,0.75,0.158,31.68,годен
+data/images/rolled-in_scale/rolled-in_scale_116.jpg,rolled-in_scale,0.78,0.1371,1.6503,1.0,0.1378,34.72,годен
+data/images/rolled-in_scale/rolled-in_scale_117.jpg,rolled-in_scale,0.43,0.1523,1.6997,0.5,0.1644,34.79,годен
+data/images/rolled-in_scale/rolled-in_scale_118.jpg,rolled-in_scale,1.31,0.1522,1.7493,1.25,0.1441,30.16,годен
+data/images/rolled-in_scale/rolled-in_scale_119.jpg,rolled-in_scale,1.645,0.1431,2.7612,1.75,0.1419,41.25,условный брак
+data/images/rolled-in_scale/rolled-in_scale_12.jpg,rolled-in_scale,1.875,0.2044,1.8592,1.5,0.2197,48.09,условный брак
+data/images/rolled-in_scale/rolled-in_scale_120.jpg,rolled-in_scale,0.43,0.1448,1.7096,0.5,0.1691,34.35,годен
+data/images/rolled-in_scale/rolled-in_scale_121.jpg,rolled-in_scale,0.67,0.1684,2.6077,0.75,0.1993,41.5,условный брак
+data/images/rolled-in_scale/rolled-in_scale_122.jpg,rolled-in_scale,1.37,0.1605,3.0248,1.75,0.168,36.8,годен
+data/images/rolled-in_scale/rolled-in_scale_123.jpg,rolled-in_scale,0.44,0.1834,4.0151,0.25,0.2063,42.75,условный брак
+data/images/rolled-in_scale/rolled-in_scale_124.jpg,rolled-in_scale,1.4075,0.1558,2.0089,1.75,0.1626,38.41,годен
+data/images/rolled-in_scale/rolled-in_scale_125.jpg,rolled-in_scale,0.74,0.1391,1.8673,0.75,0.1518,31.59,годен
+data/images/rolled-in_scale/rolled-in_scale_126.jpg,rolled-in_scale,1.1075,0.1656,2.7395,1.25,0.1731,43.72,условный брак
+data/images/rolled-in_scale/rolled-in_scale_127.jpg,rolled-in_scale,0.545,0.1702,2.1717,0.75,0.1645,41.78,условный брак
+data/images/rolled-in_scale/rolled-in_scale_128.jpg,rolled-in_scale,0.2575,0.1831,1.6289,0.5,0.202,42.93,условный брак
+data/images/rolled-in_scale/rolled-in_scale_129.jpg,rolled-in_scale,0.4075,0.1615,2.3593,0.75,0.1772,41.46,условный брак
+data/images/rolled-in_scale/rolled-in_scale_13.jpg,rolled-in_scale,1.3325,0.1876,1.8223,1.5,0.2091,41.84,условный брак
+data/images/rolled-in_scale/rolled-in_scale_130.jpg,rolled-in_scale,1.1325,0.1645,2.3849,1.5,0.1816,41.94,условный брак
+data/images/rolled-in_scale/rolled-in_scale_131.jpg,rolled-in_scale,1.225,0.1717,1.7104,1.5,0.1874,42.91,условный брак
+data/images/rolled-in_scale/rolled-in_scale_132.jpg,rolled-in_scale,0.91,0.1631,1.7502,0.75,0.1802,36.82,годен
+data/images/rolled-in_scale/rolled-in_scale_133.jpg,rolled-in_scale,0.965,0.1787,2.2205,1.0,0.1887,39.95,годен
+data/images/rolled-in_scale/rolled-in_scale_134.jpg,rolled-in_scale,0.4725,0.1823,1.4513,0.25,0.1918,37.96,годен
+data/images/rolled-in_scale/rolled-in_scale_135.jpg,rolled-in_scale,0.415,0.1713,3.3808,0.25,0.1842,37.89,годен
+data/images/rolled-in_scale/rolled-in_scale_136.jpg,rolled-in_scale,0.89,0.1834,2.0461,1.25,0.185,36.59,годен
+data/images/rolled-in_scale/rolled-in_scale_137.jpg,rolled-in_scale,0.8375,0.1639,1.8905,0.75,0.1725,34.44,годен
+data/images/rolled-in_scale/rolled-in_scale_138.jpg,rolled-in_scale,0.855,0.1855,3.443,0.5,0.182,43.19,условный брак
+data/images/rolled-in_scale/rolled-in_scale_139.jpg,rolled-in_scale,0.335,0.1952,1.4148,0.25,0.2149,36.06,годен
+data/images/rolled-in_scale/rolled-in_scale_14.jpg,rolled-in_scale,0.7925,0.1684,2.3379,1.0,0.1511,38.13,годен
+data/images/rolled-in_scale/rolled-in_scale_140.jpg,rolled-in_scale,0.7475,0.1796,1.3934,0.75,0.1784,38.42,годен
+data/images/rolled-in_scale/rolled-in_scale_141.jpg,rolled-in_scale,1.1525,0.1833,2.3942,0.75,0.1998,38.97,годен
+data/images/rolled-in_scale/rolled-in_scale_142.jpg,rolled-in_scale,0.5225,0.19,2.0171,0.75,0.2082,41.7,условный брак
+data/images/rolled-in_scale/rolled-in_scale_143.jpg,rolled-in_scale,0.3475,0.1854,1.7055,0.5,0.1907,37.2,годен
+data/images/rolled-in_scale/rolled-in_scale_144.jpg,rolled-in_scale,0.5325,0.1732,1.5338,0.5,0.1958,30.52,годен
+data/images/rolled-in_scale/rolled-in_scale_145.jpg,rolled-in_scale,0.64,0.1664,1.5232,1.0,0.1817,41.75,условный брак
+data/images/rolled-in_scale/rolled-in_scale_146.jpg,rolled-in_scale,0.8025,0.1587,2.4204,0.5,0.1703,34.23,годен
+data/images/rolled-in_scale/rolled-in_scale_147.jpg,rolled-in_scale,1.0175,0.1725,1.9389,1.0,0.1817,31.62,годен
+data/images/rolled-in_scale/rolled-in_scale_148.jpg,rolled-in_scale,0.79,0.1699,1.8113,1.0,0.1695,32.39,годен
+data/images/rolled-in_scale/rolled-in_scale_149.jpg,rolled-in_scale,1.5125,0.1729,3.1792,1.5,0.1842,39.85,годен
+data/images/rolled-in_scale/rolled-in_scale_15.jpg,rolled-in_scale,0.8525,0.1795,3.5082,1.0,0.1543,40.58,условный брак
+data/images/rolled-in_scale/rolled-in_scale_150.jpg,rolled-in_scale,1.9775,0.1853,2.2162,2.25,0.2038,45.41,условный брак
+data/images/rolled-in_scale/rolled-in_scale_151.jpg,rolled-in_scale,2.275,0.1723,1.353,3.0,0.1836,44.22,условный брак
+data/images/rolled-in_scale/rolled-in_scale_152.jpg,rolled-in_scale,1.82,0.1814,1.7322,2.25,0.1995,47.02,условный брак
+data/images/rolled-in_scale/rolled-in_scale_153.jpg,rolled-in_scale,1.745,0.1863,1.7118,2.5,0.1903,46.06,условный брак
+data/images/rolled-in_scale/rolled-in_scale_154.jpg,rolled-in_scale,0.2725,0.1626,2.4375,0.25,0.1852,36.44,годен
+data/images/rolled-in_scale/rolled-in_scale_155.jpg,rolled-in_scale,1.1925,0.1851,1.966,1.0,0.184,41.12,условный брак
+data/images/rolled-in_scale/rolled-in_scale_156.jpg,rolled-in_scale,0.9275,0.1751,1.8715,1.25,0.1879,41.42,условный брак
+data/images/rolled-in_scale/rolled-in_scale_157.jpg,rolled-in_scale,0.6925,0.1675,3.1615,0.5,0.1705,29.67,годен
+data/images/rolled-in_scale/rolled-in_scale_158.jpg,rolled-in_scale,0.115,0.1674,1.0,0.0,0.1994,30.24,годен
+data/images/rolled-in_scale/rolled-in_scale_159.jpg,rolled-in_scale,1.1525,0.179,2.7633,0.75,0.1865,31.71,годен
+data/images/rolled-in_scale/rolled-in_scale_16.jpg,rolled-in_scale,1.6575,0.1691,2.711,2.0,0.1648,43.48,условный брак
+data/images/rolled-in_scale/rolled-in_scale_160.jpg,rolled-in_scale,0.9875,0.182,3.1184,0.5,0.1872,40.33,условный брак
+data/images/rolled-in_scale/rolled-in_scale_161.jpg,rolled-in_scale,0.2575,0.1558,1.0,0.0,0.1884,35.13,годен
+data/images/rolled-in_scale/rolled-in_scale_162.jpg,rolled-in_scale,0.875,0.1734,1.6791,0.5,0.1978,41.58,условный брак
+data/images/rolled-in_scale/rolled-in_scale_163.jpg,rolled-in_scale,1.1075,0.1834,1.6279,1.0,0.206,40.36,условный брак
+data/images/rolled-in_scale/rolled-in_scale_164.jpg,rolled-in_scale,0.6275,0.1881,1.5604,0.75,0.1969,35.19,годен
+data/images/rolled-in_scale/rolled-in_scale_165.jpg,rolled-in_scale,0.8175,0.169,1.424,0.75,0.1906,38.09,годен
+data/images/rolled-in_scale/rolled-in_scale_166.jpg,rolled-in_scale,1.185,0.1595,2.148,0.75,0.1798,35.69,годен
+data/images/rolled-in_scale/rolled-in_scale_167.jpg,rolled-in_scale,0.795,0.1571,1.5332,0.25,0.1748,33.62,годен
+data/images/rolled-in_scale/rolled-in_scale_168.jpg,rolled-in_scale,0.645,0.1799,2.0206,0.75,0.1969,41.88,условный брак
+data/images/rolled-in_scale/rolled-in_scale_169.jpg,rolled-in_scale,0.585,0.1691,2.5264,1.0,0.1881,36.43,годен
+data/images/rolled-in_scale/rolled-in_scale_17.jpg,rolled-in_scale,1.5075,0.1607,2.7044,1.25,0.1668,43.88,условный брак
+data/images/rolled-in_scale/rolled-in_scale_170.jpg,rolled-in_scale,1.09,0.1722,2.1185,0.5,0.1964,41.01,условный брак
+data/images/rolled-in_scale/rolled-in_scale_171.jpg,rolled-in_scale,0.825,0.1845,2.341,0.25,0.198,34.3,годен
+data/images/rolled-in_scale/rolled-in_scale_172.jpg,rolled-in_scale,1.065,0.1862,2.1298,1.5,0.2059,45.96,условный брак
+data/images/rolled-in_scale/rolled-in_scale_173.jpg,rolled-in_scale,0.9025,0.1832,1.4421,0.75,0.2024,40.5,условный брак
+data/images/rolled-in_scale/rolled-in_scale_174.jpg,rolled-in_scale,1.275,0.186,1.9493,1.0,0.2121,41.6,условный брак
+data/images/rolled-in_scale/rolled-in_scale_175.jpg,rolled-in_scale,1.03,0.1884,2.2207,1.0,0.2035,37.79,годен
+data/images/rolled-in_scale/rolled-in_scale_176.jpg,rolled-in_scale,0.77,0.1985,2.0111,1.25,0.1905,36.67,годен
+data/images/rolled-in_scale/rolled-in_scale_177.jpg,rolled-in_scale,1.69,0.2005,1.9663,2.0,0.2342,44.67,условный брак
+data/images/rolled-in_scale/rolled-in_scale_178.jpg,rolled-in_scale,1.39,0.1901,2.7046,1.0,0.218,45.94,условный брак
+data/images/rolled-in_scale/rolled-in_scale_179.jpg,rolled-in_scale,0.775,0.193,2.1601,0.75,0.2047,35.82,годен
+data/images/rolled-in_scale/rolled-in_scale_18.jpg,rolled-in_scale,1.34,0.1725,2.5253,1.75,0.1811,44.17,условный брак
+data/images/rolled-in_scale/rolled-in_scale_180.jpg,rolled-in_scale,0.775,0.1888,2.757,0.75,0.2069,35.99,годен
+data/images/rolled-in_scale/rolled-in_scale_181.jpg,rolled-in_scale,0.4425,0.1847,1.4328,0.25,0.1924,33.87,годен
+data/images/rolled-in_scale/rolled-in_scale_182.jpg,rolled-in_scale,1.14,0.1785,1.9459,1.0,0.1918,39.84,годен
+data/images/rolled-in_scale/rolled-in_scale_183.jpg,rolled-in_scale,1.23,0.1653,2.0203,1.5,0.1909,50.24,условный брак
+data/images/rolled-in_scale/rolled-in_scale_184.jpg,rolled-in_scale,1.1125,0.18,2.6902,1.0,0.2155,36.89,годен
+data/images/rolled-in_scale/rolled-in_scale_185.jpg,rolled-in_scale,0.9725,0.1688,2.7889,1.0,0.1975,46.67,условный брак
+data/images/rolled-in_scale/rolled-in_scale_186.jpg,rolled-in_scale,0.8325,0.1664,2.5417,0.5,0.1852,38.34,годен
+data/images/rolled-in_scale/rolled-in_scale_187.jpg,rolled-in_scale,0.5975,0.1853,2.0825,0.5,0.1845,38.54,годен
+data/images/rolled-in_scale/rolled-in_scale_188.jpg,rolled-in_scale,0.635,0.1629,1.0,0.0,0.1944,33.07,годен
+data/images/rolled-in_scale/rolled-in_scale_189.jpg,rolled-in_scale,0.9575,0.1607,2.1233,0.75,0.1818,39.08,годен
+data/images/rolled-in_scale/rolled-in_scale_19.jpg,rolled-in_scale,1.21,0.1777,2.4294,0.5,0.1861,38.44,годен
+data/images/rolled-in_scale/rolled-in_scale_190.jpg,rolled-in_scale,1.0475,0.1468,1.8115,1.0,0.1664,41.82,условный брак
+data/images/rolled-in_scale/rolled-in_scale_191.jpg,rolled-in_scale,0.945,0.1397,1.8734,1.0,0.1599,33.37,годен
+data/images/rolled-in_scale/rolled-in_scale_192.jpg,rolled-in_scale,0.665,0.1472,1.8142,0.75,0.1598,38.54,годен
+data/images/rolled-in_scale/rolled-in_scale_193.jpg,rolled-in_scale,1.3525,0.1532,1.9953,1.25,0.1802,36.36,годен
+data/images/rolled-in_scale/rolled-in_scale_194.jpg,rolled-in_scale,0.7725,0.1369,2.6321,0.75,0.1669,35.86,годен
+data/images/rolled-in_scale/rolled-in_scale_195.jpg,rolled-in_scale,1.2275,0.1425,1.5725,1.25,0.1492,31.18,годен
+data/images/rolled-in_scale/rolled-in_scale_196.jpg,rolled-in_scale,0.75,0.1553,3.5659,0.25,0.1877,40.7,условный брак
+data/images/rolled-in_scale/rolled-in_scale_197.jpg,rolled-in_scale,1.4125,0.1458,2.1126,2.0,0.1587,45.65,условный брак
+data/images/rolled-in_scale/rolled-in_scale_198.jpg,rolled-in_scale,2.1425,0.1563,1.444,2.0,0.1787,41.47,условный брак
+data/images/rolled-in_scale/rolled-in_scale_199.jpg,rolled-in_scale,1.9525,0.1577,1.7573,1.75,0.1811,40.75,условный брак
+data/images/rolled-in_scale/rolled-in_scale_2.jpg,rolled-in_scale,0.325,0.1604,1.5481,0.5,0.1698,28.51,годен
+data/images/rolled-in_scale/rolled-in_scale_20.jpg,rolled-in_scale,1.2625,0.1639,1.7004,1.25,0.1703,37.06,годен
+data/images/rolled-in_scale/rolled-in_scale_200.jpg,rolled-in_scale,1.2225,0.1426,2.1609,1.5,0.1644,31.93,годен
+data/images/rolled-in_scale/rolled-in_scale_201.jpg,rolled-in_scale,0.75,0.1494,1.304,1.0,0.169,30.63,годен
+data/images/rolled-in_scale/rolled-in_scale_202.jpg,rolled-in_scale,0.99,0.1704,2.566,1.25,0.1801,41.03,условный брак
+data/images/rolled-in_scale/rolled-in_scale_203.jpg,rolled-in_scale,1.13,0.1474,2.2542,1.5,0.1575,43.42,условный брак
+data/images/rolled-in_scale/rolled-in_scale_204.jpg,rolled-in_scale,0.7475,0.1446,3.1274,0.5,0.1689,48.25,условный брак
+data/images/rolled-in_scale/rolled-in_scale_205.jpg,rolled-in_scale,1.1375,0.1581,1.9991,1.0,0.1845,35.82,годен
+data/images/rolled-in_scale/rolled-in_scale_206.jpg,rolled-in_scale,1.16,0.1436,2.6782,0.75,0.1763,43.79,условный брак
+data/images/rolled-in_scale/rolled-in_scale_207.jpg,rolled-in_scale,0.9725,0.1444,2.1364,1.0,0.1668,37.45,годен
+data/images/rolled-in_scale/rolled-in_scale_208.jpg,rolled-in_scale,1.8875,0.1605,1.8563,1.75,0.1841,41.29,условный брак
+data/images/rolled-in_scale/rolled-in_scale_209.jpg,rolled-in_scale,1.3625,0.1373,2.6507,1.5,0.1577,40.95,условный брак
+data/images/rolled-in_scale/rolled-in_scale_21.jpg,rolled-in_scale,1.5275,0.1585,1.531,1.75,0.1659,39.37,годен
+data/images/rolled-in_scale/rolled-in_scale_210.jpg,rolled-in_scale,1.0825,0.1345,2.2205,1.5,0.1497,37.36,годен
+data/images/rolled-in_scale/rolled-in_scale_211.jpg,rolled-in_scale,1.7475,0.1535,2.1846,1.75,0.1632,39.23,годен
+data/images/rolled-in_scale/rolled-in_scale_212.jpg,rolled-in_scale,1.1175,0.1592,1.9982,1.25,0.1741,32.69,годен
+data/images/rolled-in_scale/rolled-in_scale_213.jpg,rolled-in_scale,1.5775,0.1516,1.7029,1.75,0.1745,33.61,годен
+data/images/rolled-in_scale/rolled-in_scale_214.jpg,rolled-in_scale,1.6925,0.1502,1.6499,2.0,0.1733,43.11,условный брак
+data/images/rolled-in_scale/rolled-in_scale_215.jpg,rolled-in_scale,1.2375,0.1391,2.5372,1.25,0.1606,37.1,годен
+data/images/rolled-in_scale/rolled-in_scale_216.jpg,rolled-in_scale,1.72,0.1702,3.3961,2.25,0.1755,44.01,условный брак
+data/images/rolled-in_scale/rolled-in_scale_217.jpg,rolled-in_scale,0.9275,0.1222,3.5414,1.0,0.1336,36.89,годен
+data/images/rolled-in_scale/rolled-in_scale_218.jpg,rolled-in_scale,0.66,0.1298,2.5617,0.75,0.1474,37.46,годен
+data/images/rolled-in_scale/rolled-in_scale_219.jpg,rolled-in_scale,0.5125,0.124,1.249,0.25,0.1502,30.08,годен
+data/images/rolled-in_scale/rolled-in_scale_22.jpg,rolled-in_scale,0.715,0.1723,3.0905,0.75,0.1418,34.74,годен
+data/images/rolled-in_scale/rolled-in_scale_220.jpg,rolled-in_scale,0.5925,0.1041,1.0,0.0,0.1258,31.0,годен
+data/images/rolled-in_scale/rolled-in_scale_221.jpg,rolled-in_scale,0.5275,0.0921,1.2351,0.25,0.1097,32.04,годен
+data/images/rolled-in_scale/rolled-in_scale_222.jpg,rolled-in_scale,0.605,0.0994,2.071,1.0,0.1284,33.18,годен
+data/images/rolled-in_scale/rolled-in_scale_223.jpg,rolled-in_scale,0.35,0.1052,1.5899,0.25,0.1352,31.94,годен
+data/images/rolled-in_scale/rolled-in_scale_224.jpg,rolled-in_scale,0.7225,0.1307,1.9849,0.75,0.1626,38.9,годен
+data/images/rolled-in_scale/rolled-in_scale_225.jpg,rolled-in_scale,0.655,0.1361,1.0,0.0,0.1629,34.25,годен
+data/images/rolled-in_scale/rolled-in_scale_226.jpg,rolled-in_scale,0.545,0.1206,2.3831,1.0,0.1391,35.8,годен
+data/images/rolled-in_scale/rolled-in_scale_227.jpg,rolled-in_scale,0.9875,0.1224,2.4121,1.0,0.1425,37.24,годен
+data/images/rolled-in_scale/rolled-in_scale_228.jpg,rolled-in_scale,0.87,0.1238,1.3976,1.0,0.1459,34.47,годен
+data/images/rolled-in_scale/rolled-in_scale_229.jpg,rolled-in_scale,1.2325,0.1208,1.8061,1.75,0.14,31.45,годен
+data/images/rolled-in_scale/rolled-in_scale_23.jpg,rolled-in_scale,0.805,0.1491,1.5141,0.75,0.1549,36.3,годен
+data/images/rolled-in_scale/rolled-in_scale_230.jpg,rolled-in_scale,0.7275,0.1285,1.8749,0.5,0.1599,27.36,годен
+data/images/rolled-in_scale/rolled-in_scale_231.jpg,rolled-in_scale,0.3725,0.1097,1.0,0.0,0.1363,23.15,годен
+data/images/rolled-in_scale/rolled-in_scale_232.jpg,rolled-in_scale,0.2925,0.1028,3.6688,0.25,0.1265,37.42,годен
+data/images/rolled-in_scale/rolled-in_scale_233.jpg,rolled-in_scale,0.5525,0.1049,1.7986,0.5,0.1229,32.43,годен
+data/images/rolled-in_scale/rolled-in_scale_234.jpg,rolled-in_scale,0.54,0.117,2.3232,0.75,0.1393,38.32,годен
+data/images/rolled-in_scale/rolled-in_scale_235.jpg,rolled-in_scale,0.68,0.1244,1.558,0.5,0.1483,30.02,годен
+data/images/rolled-in_scale/rolled-in_scale_236.jpg,rolled-in_scale,0.44,0.1018,1.2754,0.25,0.1253,22.26,годен
+data/images/rolled-in_scale/rolled-in_scale_237.jpg,rolled-in_scale,0.9225,0.1093,2.5713,0.5,0.1252,31.23,годен
+data/images/rolled-in_scale/rolled-in_scale_238.jpg,rolled-in_scale,0.3575,0.1172,4.2053,0.25,0.143,35.6,годен
+data/images/rolled-in_scale/rolled-in_scale_239.jpg,rolled-in_scale,0.3425,0.1032,1.4349,0.25,0.124,27.29,годен
+data/images/rolled-in_scale/rolled-in_scale_24.jpg,rolled-in_scale,0.9975,0.1546,3.7022,0.75,0.1551,43.96,условный брак
+data/images/rolled-in_scale/rolled-in_scale_240.jpg,rolled-in_scale,0.6875,0.1099,2.3083,0.5,0.1293,29.75,годен
+data/images/rolled-in_scale/rolled-in_scale_25.jpg,rolled-in_scale,1.015,0.1586,2.1768,1.5,0.1514,39.27,годен
+data/images/rolled-in_scale/rolled-in_scale_26.jpg,rolled-in_scale,1.315,0.1573,2.2912,1.0,0.1506,33.54,годен
+data/images/rolled-in_scale/rolled-in_scale_27.jpg,rolled-in_scale,0.15,0.1705,1.0,0.0,0.1969,33.61,годен
+data/images/rolled-in_scale/rolled-in_scale_28.jpg,rolled-in_scale,0.96,0.1836,1.8789,0.75,0.2167,39.67,годен
+data/images/rolled-in_scale/rolled-in_scale_29.jpg,rolled-in_scale,0.88,0.1896,2.612,0.75,0.2056,37.87,годен
+data/images/rolled-in_scale/rolled-in_scale_3.jpg,rolled-in_scale,0.455,0.1427,1.8902,0.5,0.1665,32.17,годен
+data/images/rolled-in_scale/rolled-in_scale_30.jpg,rolled-in_scale,0.745,0.1304,2.1906,0.75,0.1443,32.76,годен
+data/images/rolled-in_scale/rolled-in_scale_31.jpg,rolled-in_scale,0.365,0.1374,1.3355,0.25,0.1385,28.1,годен
+data/images/rolled-in_scale/rolled-in_scale_32.jpg,rolled-in_scale,0.1975,0.1315,1.0,0.0,0.1402,34.18,годен
+data/images/rolled-in_scale/rolled-in_scale_33.jpg,rolled-in_scale,1.155,0.1621,2.3604,1.0,0.1869,38.99,годен
+data/images/rolled-in_scale/rolled-in_scale_34.jpg,rolled-in_scale,0.525,0.1846,2.3271,0.5,0.1991,37.04,годен
+data/images/rolled-in_scale/rolled-in_scale_35.jpg,rolled-in_scale,1.845,0.154,3.4514,2.0,0.1492,35.65,годен
+data/images/rolled-in_scale/rolled-in_scale_36.jpg,rolled-in_scale,1.7,0.1562,3.0327,2.25,0.1558,40.21,условный брак
+data/images/rolled-in_scale/rolled-in_scale_37.jpg,rolled-in_scale,1.475,0.1621,3.4297,1.5,0.1645,41.83,условный брак
+data/images/rolled-in_scale/rolled-in_scale_38.jpg,rolled-in_scale,1.995,0.1502,3.1827,2.25,0.1481,41.49,условный брак
+data/images/rolled-in_scale/rolled-in_scale_39.jpg,rolled-in_scale,1.515,0.1592,3.1948,1.5,0.1598,47.57,условный брак
+data/images/rolled-in_scale/rolled-in_scale_4.jpg,rolled-in_scale,0.5525,0.1528,1.7837,0.75,0.1739,33.99,годен
+data/images/rolled-in_scale/rolled-in_scale_40.jpg,rolled-in_scale,1.585,0.1618,3.8096,1.75,0.1674,50.02,условный брак
+data/images/rolled-in_scale/rolled-in_scale_41.jpg,rolled-in_scale,1.8425,0.1527,4.0725,2.75,0.1494,47.67,условный брак
+data/images/rolled-in_scale/rolled-in_scale_42.jpg,rolled-in_scale,1.5125,0.1623,3.8569,1.75,0.1621,44.67,условный брак
+data/images/rolled-in_scale/rolled-in_scale_43.jpg,rolled-in_scale,1.3525,0.1663,3.9211,1.5,0.1671,43.69,условный брак
+data/images/rolled-in_scale/rolled-in_scale_44.jpg,rolled-in_scale,1.33,0.149,2.7815,1.25,0.1601,39.48,годен
+data/images/rolled-in_scale/rolled-in_scale_45.jpg,rolled-in_scale,1.5675,0.1478,2.7557,1.5,0.1572,47.36,условный брак
+data/images/rolled-in_scale/rolled-in_scale_46.jpg,rolled-in_scale,1.04,0.1634,2.3714,1.25,0.179,30.13,годен
+data/images/rolled-in_scale/rolled-in_scale_47.jpg,rolled-in_scale,1.395,0.155,2.5235,1.25,0.177,32.2,годен
+data/images/rolled-in_scale/rolled-in_scale_48.jpg,rolled-in_scale,1.2325,0.1471,2.572,1.0,0.1621,35.89,годен
+data/images/rolled-in_scale/rolled-in_scale_49.jpg,rolled-in_scale,1.19,0.1544,2.4017,1.0,0.1773,38.76,годен
+data/images/rolled-in_scale/rolled-in_scale_5.jpg,rolled-in_scale,0.51,0.1603,2.5269,0.5,0.1834,39.24,годен
+data/images/rolled-in_scale/rolled-in_scale_50.jpg,rolled-in_scale,0.8625,0.1506,2.5193,0.25,0.1713,37.52,годен
+data/images/rolled-in_scale/rolled-in_scale_51.jpg,rolled-in_scale,0.7625,0.1504,2.3926,0.75,0.1609,34.3,годен
+data/images/rolled-in_scale/rolled-in_scale_52.jpg,rolled-in_scale,1.445,0.1415,2.6224,1.0,0.1517,42.01,условный брак
+data/images/rolled-in_scale/rolled-in_scale_53.jpg,rolled-in_scale,1.8625,0.1478,1.7158,1.5,0.1477,42.43,условный брак
+data/images/rolled-in_scale/rolled-in_scale_54.jpg,rolled-in_scale,1.755,0.1498,1.6159,1.75,0.1598,39.93,годен
+data/images/rolled-in_scale/rolled-in_scale_55.jpg,rolled-in_scale,1.4175,0.1572,1.843,1.5,0.1762,43.24,условный брак
+data/images/rolled-in_scale/rolled-in_scale_56.jpg,rolled-in_scale,2.1675,0.1482,1.8173,2.75,0.1517,43.98,условный брак
+data/images/rolled-in_scale/rolled-in_scale_57.jpg,rolled-in_scale,0.6725,0.1509,1.8482,1.0,0.1589,32.65,годен
+data/images/rolled-in_scale/rolled-in_scale_58.jpg,rolled-in_scale,1.1775,0.1628,1.5027,0.75,0.1703,38.71,годен
+data/images/rolled-in_scale/rolled-in_scale_59.jpg,rolled-in_scale,0.445,0.2012,1.5542,0.5,0.2277,38.72,годен
+data/images/rolled-in_scale/rolled-in_scale_6.jpg,rolled-in_scale,0.49,0.16,2.2454,0.5,0.1865,35.92,годен
+data/images/rolled-in_scale/rolled-in_scale_60.jpg,rolled-in_scale,0.625,0.2025,2.9583,0.75,0.2284,48.71,условный брак
+data/images/rolled-in_scale/rolled-in_scale_61.jpg,rolled-in_scale,0.91,0.1521,1.6005,1.25,0.1619,26.01,годен
+data/images/rolled-in_scale/rolled-in_scale_62.jpg,rolled-in_scale,0.6375,0.1982,1.8449,0.25,0.2167,32.42,годен
+data/images/rolled-in_scale/rolled-in_scale_63.jpg,rolled-in_scale,0.615,0.194,1.8575,0.5,0.2183,33.86,годен
+data/images/rolled-in_scale/rolled-in_scale_64.jpg,rolled-in_scale,0.9475,0.1364,2.0431,0.75,0.1447,32.53,годен
+data/images/rolled-in_scale/rolled-in_scale_65.jpg,rolled-in_scale,0.69,0.1413,2.1805,0.25,0.1538,32.0,годен
+data/images/rolled-in_scale/rolled-in_scale_66.jpg,rolled-in_scale,0.675,0.1413,3.3923,0.25,0.1626,30.26,годен
+data/images/rolled-in_scale/rolled-in_scale_67.jpg,rolled-in_scale,0.365,0.1453,1.9269,0.25,0.1501,27.61,годен
+data/images/rolled-in_scale/rolled-in_scale_68.jpg,rolled-in_scale,1.8725,0.1348,1.7134,1.5,0.1439,34.08,годен
+data/images/rolled-in_scale/rolled-in_scale_69.jpg,rolled-in_scale,1.38,0.1451,1.554,1.25,0.1535,46.01,условный брак
+data/images/rolled-in_scale/rolled-in_scale_7.jpg,rolled-in_scale,0.985,0.1843,2.5616,0.75,0.2041,47.9,условный брак
+data/images/rolled-in_scale/rolled-in_scale_70.jpg,rolled-in_scale,1.2725,0.1483,2.0321,1.5,0.168,36.95,годен
+data/images/rolled-in_scale/rolled-in_scale_71.jpg,rolled-in_scale,1.985,0.148,3.2141,2.0,0.1567,42.51,условный брак
+data/images/rolled-in_scale/rolled-in_scale_72.jpg,rolled-in_scale,1.4325,0.1587,1.966,1.75,0.17,35.52,годен
+data/images/rolled-in_scale/rolled-in_scale_73.jpg,rolled-in_scale,0.865,0.1806,1.5022,1.0,0.201,30.58,годен
+data/images/rolled-in_scale/rolled-in_scale_74.jpg,rolled-in_scale,0.6575,0.187,2.6439,0.75,0.2003,39.48,годен
+data/images/rolled-in_scale/rolled-in_scale_75.jpg,rolled-in_scale,0.9675,0.1897,3.4817,0.75,0.1726,37.41,годен
+data/images/rolled-in_scale/rolled-in_scale_76.jpg,rolled-in_scale,0.635,0.1523,1.8474,0.5,0.1557,33.03,годен
+data/images/rolled-in_scale/rolled-in_scale_77.jpg,rolled-in_scale,1.12,0.2014,3.1391,1.75,0.2364,41.17,условный брак
+data/images/rolled-in_scale/rolled-in_scale_78.jpg,rolled-in_scale,1.12,0.1995,2.9718,1.5,0.232,43.14,условный брак
+data/images/rolled-in_scale/rolled-in_scale_79.jpg,rolled-in_scale,0.705,0.1519,2.1203,0.75,0.1735,36.37,годен
+data/images/rolled-in_scale/rolled-in_scale_8.jpg,rolled-in_scale,1.12,0.157,2.1175,1.5,0.1654,40.13,условный брак
+data/images/rolled-in_scale/rolled-in_scale_80.jpg,rolled-in_scale,2.325,0.192,2.2635,2.5,0.2304,51.59,условный брак
+data/images/rolled-in_scale/rolled-in_scale_81.jpg,rolled-in_scale,1.5375,0.2081,2.5528,2.5,0.2353,44.25,условный брак
+data/images/rolled-in_scale/rolled-in_scale_82.jpg,rolled-in_scale,1.795,0.2105,2.4277,1.5,0.2336,50.72,условный брак
+data/images/rolled-in_scale/rolled-in_scale_83.jpg,rolled-in_scale,2.2625,0.1947,1.8128,2.5,0.2232,45.24,условный брак
+data/images/rolled-in_scale/rolled-in_scale_84.jpg,rolled-in_scale,0.945,0.1486,2.4185,1.0,0.1428,38.53,годен
+data/images/rolled-in_scale/rolled-in_scale_85.jpg,rolled-in_scale,1.325,0.1314,2.0255,1.25,0.132,35.32,годен
+data/images/rolled-in_scale/rolled-in_scale_86.jpg,rolled-in_scale,0.98,0.1392,2.3179,1.25,0.1454,30.7,годен
+data/images/rolled-in_scale/rolled-in_scale_87.jpg,rolled-in_scale,1.2925,0.1351,3.3064,1.0,0.1361,36.75,годен
+data/images/rolled-in_scale/rolled-in_scale_88.jpg,rolled-in_scale,0.88,0.1399,3.4757,0.75,0.1545,39.32,годен
+data/images/rolled-in_scale/rolled-in_scale_89.jpg,rolled-in_scale,0.7975,0.1393,3.4926,0.5,0.1589,39.67,годен
+data/images/rolled-in_scale/rolled-in_scale_9.jpg,rolled-in_scale,1.065,0.1487,2.946,1.0,0.1444,37.08,годен
+data/images/rolled-in_scale/rolled-in_scale_90.jpg,rolled-in_scale,0.8875,0.1364,3.593,0.5,0.1431,42.85,условный брак
+data/images/rolled-in_scale/rolled-in_scale_91.jpg,rolled-in_scale,0.7925,0.1403,2.1419,0.75,0.1582,38.74,годен
+data/images/rolled-in_scale/rolled-in_scale_92.jpg,rolled-in_scale,0.6125,0.1978,2.7062,0.75,0.2095,39.94,годен
+data/images/rolled-in_scale/rolled-in_scale_93.jpg,rolled-in_scale,0.77,0.1896,1.681,1.0,0.2149,42.54,условный брак
+data/images/rolled-in_scale/rolled-in_scale_94.jpg,rolled-in_scale,0.985,0.2205,1.9782,1.0,0.2303,50.81,условный брак
+data/images/rolled-in_scale/rolled-in_scale_95.jpg,rolled-in_scale,0.7525,0.132,3.4494,1.25,0.1347,45.2,условный брак
+data/images/rolled-in_scale/rolled-in_scale_96.jpg,rolled-in_scale,0.785,0.1358,1.5106,0.25,0.1365,25.61,годен
+data/images/rolled-in_scale/rolled-in_scale_97.jpg,rolled-in_scale,1.33,0.1344,1.6803,1.0,0.1216,29.78,годен
+data/images/rolled-in_scale/rolled-in_scale_98.jpg,rolled-in_scale,0.6875,0.1579,2.3899,0.75,0.1686,42.33,условный брак
+data/images/rolled-in_scale/rolled-in_scale_99.jpg,rolled-in_scale,0.8525,0.1532,4.1181,0.5,0.1648,35.57,годен
+data/images/scratches/scratches_1.jpg,scratches,6.38,0.0558,9.9035,1.25,0.04,38.82,годен
+data/images/scratches/scratches_10.jpg,scratches,3.995,0.2655,8.4094,1.5,0.1151,46.84,условный брак
+data/images/scratches/scratches_100.jpg,scratches,7.695,0.247,11.1878,1.5,0.1253,63.66,брак
+data/images/scratches/scratches_101.jpg,scratches,9.4975,0.2408,8.1565,2.0,0.1172,62.6,брак
+data/images/scratches/scratches_102.jpg,scratches,11.11,0.1916,4.7324,0.75,0.0766,48.86,условный брак
+data/images/scratches/scratches_103.jpg,scratches,9.095,0.0559,4.3922,0.5,0.0251,32.87,годен
+data/images/scratches/scratches_104.jpg,scratches,11.88,0.1819,8.4881,2.75,0.1161,66.4,брак
+data/images/scratches/scratches_105.jpg,scratches,7.1475,0.2615,12.4955,1.25,0.1237,56.94,условный брак
+data/images/scratches/scratches_106.jpg,scratches,7.865,0.1695,11.6026,1.25,0.0948,65.63,брак
+data/images/scratches/scratches_107.jpg,scratches,15.5125,0.1898,5.6385,2.0,0.0993,61.55,брак
+data/images/scratches/scratches_108.jpg,scratches,14.8425,0.1269,4.0984,1.75,0.0775,55.52,условный брак
+data/images/scratches/scratches_109.jpg,scratches,9.6275,0.1588,7.4596,2.0,0.0837,54.13,условный брак
+data/images/scratches/scratches_11.jpg,scratches,10.8775,0.155,2.7031,2.0,0.115,48.95,условный брак
+data/images/scratches/scratches_110.jpg,scratches,24.4025,0.1505,5.5473,1.25,0.1078,53.91,условный брак
+data/images/scratches/scratches_111.jpg,scratches,18.0625,0.1862,4.0668,1.75,0.1183,46.24,условный брак
+data/images/scratches/scratches_112.jpg,scratches,21.9625,0.1787,4.4524,0.75,0.1092,48.76,условный брак
+data/images/scratches/scratches_113.jpg,scratches,21.23,0.2018,4.235,0.25,0.1271,47.23,условный брак
+data/images/scratches/scratches_114.jpg,scratches,12.7475,0.2707,18.353,1.25,0.1447,65.84,брак
+data/images/scratches/scratches_115.jpg,scratches,18.145,0.2296,4.6552,0.75,0.1366,53.81,условный брак
+data/images/scratches/scratches_116.jpg,scratches,18.915,0.2174,5.17,1.0,0.1456,65.66,брак
+data/images/scratches/scratches_117.jpg,scratches,16.7225,0.2413,4.9875,1.0,0.1485,61.04,брак
+data/images/scratches/scratches_118.jpg,scratches,15.9125,0.228,7.0314,1.0,0.1342,69.8,брак
+data/images/scratches/scratches_119.jpg,scratches,17.055,0.223,7.1957,1.5,0.1398,68.05,брак
+data/images/scratches/scratches_12.jpg,scratches,6.0775,0.0944,2.9264,2.25,0.07,36.09,годен
+data/images/scratches/scratches_120.jpg,scratches,12.26,0.2436,6.2247,1.5,0.1297,60.95,брак
+data/images/scratches/scratches_121.jpg,scratches,18.73,0.2007,4.9858,2.0,0.1206,62.57,брак
+data/images/scratches/scratches_122.jpg,scratches,20.28,0.1894,3.1947,0.75,0.1116,54.86,условный брак
+data/images/scratches/scratches_123.jpg,scratches,16.41,0.1977,2.6891,2.0,0.1182,52.5,условный брак
+data/images/scratches/scratches_124.jpg,scratches,4.6775,0.121,6.82,2.25,0.071,41.95,условный брак
+data/images/scratches/scratches_125.jpg,scratches,11.44,0.1053,6.659,2.0,0.0566,57.32,условный брак
+data/images/scratches/scratches_126.jpg,scratches,3.32,0.1013,10.4631,1.0,0.042,35.63,годен
+data/images/scratches/scratches_127.jpg,scratches,8.5425,0.1162,20.4733,2.5,0.0737,53.49,условный брак
+data/images/scratches/scratches_128.jpg,scratches,4.2125,0.1747,21.0663,0.75,0.0655,39.48,годен
+data/images/scratches/scratches_129.jpg,scratches,4.4425,0.1659,22.3263,1.25,0.0678,46.21,условный брак
+data/images/scratches/scratches_13.jpg,scratches,2.76,0.143,7.0687,2.5,0.0761,38.5,годен
+data/images/scratches/scratches_130.jpg,scratches,4.48,0.1408,21.3902,1.75,0.0681,42.95,условный брак
+data/images/scratches/scratches_131.jpg,scratches,8.6125,0.1188,17.1285,3.75,0.0901,62.57,брак
+data/images/scratches/scratches_132.jpg,scratches,5.3325,0.1252,17.1557,1.25,0.0567,47.99,условный брак
+data/images/scratches/scratches_133.jpg,scratches,16.535,0.1031,3.2419,1.0,0.0659,48.72,условный брак
+data/images/scratches/scratches_134.jpg,scratches,19.2125,0.1325,3.5336,1.75,0.0815,57.33,условный брак
+data/images/scratches/scratches_135.jpg,scratches,10.565,0.2089,5.3485,1.5,0.0991,60.56,брак
+data/images/scratches/scratches_136.jpg,scratches,18.7725,0.2005,3.2831,0.75,0.1068,48.42,условный брак
+data/images/scratches/scratches_137.jpg,scratches,19.78,0.2112,3.3048,0.5,0.1144,59.45,условный брак
+data/images/scratches/scratches_138.jpg,scratches,15.905,0.2387,4.1145,1.0,0.1203,55.42,условный брак
+data/images/scratches/scratches_139.jpg,scratches,29.9675,0.2049,3.0951,0.5,0.1169,56.24,условный брак
+data/images/scratches/scratches_14.jpg,scratches,1.9725,0.1752,6.359,1.5,0.0803,32.8,годен
+data/images/scratches/scratches_140.jpg,scratches,19.0675,0.2413,4.7747,1.0,0.135,58.35,условный брак
+data/images/scratches/scratches_141.jpg,scratches,11.495,0.2845,5.2206,0.5,0.1538,54.18,условный брак
+data/images/scratches/scratches_142.jpg,scratches,23.0525,0.2153,4.1239,1.75,0.1389,58.75,условный брак
+data/images/scratches/scratches_143.jpg,scratches,29.4075,0.1954,3.018,0.75,0.1361,46.87,условный брак
+data/images/scratches/scratches_144.jpg,scratches,11.8525,0.2959,17.9904,1.25,0.1517,79.87,брак
+data/images/scratches/scratches_145.jpg,scratches,20.06,0.2088,4.0594,1.75,0.1356,64.87,брак
+data/images/scratches/scratches_146.jpg,scratches,14.1475,0.2087,7.0429,1.75,0.1155,61.56,брак
+data/images/scratches/scratches_147.jpg,scratches,15.3425,0.1882,6.2122,2.0,0.11,63.41,брак
+data/images/scratches/scratches_148.jpg,scratches,9.3725,0.2625,12.7401,1.25,0.1266,63.64,брак
+data/images/scratches/scratches_149.jpg,scratches,16.5475,0.1178,4.5599,1.0,0.0641,47.43,условный брак
+data/images/scratches/scratches_15.jpg,scratches,2.63,0.1727,10.1281,1.25,0.0849,45.39,условный брак
+data/images/scratches/scratches_150.jpg,scratches,8.475,0.0693,13.7838,2.75,0.0455,54.61,условный брак
+data/images/scratches/scratches_151.jpg,scratches,16.92,0.1022,5.1749,1.5,0.0787,59.7,условный брак
+data/images/scratches/scratches_152.jpg,scratches,15.9525,0.1236,5.8564,1.25,0.0881,53.26,условный брак
+data/images/scratches/scratches_153.jpg,scratches,5.0725,0.1661,20.4181,1.5,0.0867,53.19,условный брак
+data/images/scratches/scratches_154.jpg,scratches,5.13,0.2044,15.1778,1.75,0.1147,53.68,условный брак
+data/images/scratches/scratches_155.jpg,scratches,11.9375,0.2131,10.0086,2.25,0.1682,79.03,брак
+data/images/scratches/scratches_156.jpg,scratches,13.6875,0.1712,7.8046,1.5,0.1232,62.73,брак
+data/images/scratches/scratches_157.jpg,scratches,10.425,0.196,14.3752,2.0,0.1504,69.25,брак
+data/images/scratches/scratches_158.jpg,scratches,7.75,0.2112,20.5293,3.75,0.1467,67.06,брак
+data/images/scratches/scratches_159.jpg,scratches,9.41,0.1995,5.0022,2.75,0.1618,54.42,условный брак
+data/images/scratches/scratches_16.jpg,scratches,1.9075,0.1048,10.8316,1.25,0.0603,38.54,годен
+data/images/scratches/scratches_160.jpg,scratches,11.0775,0.1779,7.5812,4.0,0.1556,72.8,брак
+data/images/scratches/scratches_161.jpg,scratches,9.395,0.1469,14.0888,2.75,0.0982,66.01,брак
+data/images/scratches/scratches_162.jpg,scratches,9.8575,0.2213,5.3867,3.75,0.1804,70.65,брак
+data/images/scratches/scratches_163.jpg,scratches,11.7475,0.2228,15.1186,3.25,0.1956,85.7,брак
+data/images/scratches/scratches_164.jpg,scratches,14.8675,0.1839,14.7901,2.75,0.161,74.08,брак
+data/images/scratches/scratches_165.jpg,scratches,17.2875,0.1393,6.3523,1.0,0.1301,60.15,брак
+data/images/scratches/scratches_166.jpg,scratches,12.7125,0.1788,15.7541,2.25,0.1532,71.12,брак
+data/images/scratches/scratches_167.jpg,scratches,3.97,0.1279,25.0,1.75,0.0725,44.49,условный брак
+data/images/scratches/scratches_168.jpg,scratches,5.845,0.0933,7.832,2.5,0.0578,41.44,условный брак
+data/images/scratches/scratches_169.jpg,scratches,8.0275,0.0955,8.1382,3.5,0.0471,58.99,условный брак
+data/images/scratches/scratches_17.jpg,scratches,0.895,0.15,4.8453,1.0,0.0619,24.1,годен
+data/images/scratches/scratches_170.jpg,scratches,12.73,0.0747,15.9587,2.25,0.0441,62.07,брак
+data/images/scratches/scratches_171.jpg,scratches,10.3775,0.0602,4.7315,3.25,0.0386,52.72,условный брак
+data/images/scratches/scratches_172.jpg,scratches,13.3325,0.0957,12.8941,2.75,0.0655,57.71,условный брак
+data/images/scratches/scratches_173.jpg,scratches,12.04,0.0638,4.6637,1.5,0.0346,39.35,годен
+data/images/scratches/scratches_174.jpg,scratches,8.14,0.1428,25.0,3.5,0.1045,65.62,брак
+data/images/scratches/scratches_175.jpg,scratches,13.23,0.1132,5.3707,1.25,0.0732,53.01,условный брак
+data/images/scratches/scratches_176.jpg,scratches,13.775,0.1532,5.5336,1.25,0.0991,57.41,условный брак
+data/images/scratches/scratches_177.jpg,scratches,14.22,0.1866,5.3934,1.0,0.115,52.52,условный брак
+data/images/scratches/scratches_178.jpg,scratches,13.5525,0.2408,6.1838,0.75,0.1284,62.18,брак
+data/images/scratches/scratches_179.jpg,scratches,12.32,0.2661,5.7223,1.0,0.129,71.09,брак
+data/images/scratches/scratches_18.jpg,scratches,1.73,0.0819,3.7335,1.75,0.0586,24.14,годен
+data/images/scratches/scratches_180.jpg,scratches,12.8025,0.2636,5.9498,0.5,0.1417,63.52,брак
+data/images/scratches/scratches_181.jpg,scratches,12.915,0.2516,6.9314,1.75,0.1291,65.47,брак
+data/images/scratches/scratches_182.jpg,scratches,15.65,0.214,5.8112,1.0,0.1139,58.46,условный брак
+data/images/scratches/scratches_183.jpg,scratches,15.7725,0.1933,5.8594,1.25,0.0968,50.42,условный брак
+data/images/scratches/scratches_184.jpg,scratches,26.015,0.1298,7.2004,0.5,0.0809,57.31,условный брак
+data/images/scratches/scratches_185.jpg,scratches,12.97,0.2426,6.3579,0.5,0.127,65.42,брак
+data/images/scratches/scratches_186.jpg,scratches,9.3275,0.3496,8.9272,0.5,0.157,61.32,брак
+data/images/scratches/scratches_187.jpg,scratches,5.48,0.1933,16.889,2.75,0.1257,54.27,условный брак
+data/images/scratches/scratches_188.jpg,scratches,6.05,0.1932,18.1631,1.75,0.1293,51.34,условный брак
+data/images/scratches/scratches_189.jpg,scratches,8.345,0.1582,7.6318,3.0,0.1242,54.0,условный брак
+data/images/scratches/scratches_19.jpg,scratches,2.615,0.1023,25.0,2.0,0.0671,40.2,условный брак
+data/images/scratches/scratches_190.jpg,scratches,6.55,0.1901,11.2582,3.5,0.1222,53.06,условный брак
+data/images/scratches/scratches_191.jpg,scratches,4.175,0.248,22.2204,2.0,0.1149,55.94,условный брак
+data/images/scratches/scratches_192.jpg,scratches,5.0975,0.19,23.3073,1.75,0.1035,54.95,условный брак
+data/images/scratches/scratches_193.jpg,scratches,2.755,0.1509,7.8118,1.75,0.0721,36.09,годен
+data/images/scratches/scratches_194.jpg,scratches,3.245,0.1665,21.2135,1.75,0.083,34.92,годен
+data/images/scratches/scratches_195.jpg,scratches,2.915,0.122,17.9156,1.25,0.0493,34.79,годен
+data/images/scratches/scratches_196.jpg,scratches,4.1575,0.1351,25.0,1.5,0.0666,49.19,условный брак
+data/images/scratches/scratches_197.jpg,scratches,4.575,0.1177,25.0,1.75,0.0678,34.15,годен
+data/images/scratches/scratches_198.jpg,scratches,4.7625,0.1204,25.0,2.75,0.0645,46.97,условный брак
+data/images/scratches/scratches_199.jpg,scratches,7.5875,0.1051,18.4915,2.25,0.0616,48.91,условный брак
+data/images/scratches/scratches_2.jpg,scratches,3.835,0.0712,10.874,1.5,0.0426,42.35,условный брак
+data/images/scratches/scratches_20.jpg,scratches,3.6025,0.0863,9.1312,1.5,0.0338,34.02,годен
+data/images/scratches/scratches_200.jpg,scratches,6.305,0.1019,15.8235,3.75,0.0505,55.09,условный брак
+data/images/scratches/scratches_201.jpg,scratches,5.92,0.1052,20.4952,2.75,0.0437,51.87,условный брак
+data/images/scratches/scratches_202.jpg,scratches,1.165,0.1152,12.8024,0.75,0.0555,40.18,условный брак
+data/images/scratches/scratches_203.jpg,scratches,3.7825,0.1032,25.0,2.0,0.0656,42.22,условный брак
+data/images/scratches/scratches_204.jpg,scratches,3.275,0.1215,25.0,1.5,0.0594,42.41,условный брак
+data/images/scratches/scratches_205.jpg,scratches,2.615,0.0925,25.0,1.75,0.0583,32.46,годен
+data/images/scratches/scratches_206.jpg,scratches,4.5275,0.1829,12.7281,1.5,0.1102,54.55,условный брак
+data/images/scratches/scratches_207.jpg,scratches,3.7175,0.1686,23.3295,1.25,0.0993,42.69,условный брак
+data/images/scratches/scratches_208.jpg,scratches,3.08,0.1033,16.4276,1.5,0.0711,37.91,годен
+data/images/scratches/scratches_209.jpg,scratches,6.0625,0.1012,11.1616,2.75,0.0731,51.26,условный брак
+data/images/scratches/scratches_21.jpg,scratches,7.3475,0.0918,8.3792,1.25,0.0479,38.94,годен
+data/images/scratches/scratches_210.jpg,scratches,6.6675,0.1299,20.5246,2.75,0.1002,56.65,условный брак
+data/images/scratches/scratches_211.jpg,scratches,8.22,0.1506,21.0211,3.0,0.1225,66.52,брак
+data/images/scratches/scratches_212.jpg,scratches,6.5,0.1636,25.0,2.0,0.1073,56.44,условный брак
+data/images/scratches/scratches_213.jpg,scratches,7.39,0.1691,20.8163,2.75,0.1238,54.38,условный брак
+data/images/scratches/scratches_214.jpg,scratches,5.58,0.2118,17.4324,1.0,0.1186,52.56,условный брак
+data/images/scratches/scratches_215.jpg,scratches,6.93,0.1789,20.4848,3.25,0.1233,64.24,брак
+data/images/scratches/scratches_216.jpg,scratches,6.6875,0.201,9.6403,3.0,0.1403,53.55,условный брак
+data/images/scratches/scratches_217.jpg,scratches,6.55,0.1751,11.2739,3.0,0.113,54.58,условный брак
+data/images/scratches/scratches_218.jpg,scratches,5.835,0.1499,11.1489,3.25,0.1013,59.36,условный брак
+data/images/scratches/scratches_219.jpg,scratches,4.8525,0.1438,13.2491,3.25,0.0922,53.56,условный брак
+data/images/scratches/scratches_22.jpg,scratches,8.865,0.0874,6.0736,1.5,0.0535,46.19,условный брак
+data/images/scratches/scratches_220.jpg,scratches,7.29,0.1225,6.9725,4.0,0.0756,59.36,условный брак
+data/images/scratches/scratches_221.jpg,scratches,7.89,0.1201,10.5095,3.75,0.0774,61.82,брак
+data/images/scratches/scratches_222.jpg,scratches,3.7525,0.0958,7.6528,1.75,0.0586,38.69,годен
+data/images/scratches/scratches_223.jpg,scratches,4.6975,0.1022,8.123,3.0,0.0697,54.7,условный брак
+data/images/scratches/scratches_224.jpg,scratches,5.88,0.1072,9.9169,2.75,0.0783,50.37,условный брак
+data/images/scratches/scratches_225.jpg,scratches,5.365,0.1239,13.6897,2.5,0.0859,47.4,условный брак
+data/images/scratches/scratches_226.jpg,scratches,9.7725,0.1024,8.4893,5.25,0.0876,63.45,брак
+data/images/scratches/scratches_227.jpg,scratches,7.0275,0.1446,21.1549,4.25,0.1102,62.96,брак
+data/images/scratches/scratches_228.jpg,scratches,8.73,0.0995,6.3566,3.25,0.0728,48.96,условный брак
+data/images/scratches/scratches_229.jpg,scratches,6.3325,0.0695,7.0897,2.75,0.0444,38.08,годен
+data/images/scratches/scratches_23.jpg,scratches,8.7925,0.1788,11.8523,2.5,0.0951,71.96,брак
+data/images/scratches/scratches_230.jpg,scratches,11.7675,0.1057,6.5561,2.75,0.0911,60.81,брак
+data/images/scratches/scratches_231.jpg,scratches,6.5975,0.1386,8.5089,4.25,0.1174,53.74,условный брак
+data/images/scratches/scratches_232.jpg,scratches,8.7725,0.0475,6.88,2.75,0.0311,50.1,условный брак
+data/images/scratches/scratches_233.jpg,scratches,6.31,0.1122,22.8488,1.25,0.066,47.74,условный брак
+data/images/scratches/scratches_234.jpg,scratches,7.8975,0.0999,18.8249,3.0,0.0628,55.24,условный брак
+data/images/scratches/scratches_235.jpg,scratches,3.915,0.1227,25.0,1.75,0.0729,46.27,условный брак
+data/images/scratches/scratches_236.jpg,scratches,4.845,0.1807,9.282,1.75,0.1101,44.32,условный брак
+data/images/scratches/scratches_237.jpg,scratches,4.6525,0.14,25.0,1.0,0.0912,47.18,условный брак
+data/images/scratches/scratches_238.jpg,scratches,6.79,0.1927,12.9204,2.5,0.1299,67.57,брак
+data/images/scratches/scratches_239.jpg,scratches,5.4075,0.1615,12.9091,3.5,0.1085,58.17,условный брак
+data/images/scratches/scratches_24.jpg,scratches,13.1975,0.1089,2.584,1.0,0.0792,44.17,условный брак
+data/images/scratches/scratches_240.jpg,scratches,7.7475,0.1247,7.8496,3.25,0.0777,51.39,условный брак
+data/images/scratches/scratches_25.jpg,scratches,15.6125,0.1617,18.0252,3.75,0.1272,73.76,брак
+data/images/scratches/scratches_26.jpg,scratches,8.7375,0.1541,4.3959,2.25,0.084,45.98,условный брак
+data/images/scratches/scratches_27.jpg,scratches,17.57,0.1486,5.975,3.0,0.14,62.5,брак
+data/images/scratches/scratches_28.jpg,scratches,2.7825,0.1485,8.3672,1.25,0.0505,39.56,годен
+data/images/scratches/scratches_29.jpg,scratches,7.375,0.1525,4.2639,1.25,0.0799,33.21,годен
+data/images/scratches/scratches_3.jpg,scratches,4.175,0.1056,5.8945,2.25,0.053,37.98,годен
+data/images/scratches/scratches_30.jpg,scratches,12.28,0.1349,3.9002,4.0,0.1044,57.74,условный брак
+data/images/scratches/scratches_31.jpg,scratches,4.55,0.1196,10.4621,2.5,0.058,48.26,условный брак
+data/images/scratches/scratches_32.jpg,scratches,4.8175,0.0731,10.2968,3.0,0.0446,41.38,условный брак
+data/images/scratches/scratches_33.jpg,scratches,3.935,0.0421,10.352,2.0,0.0297,43.98,условный брак
+data/images/scratches/scratches_34.jpg,scratches,7.955,0.1253,8.4847,1.0,0.0519,53.16,условный брак
+data/images/scratches/scratches_35.jpg,scratches,8.0625,0.1441,10.4548,0.75,0.0575,56.38,условный брак
+data/images/scratches/scratches_36.jpg,scratches,9.685,0.1249,8.7852,1.75,0.0552,49.54,условный брак
+data/images/scratches/scratches_37.jpg,scratches,13.355,0.1246,12.5205,0.75,0.0721,66.12,брак
+data/images/scratches/scratches_38.jpg,scratches,7.0925,0.1712,14.0893,0.25,0.0719,52.31,условный брак
+data/images/scratches/scratches_39.jpg,scratches,13.6775,0.1151,5.1249,1.75,0.0682,46.92,условный брак
+data/images/scratches/scratches_4.jpg,scratches,11.415,0.1519,3.1662,0.5,0.099,47.15,условный брак
+data/images/scratches/scratches_40.jpg,scratches,7.36,0.1481,13.9009,0.5,0.0763,52.66,условный брак
+data/images/scratches/scratches_41.jpg,scratches,13.3375,0.1339,5.3204,1.25,0.0799,56.2,условный брак
+data/images/scratches/scratches_42.jpg,scratches,11.43,0.1028,5.9447,1.25,0.0631,52.3,условный брак
+data/images/scratches/scratches_43.jpg,scratches,5.8775,0.0571,17.5035,0.75,0.0357,42.68,условный брак
+data/images/scratches/scratches_44.jpg,scratches,7.22,0.0488,15.2906,1.25,0.0331,51.76,условный брак
+data/images/scratches/scratches_45.jpg,scratches,13.4075,0.1322,5.4758,1.5,0.0825,59.97,условный брак
+data/images/scratches/scratches_46.jpg,scratches,7.7675,0.1445,13.7138,1.25,0.0778,42.71,условный брак
+data/images/scratches/scratches_47.jpg,scratches,12.98,0.0958,3.8591,0.75,0.0568,44.94,условный брак
+data/images/scratches/scratches_48.jpg,scratches,12.5675,0.123,4.3648,1.0,0.0677,49.26,условный брак
+data/images/scratches/scratches_49.jpg,scratches,15.4425,0.1042,4.3147,1.0,0.0658,41.8,условный брак
+data/images/scratches/scratches_5.jpg,scratches,8.7425,0.1969,4.7498,1.0,0.1085,48.21,условный брак
+data/images/scratches/scratches_50.jpg,scratches,19.58,0.1192,4.8698,1.5,0.0889,58.36,условный брак
+data/images/scratches/scratches_51.jpg,scratches,9.7725,0.1732,7.9488,1.0,0.0903,51.66,условный брак
+data/images/scratches/scratches_52.jpg,scratches,13.8825,0.1325,6.2601,1.25,0.0954,58.29,условный брак
+data/images/scratches/scratches_53.jpg,scratches,18.02,0.133,5.4385,0.5,0.1006,49.66,условный брак
+data/images/scratches/scratches_54.jpg,scratches,14.9975,0.1419,5.5036,0.75,0.1014,51.91,условный брак
+data/images/scratches/scratches_55.jpg,scratches,11.6575,0.1647,11.0204,1.75,0.1003,73.83,брак
+data/images/scratches/scratches_56.jpg,scratches,8.9075,0.1539,12.1321,2.0,0.0844,57.79,условный брак
+data/images/scratches/scratches_57.jpg,scratches,10.1075,0.0914,2.8646,1.0,0.0582,41.25,условный брак
+data/images/scratches/scratches_58.jpg,scratches,14.6625,0.0877,2.6474,1.5,0.0639,37.86,годен
+data/images/scratches/scratches_59.jpg,scratches,13.275,0.1497,5.7876,0.75,0.1031,63.17,брак
+data/images/scratches/scratches_6.jpg,scratches,7.42,0.2443,7.9891,2.5,0.1274,61.56,брак
+data/images/scratches/scratches_60.jpg,scratches,13.105,0.1196,7.604,2.0,0.1008,61.03,брак
+data/images/scratches/scratches_61.jpg,scratches,20.2575,0.1086,5.0845,2.25,0.0919,57.82,условный брак
+data/images/scratches/scratches_62.jpg,scratches,12.8275,0.1048,5.7024,2.0,0.0704,49.35,условный брак
+data/images/scratches/scratches_63.jpg,scratches,9.1,0.1458,5.989,0.25,0.0687,49.94,условный брак
+data/images/scratches/scratches_64.jpg,scratches,19.235,0.1062,4.4135,1.0,0.0723,48.19,условный брак
+data/images/scratches/scratches_65.jpg,scratches,10.5425,0.1543,10.0479,1.5,0.0984,62.91,брак
+data/images/scratches/scratches_66.jpg,scratches,7.41,0.1166,10.2233,1.75,0.0859,51.7,условный брак
+data/images/scratches/scratches_67.jpg,scratches,6.525,0.1273,10.1166,1.0,0.0874,47.6,условный брак
+data/images/scratches/scratches_68.jpg,scratches,11.0875,0.1329,15.4202,2.0,0.0917,67.91,брак
+data/images/scratches/scratches_69.jpg,scratches,4.1375,0.0879,24.3124,0.25,0.0461,38.62,годен
+data/images/scratches/scratches_7.jpg,scratches,12.0375,0.1886,6.3933,2.5,0.1273,67.49,брак
+data/images/scratches/scratches_70.jpg,scratches,4.6325,0.0937,12.7767,1.25,0.0695,43.02,условный брак
+data/images/scratches/scratches_71.jpg,scratches,1.2625,0.1259,14.1361,1.0,0.1004,38.69,годен
+data/images/scratches/scratches_72.jpg,scratches,1.315,0.1276,8.4297,1.25,0.1184,33.1,годен
+data/images/scratches/scratches_73.jpg,scratches,1.305,0.0872,11.5203,1.0,0.0697,42.22,условный брак
+data/images/scratches/scratches_74.jpg,scratches,1.225,0.0627,4.1127,1.0,0.0703,11.86,годен
+data/images/scratches/scratches_75.jpg,scratches,2.775,0.0512,10.3265,2.25,0.053,42.96,условный брак
+data/images/scratches/scratches_76.jpg,scratches,1.685,0.0831,8.9541,1.0,0.072,37.25,годен
+data/images/scratches/scratches_77.jpg,scratches,4.3325,0.1544,6.624,2.0,0.1246,38.67,годен
+data/images/scratches/scratches_78.jpg,scratches,3.315,0.1874,8.3785,2.0,0.1507,55.36,условный брак
+data/images/scratches/scratches_79.jpg,scratches,3.415,0.1942,12.9098,3.5,0.1709,59.86,условный брак
+data/images/scratches/scratches_8.jpg,scratches,7.455,0.1901,4.6445,1.25,0.1128,48.64,условный брак
+data/images/scratches/scratches_80.jpg,scratches,1.96,0.0934,11.5077,1.25,0.078,36.54,годен
+data/images/scratches/scratches_81.jpg,scratches,3.2925,0.1186,9.2424,2.5,0.1063,43.29,условный брак
+data/images/scratches/scratches_82.jpg,scratches,1.65,0.1262,6.7059,2.0,0.1173,32.63,годен
+data/images/scratches/scratches_83.jpg,scratches,1.1325,0.1155,5.6854,1.0,0.1138,27.93,годен
+data/images/scratches/scratches_84.jpg,scratches,2.3875,0.0983,14.519,1.75,0.0835,45.01,условный брак
+data/images/scratches/scratches_85.jpg,scratches,3.4975,0.0923,25.0,1.25,0.085,41.54,условный брак
+data/images/scratches/scratches_86.jpg,scratches,8.2,0.0662,18.6086,4.25,0.0646,54.57,условный брак
+data/images/scratches/scratches_87.jpg,scratches,1.49,0.1023,5.0801,1.5,0.0844,28.34,годен
+data/images/scratches/scratches_88.jpg,scratches,3.525,0.0775,5.3685,2.75,0.075,36.42,годен
+data/images/scratches/scratches_89.jpg,scratches,5.12,0.0522,13.2055,3.5,0.0425,49.54,условный брак
+data/images/scratches/scratches_9.jpg,scratches,5.895,0.2529,8.1944,1.0,0.1209,54.68,условный брак
+data/images/scratches/scratches_90.jpg,scratches,7.495,0.1167,4.6722,1.25,0.0739,38.33,годен
+data/images/scratches/scratches_91.jpg,scratches,5.4725,0.1655,13.4242,1.0,0.0959,45.67,условный брак
+data/images/scratches/scratches_92.jpg,scratches,6.36,0.164,14.2376,1.5,0.0976,49.6,условный брак
+data/images/scratches/scratches_93.jpg,scratches,2.7325,0.2052,14.282,0.75,0.1078,37.44,годен
+data/images/scratches/scratches_94.jpg,scratches,6.3125,0.1717,16.0511,1.25,0.1148,54.51,условный брак
+data/images/scratches/scratches_95.jpg,scratches,2.66,0.1785,15.0038,1.25,0.0894,42.55,условный брак
+data/images/scratches/scratches_96.jpg,scratches,6.9275,0.0804,4.3309,2.0,0.0586,34.82,годен
+data/images/scratches/scratches_97.jpg,scratches,3.39,0.1915,14.0054,0.75,0.1075,33.23,годен
+data/images/scratches/scratches_98.jpg,scratches,5.865,0.118,14.6093,1.0,0.0756,42.13,условный брак
+data/images/scratches/scratches_99.jpg,scratches,6.97,0.2213,11.3699,0.75,0.1142,60.76,брак

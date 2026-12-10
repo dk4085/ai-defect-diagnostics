@@ -1,0 +1,511 @@
+{
+  "ok": true,
+  "consistent": true,
+  "unsatisfiable": [],
+  "hierarchy": {
+    "tree": {
+      "name": "Thing",
+      "children": [
+        {
+          "name": "Batch",
+          "children": []
+        },
+        {
+          "name": "Cause",
+          "children": [
+            {
+              "name": "BilletQuality",
+              "children": []
+            },
+            {
+              "name": "CoolantContamination",
+              "children": []
+            },
+            {
+              "name": "PoorDescaling",
+              "children": []
+            },
+            {
+              "name": "RollWear",
+              "children": []
+            },
+            {
+              "name": "TemperatureViolation",
+              "children": []
+            },
+            {
+              "name": "TensionViolation",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Defect",
+          "children": [
+            {
+              "name": "Crazing",
+              "children": []
+            },
+            {
+              "name": "Inclusion",
+              "children": []
+            },
+            {
+              "name": "Patch",
+              "children": []
+            },
+            {
+              "name": "PittedSurface",
+              "children": []
+            },
+            {
+              "name": "RolledInScale",
+              "children": []
+            },
+            {
+              "name": "Scratch",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Equipment",
+          "children": [
+            {
+              "name": "CoolantSystem",
+              "children": []
+            },
+            {
+              "name": "ReheatingFurnace",
+              "children": []
+            },
+            {
+              "name": "Roll",
+              "children": []
+            },
+            {
+              "name": "RollingStand",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Grade",
+          "children": [
+            {
+              "name": "Conditional",
+              "children": []
+            },
+            {
+              "name": "Fit",
+              "children": []
+            },
+            {
+              "name": "Reject",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "Recommendation",
+          "children": [
+            {
+              "name": "AdjustTemperature",
+              "children": []
+            },
+            {
+              "name": "AdjustTension",
+              "children": []
+            },
+            {
+              "name": "AllowBatch",
+              "children": []
+            },
+            {
+              "name": "CleanCoolant",
+              "children": []
+            },
+            {
+              "name": "ImproveDescaling",
+              "children": []
+            },
+            {
+              "name": "IsolateBatch",
+              "children": []
+            },
+            {
+              "name": "ReduceSpeed",
+              "children": []
+            },
+            {
+              "name": "ReplaceRoll",
+              "children": []
+            },
+            {
+              "name": "StrengthenControl",
+              "children": []
+            }
+          ]
+        },
+        {
+          "name": "TestCase",
+          "children": [
+            {
+              "name": "CorrectableCase",
+              "children": []
+            },
+            {
+              "name": "CriticalCase",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "flat": [
+      {
+        "name": "Thing",
+        "parent": null,
+        "depth": 0
+      },
+      {
+        "name": "Batch",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "Cause",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "BilletQuality",
+        "parent": "Cause",
+        "depth": 2
+      },
+      {
+        "name": "CoolantContamination",
+        "parent": "Cause",
+        "depth": 2
+      },
+      {
+        "name": "PoorDescaling",
+        "parent": "Cause",
+        "depth": 2
+      },
+      {
+        "name": "RollWear",
+        "parent": "Cause",
+        "depth": 2
+      },
+      {
+        "name": "TemperatureViolation",
+        "parent": "Cause",
+        "depth": 2
+      },
+      {
+        "name": "TensionViolation",
+        "parent": "Cause",
+        "depth": 2
+      },
+      {
+        "name": "Defect",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "Crazing",
+        "parent": "Defect",
+        "depth": 2
+      },
+      {
+        "name": "Inclusion",
+        "parent": "Defect",
+        "depth": 2
+      },
+      {
+        "name": "Patch",
+        "parent": "Defect",
+        "depth": 2
+      },
+      {
+        "name": "PittedSurface",
+        "parent": "Defect",
+        "depth": 2
+      },
+      {
+        "name": "RolledInScale",
+        "parent": "Defect",
+        "depth": 2
+      },
+      {
+        "name": "Scratch",
+        "parent": "Defect",
+        "depth": 2
+      },
+      {
+        "name": "Equipment",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "CoolantSystem",
+        "parent": "Equipment",
+        "depth": 2
+      },
+      {
+        "name": "ReheatingFurnace",
+        "parent": "Equipment",
+        "depth": 2
+      },
+      {
+        "name": "Roll",
+        "parent": "Equipment",
+        "depth": 2
+      },
+      {
+        "name": "RollingStand",
+        "parent": "Equipment",
+        "depth": 2
+      },
+      {
+        "name": "Grade",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "Conditional",
+        "parent": "Grade",
+        "depth": 2
+      },
+      {
+        "name": "Fit",
+        "parent": "Grade",
+        "depth": 2
+      },
+      {
+        "name": "Reject",
+        "parent": "Grade",
+        "depth": 2
+      },
+      {
+        "name": "Recommendation",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "AdjustTemperature",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "AdjustTension",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "AllowBatch",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "CleanCoolant",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "ImproveDescaling",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "IsolateBatch",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "ReduceSpeed",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "ReplaceRoll",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "StrengthenControl",
+        "parent": "Recommendation",
+        "depth": 2
+      },
+      {
+        "name": "TestCase",
+        "parent": "Thing",
+        "depth": 1
+      },
+      {
+        "name": "CorrectableCase",
+        "parent": "TestCase",
+        "depth": 2
+      },
+      {
+        "name": "CriticalCase",
+        "parent": "TestCase",
+        "depth": 2
+      }
+    ]
+  },
+  "individualTypes": {
+    "Batch_42": [
+      "Batch"
+    ],
+    "Case_001": [
+      "Crazing",
+      "CriticalCase",
+      "Defect",
+      "TestCase"
+    ],
+    "Case_002": [
+      "Crazing",
+      "CriticalCase",
+      "Defect",
+      "TestCase"
+    ],
+    "Case_003": [
+      "CriticalCase",
+      "Defect",
+      "Inclusion",
+      "TestCase"
+    ],
+    "Case_004": [
+      "CriticalCase",
+      "Defect",
+      "Scratch",
+      "TestCase"
+    ],
+    "Case_005": [
+      "CorrectableCase",
+      "Defect",
+      "Patch",
+      "TestCase"
+    ],
+    "Case_006": [
+      "CorrectableCase",
+      "Defect",
+      "PittedSurface",
+      "TestCase"
+    ],
+    "Case_007": [
+      "CorrectableCase",
+      "Defect",
+      "RolledInScale",
+      "TestCase"
+    ],
+    "Case_008": [
+      "CorrectableCase",
+      "Defect",
+      "Scratch",
+      "TestCase"
+    ],
+    "Case_009": [
+      "Defect",
+      "RolledInScale",
+      "TestCase"
+    ],
+    "Case_010": [
+      "Defect",
+      "Scratch",
+      "TestCase"
+    ],
+    "Case_011": [
+      "Defect",
+      "PittedSurface",
+      "TestCase"
+    ],
+    "Case_012": [
+      "Defect",
+      "Patch",
+      "TestCase"
+    ],
+    "Grade_Conditional": [
+      "Conditional",
+      "Grade"
+    ],
+    "Grade_Fit": [
+      "Fit",
+      "Grade"
+    ],
+    "Grade_Reject": [
+      "Grade",
+      "Reject"
+    ]
+  },
+  "queries": [
+    {
+      "name": "Q1_брак",
+      "expression": "TestCase and hasGrade some Reject",
+      "ask": "individuals",
+      "comment": null,
+      "kind": "named individuals",
+      "entities": [
+        "Case_001",
+        "Case_002",
+        "Case_003",
+        "Case_004"
+      ],
+      "count": 4,
+      "ok": true,
+      "elapsedMs": 112
+    },
+    {
+      "name": "Q2_дефекты_от_износа_валка",
+      "expression": "Defect and hasCause some RollWear",
+      "ask": "subclasses",
+      "comment": null,
+      "kind": "subclasses",
+      "entities": [
+        "Inclusion",
+        "Scratch"
+      ],
+      "count": 2,
+      "ok": true,
+      "elapsedMs": 16
+    },
+    {
+      "name": "Q3_условный_брак",
+      "expression": "CorrectableCase",
+      "ask": "individuals",
+      "comment": null,
+      "kind": "named individuals",
+      "entities": [
+        "Case_005",
+        "Case_006",
+        "Case_007",
+        "Case_008"
+      ],
+      "count": 4,
+      "ok": true,
+      "elapsedMs": 1
+    }
+  ],
+  "reasoner": "HermiT",
+  "elapsedMs": 1029,
+  "axiomCount": 324,
+  "classCount": 37,
+  "objectPropertyCount": 6,
+  "dataPropertyCount": 3,
+  "individualCount": 16,
+  "owl": "C:\\homework\\人工智能\\ai-defect-diag\\ontology\\defects.owl",
+  "spec": "C:\\homework\\人工智能\\ai-defect-diag\\ontology\\spec.json",
+  "specCounts": {
+    "classes": 37,
+    "objectProperties": 6,
+    "dataProperties": 3,
+    "individuals": 16,
+    "classAxioms": 29,
+    "restrictionAxioms": 29,
+    "disjointGroups": 0,
+    "queries": 3,
+    "axiomsTotal": 91
+  }
+}
