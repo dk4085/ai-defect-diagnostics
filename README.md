@@ -28,26 +28,11 @@
 Классификатор типа дефекта: accuracy 85,9 %, macro-F1 0,855.
 Сквозной конвейер с автоматическим определением типа: MAE 5,40, accuracy 74,5 %.
 
-## Как пользоваться (если вы не автор)
+## Быстрый старт
 
 ```bash
 git clone https://github.com/dk4085/ai-defect-diagnostics.git
 cd ai-defect-diagnostics
-pip install -r requirements.txt
-python src/demo.py data/images/crazing/crazing_1.jpg
-streamlit run app/streamlit_app.py
-```
-
-Нужен только Python 3.10+ (проверено на 3.12) и около 20 МБ на диске.
-Всё работает офлайн: изображения, обученная модель и онтология уже в репозитории.
-
-**Если нужно только посмотреть результат** — не устанавливайте ничего:
-отчёт `report/Отчет_курсовой_ИИ_ДэнКунь.docx`, презентация `report/Презентация_ИИ_ДэнКунь.pptx`,
-все метрики — `results/results.json`, рисунки — `results/figures/`.
-
-## Быстрый старт
-
-```bash
 pip install -r requirements.txt
 
 python src/demo.py data/images/crazing/crazing_1.jpg   # заключение в консоли
@@ -55,6 +40,7 @@ streamlit run app/streamlit_app.py                     # интерактивн�
 ```
 
 На Windows проще всего двойным щелчком по `ЗАПУСК_демо.bat`.
+Нужен только Python 3.10+ (проверено на 3.12) и около 20 МБ на диске — всё работает офлайн.
 
 ## Что где лежит
 
@@ -66,22 +52,16 @@ src/             demo.py, build_cases.py, train_classifier.py, extract_dataset.p
 experiments/     run_experiments.py (E1–E6), make_figures.py, smoke_pipeline.py
 app/             streamlit_app.py
 results/         results.json (все метрики), reasoning.json (HermiT), figures/
-report/          отчёт .docx, презентация .pptx и скрипты их сборки
 ```
 
-## Отчёт и презентация
-
-* `report/Отчет_курсовой_ИИ_ДэнКунь.docx` — 25 страниц, 7 глав, 8 рисунков, 6 таблиц;
-* `report/Презентация_ИИ_ДэнКунь.pptx` — 13 слайдов к защите.
-
-Пересобрать:
+## Воспроизведение экспериментов
 
 ```bash
 python experiments/run_experiments.py   # ~70 c, обновляет results/results.json
-python experiments/make_figures.py      # 8 рисунков
-python report/make_slides.py            # pptx
-python -c "import sys; sys.path.insert(0,'report'); import make_report as m; print(m.build_document())"
+python experiments/make_figures.py      # 8 рисунков в results/figures/
 ```
+
+Обучение модели занимает около 70 с на одном ядре, вывод — менее 10 мс на кадр.
 
 ## Онтология
 

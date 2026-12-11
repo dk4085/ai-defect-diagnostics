@@ -7,3 +7,9 @@ results/upload.png
 .venv/
 venv/
 *.zip
+
+# документы сдаются отдельно, в репозитории только код проекта
+report/
+*.docx
+*.pptx
+*.pdf
