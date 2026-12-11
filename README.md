@@ -52,7 +52,20 @@ src/             demo.py, build_cases.py, train_classifier.py, extract_dataset.p
 experiments/     run_experiments.py (E1–E6), make_figures.py, smoke_pipeline.py
 app/             streamlit_app.py
 results/         results.json (все метрики), reasoning.json (HermiT), figures/
+docs/            документация проекта: архитектура, правила, онтология, эксперименты
 ```
+
+## Документация
+
+| Документ | О чём |
+|---|---|
+| [docs/architecture.md](docs/architecture.md) | схема конвейера, модули, поток данных, производительность |
+| [docs/fuzzy-system.md](docs/fuzzy-system.md) | переменные, функции принадлежности, каскад, все 99 правил |
+| [docs/ontology.md](docs/ontology.md) | классы, свойства, аксиомы, вывод HermiT, SPARQL |
+| [docs/features-and-data.md](docs/features-and-data.md) | NEU-DET, формулы признаков, экспертная шкала риска |
+| [docs/optimization.md](docs/optimization.md) | генетический алгоритм и МНК, параметры обучения |
+| [docs/experiments.md](docs/experiments.md) | протокол E1–E6, метрики, структура results.json |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | как добавить класс дефекта, изменить правила, стиль кода |
 
 ## Воспроизведение экспериментов
 
