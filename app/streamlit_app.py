@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.join(ROOT, "src"))
 
 from defectdiag.labels import RU  # noqa: E402
 from defectdiag.pipeline import Diagnostics  # noqa: E402
-from defectdiag.fuzzy import DEFAULT_PARAMS, INPUT_LABELS, INPUT_VARS, trimf  # noqa: E402
+from defectdiag.fuzzy import DEFAULT_PARAMS, INPUT_LABELS, INPUT_VARS, OUT1_MF, trimf  # noqa: E402
 
 st.set_page_config(page_title="Диагностика дефектов поверхности", layout="wide")
 
@@ -64,6 +64,24 @@ def mf_figure(ft: dict, defect_class: str, params):
             ax.legend(fontsize=7, loc="upper right", framealpha=0.85)
         ax.set_title(INPUT_LABELS[name], fontsize=9)
         ax.set_ylim(-0.03, 1.05)
+    fig.tight_layout()
+    return fig
+
+
+def u_figure(u1: float, u2: float):
+    """Функции принадлежности промежуточных переменных u1, u2 (первый уровень каскада)."""
+    fig, axes = plt.subplots(1, 2, figsize=(9, 2.7))
+    for ax, val, title in [
+        (axes[0], u1, "u₁ = F(S, E) — геометрическая опасность"),
+        (axes[1], u2, "u₂ = F(K, G) — контрастно-текстурная опасность"),
+    ]:
+        x = np.linspace(0, 1, 400)
+        for k, term in enumerate(["низкий", "средний", "высокий"]):
+            ax.plot(x, trimf(x, OUT1_MF[k]), "--", lw=1.3, color="C%d" % k, alpha=0.8, label=term)
+        ax.axvline(val, color="k", lw=1.6)
+        ax.set_title("%s\nтекущее значение u = %.2f" % (title, val), fontsize=9)
+        ax.set_ylim(-0.03, 1.05)
+        ax.legend(fontsize=7, loc="upper right", framealpha=0.85)
     fig.tight_layout()
     return fig
 
@@ -134,6 +152,11 @@ def main() -> None:
     st.pyplot(mf_figure(ft, result["defect"], diag.fis.params))
     st.caption("Штриховые кривые — термы «низкий / средний / высокий» (после настройки ГА); "
                "чёрная вертикальная линия — текущее значение признака.")
+
+    st.markdown("**Промежуточные переменные каскада** — u₁ = F(S, E) и u₂ = F(K, G) получаются "
+                "на первом уровне, а затем снова фаззифицируются на этих трёх термах и входят "
+                "в 81 правило второго уровня вместе с N и B:")
+    st.pyplot(u_figure(result["u1"], result["u2"]))
 
     with st.expander("Результаты экспериментов"):
         try:
