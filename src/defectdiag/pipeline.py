@@ -68,7 +68,9 @@ class Diagnostics:
             "mu": {k: np.round(ex["mu"][i], 3).tolist()
                    for i, k in enumerate(["S", "K", "E", "N", "G", "B"])},
             "top_rules": [{"terms": r["terms"], "weight": round(r["w"], 3),
-                           "z": round(float(self._rule_out(r["idx"])), 1)}
+                           "z": round(self._rule_out(r["idx"], ex["u1"], ex["u2"],
+                                                     ft["N"] / 6.5,
+                                                     BASE_WEIGHT_ONT[defect_class]), 1)}
                           for r in ex["top_rules"]],
             "causes": expl["causes"],
             "recommendations": expl["recommendations"],
@@ -76,10 +78,14 @@ class Diagnostics:
             "equipment": expl["equipment"],
         }
 
-    def _rule_out(self, idx: tuple) -> float:
+    def _rule_out(self, idx: tuple, u1: float = 0.0, u2: float = 0.0,
+                  n_norm: float = 0.0, b: float = 0.0) -> float:
+        """Выход правила для текущих входов: c0 + c1·u1 + c2·u2 + c3·N' + c4·B."""
+        i = int(np.ravel_multi_index(idx, (3, 3, 3, 3)))
         if self.fis.coef is None:
-            return float(self.fis.consequents[int(np.ravel_multi_index(idx, (3, 3, 3, 3)))])
-        return float(self.fis.coef[int(np.ravel_multi_index(idx, (3, 3, 3, 3)))][0])
+            return float(self.fis.consequents[i])
+        c = self.fis.coef[i]
+        return float(c[0] + c[1] * u1 + c[2] * u2 + c[3] * n_norm + c[4] * b)
 
     def analyze(self, image_path: str, defect_class: str | None = None) -> dict:
         ft = self.features_from_image(image_path)
