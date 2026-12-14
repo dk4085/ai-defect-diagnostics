@@ -49,16 +49,19 @@ def gauge(risk: float, grade: str):
     return fig
 
 
-def mf_figure(ft: dict, defect_class: str):
+def mf_figure(ft: dict, defect_class: str, params):
     from defectdiag.rubric import BASE_WEIGHT_ONT
     vals = [ft["S"], ft["K"], ft["E"], ft["N"], ft["G"], BASE_WEIGHT_ONT[defect_class]]
     fig, axes = plt.subplots(2, 3, figsize=(11, 4.6))
     for i, (name, lo, hi) in enumerate(INPUT_VARS):
         ax = axes[i // 3, i % 3]
         x = np.linspace(lo, hi, 400)
-        for k in range(3):
-            ax.plot(x, trimf(x, DEFAULT_PARAMS[i, k]), "--", lw=1.0, color="C%d" % k, alpha=0.45)
-        ax.axvline(vals[i], color="k", lw=1.5)
+        for k, term in enumerate(["низкий", "средний", "высокий"]):
+            ax.plot(x, trimf(x, params[i, k]), "--", lw=1.2, color="C%d" % k, alpha=0.75,
+                    label=term if i == 0 else None)
+        ax.axvline(vals[i], color="k", lw=1.6)
+        if i == 0:
+            ax.legend(fontsize=7, loc="upper right", framealpha=0.85)
         ax.set_title(INPUT_LABELS[name], fontsize=9)
         ax.set_ylim(-0.03, 1.05)
     fig.tight_layout()
@@ -128,7 +131,9 @@ def main() -> None:
     st.dataframe(rules, use_container_width=True)
 
     st.subheader("Функции принадлежности и текущие значения")
-    st.pyplot(mf_figure(ft, result["defect"]))
+    st.pyplot(mf_figure(ft, result["defect"], diag.fis.params))
+    st.caption("Штриховые кривые — термы «низкий / средний / высокий» (после настройки ГА); "
+               "чёрная вертикальная линия — текущее значение признака.")
 
     with st.expander("Результаты экспериментов"):
         try:
